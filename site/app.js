@@ -71,6 +71,25 @@ function industries(title, items) {
     i.sources?.length ? h('p', { class: 'sources' }, '來源：', i.sources.map(link)) : null))];
 }
 
+function macro(m) {
+  if (!m) return null;
+  return [h('h2', {}, '總體經濟'),
+    m.items.map((i) => h('article', { class: 'item' }, h('span', { class: 'tag' }, i.topic), h('h3', {}, i.headline), h('p', {}, i.body), h('p', { class: 'sources' }, '來源：', i.sources.map(link)))),
+    m.indicators?.length ? h('table', { class: 'gap' }, h('caption', {}, '重要指標'),
+      h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '數值'))),
+      h('tbody', {}, m.indicators.map((x) => h('tr', {}, h('th', { scope: 'row' }, h('a', { href: safeUrl(x.url), target: '_blank', rel: 'noopener noreferrer' }, x.name), h('small', {}, ` ${x.period}`)), h('td', {}, x.value))))) : null];
+}
+
+function advice(items) {
+  if (!items?.length) return null;
+  return [h('h2', {}, '投資建議'),
+    h('p', { class: 'meta' }, '這是針對市場與產業的一般看法，沒有考慮你的財務狀況、投資期限和風險承受度。'),
+    items.map((a) => h('article', { class: 'item gap' },
+      h('span', { class: 'tag' }, `${a.area}，${a.horizon}`),
+      h('h3', {}, h('span', { class: 'stance' }, a.stance), a.view),
+      h('dl', {}, h('dt', {}, '依據'), a.reasons.map((x) => h('dd', {}, x)), h('dt', {}, '風險'), a.risks.map((x) => h('dd', {}, x)), h('dt', {}, '什麼情況會改變看法'), h('dd', {}, a.changeIf))))];
+}
+
 function renderReport(r) {
   const m = r.market ?? {};
   show(
@@ -79,6 +98,8 @@ function renderReport(r) {
     r.kind === 'demo' ? h('p', { class: 'notice' }, '這是版面示範，數字與內容都是假的。') : null,
     r.kind === 'basic' ? h('p', { class: 'notice' }, '今天的產業分析沒有準時完成，先提供市場數據與新聞標題。') : null,
     r.summary?.length ? h('ul', { class: 'points' }, r.summary.map((s) => h('li', {}, s))) : null,
+    macro(r.macro),
+    advice(r.advice),
     industries('台灣產業', r.taiwan),
     industries('全球產業', r.global),
     h('h2', {}, '市場數據'),
@@ -90,7 +111,7 @@ function renderReport(r) {
     sectorBars(m.sectors),
     r.watch?.length ? [h('h2', {}, '接下來留意'), h('ul', { class: 'list' }, r.watch.map((w) => h('li', {}, w)))] : null,
     r.headlines?.length ? [h('h2', {}, '新聞標題'), h('ul', { class: 'list' }, r.headlines.map((x) => h('li', {}, link(x))))] : null,
-    h('p', { class: 'foot' }, '本報告由程式與 AI 自動整理公開資訊，可能有誤或延遲，不構成投資建議。'),
+    h('p', { class: 'foot' }, '本報告由程式與 AI 自動整理公開資訊，可能有誤或延遲。投資建議是一般性看法，不是個人化的投資顧問服務，請自行判斷並承擔風險。'),
   );
 }
 
