@@ -32,7 +32,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.retry.outputs.page_url || steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with: { ref: main }
@@ -65,6 +65,13 @@ jobs:
       - uses: actions/deploy-pages@v5
         id: deploy
         if: env.TASK != 'market'
+        continue-on-error: true
+      # GitHub 偶爾來不及找到剛上傳的檔案，等一下再試一次
+      - run: sleep 30
+        if: steps.deploy.outcome == 'failure'
+      - uses: actions/deploy-pages@v5
+        id: retry
+        if: steps.deploy.outcome == 'failure'
 
       - name: 無聲推播
         if: env.TASK != 'market'
