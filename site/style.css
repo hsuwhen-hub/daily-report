@@ -72,3 +72,4 @@ textarea { width: 100%; margin-top: .75rem; font: .8125rem/1.5 ui-monospace, mon
 nav { position: fixed; inset: auto 0 0; display: flex; justify-content: center; background: var(--card); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
 nav a { flex: 1; max-width: 12rem; text-align: center; padding: .875rem .5rem; color: var(--muted); text-decoration: none; }
 nav a[aria-current] { color: var(--accent); font-weight: 600; box-shadow: inset 0 3px var(--accent); }
+th small { color: var(--muted); white-space: nowrap; }

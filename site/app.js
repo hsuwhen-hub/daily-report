@@ -33,7 +33,7 @@ function quoteTable(title, rows) {
     h('caption', {}, title),
     h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '項目'), h('th', { scope: 'col' }, '收盤／報價'), h('th', { scope: 'col' }, '漲跌'))),
     h('tbody', {}, rows.map((r) => h('tr', {},
-      h('th', { scope: 'row' }, r.name),
+      h('th', { scope: 'row' }, r.name, r.date ? h('small', {}, ` ${Number(r.date.slice(5, 7))}/${Number(r.date.slice(8))}`) : null),
       h('td', {}, num(r.price, r.digits ?? 2)),
       h('td', { class: dir(r.change) }, r.unit === 'pt' ? signed(r.change, ' 百分點') : signed(r.changePct, '%'))))));
 }

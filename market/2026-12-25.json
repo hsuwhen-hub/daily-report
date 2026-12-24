@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-24T20:01:50.749Z",
+  "twDate": "2026-12-24",
+  "tw": [
+    {
+      "name": "加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "changePct": 2.06
+    },
+    {
+      "name": "櫃買指數",
+      "price": 290.22,
+      "change": 0.28,
+      "changePct": 0.09657170449058425
+    }
+  ],
+  "institutions": [
+    {
+      "name": "外資",
+      "net": 25299859370
+    },
+    {
+      "name": "投信",
+      "net": -4989672547
+    },
+    {
+      "name": "自營商",
+      "net": 2068883781
+    }
+  ],
+  "sectors": [
+    {
+      "name": "橡膠",
+      "changePct": 4.62
+    },
+    {
+      "name": "電子通路",
+      "changePct": 4.62
+    },
+    {
+      "name": "電子零組件",
+      "changePct": 4.15
+    },
+    {
+      "name": "電腦及週邊設備",
+      "changePct": 3.5
+    },
+    {
+      "name": "其他電子",
+      "changePct": 2.27
+    },
+    {
+      "name": "半導體",
+      "changePct": 2.17
+    },
+    {
+      "name": "油電燃氣",
+      "changePct": 1.96
+    },
+    {
+      "name": "水泥",
+      "changePct": 1.93
+    },
+    {
+      "name": "電機機械",
+      "changePct": 1.89
+    },
+    {
+      "name": "居家生活",
+      "changePct": 1.79
+    },
+    {
+      "name": "通信網路",
+      "changePct": 1.52
+    },
+    {
+      "name": "建材營造",
+      "changePct": 0.96
+    },
+    {
+      "name": "化學",
+      "changePct": 0.88
+    },
+    {
+      "name": "金融保險",
+      "changePct": 0.83
+    },
+    {
+      "name": "電器電纜",
+      "changePct": 0.81
+    },
+    {
+      "name": "綠能環保",
+      "changePct": 0.72
+    },
+    {
+      "name": "貿易百貨",
+      "changePct": 0.67
+    },
+    {
+      "name": "其他",
+      "changePct": 0.58
+    },
+    {
+      "name": "造紙",
+      "changePct": 0.56
+    },
+    {
+      "name": "塑膠",
+      "changePct": 0.47
+    },
+    {
+      "name": "觀光餐旅",
+      "changePct": 0.39
+    },
+    {
+      "name": "汽車",
+      "changePct": 0.37
+    },
+    {
+      "name": "紡織纖維",
+      "changePct": 0.28
+    },
+    {
+      "name": "光電",
+      "changePct": 0.21
+    },
+    {
+      "name": "運動休閒",
+      "changePct": 0.17
+    },
+    {
+      "name": "鋼鐵",
+      "changePct": 0.13
+    },
+    {
+      "name": "生技醫療",
+      "changePct": 0.1
+    },
+    {
+      "name": "玻璃陶瓷",
+      "changePct": 0.04
+    },
+    {
+      "name": "食品",
+      "changePct": 0.03
+    },
+    {
+      "name": "數位雲端",
+      "changePct": -0.21
+    },
+    {
+      "name": "資訊服務",
+      "changePct": -1.48
+    }
+  ],
+  "global": [
+    {
+      "name": "標普 500",
+      "price": 7430.93017578125,
+      "change": 52.490234375,
+      "changePct": 0.7114001711992785,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "那斯達克",
+      "price": 25187.150390625,
+      "change": 158.189453125,
+      "changePct": 0.6320256502857471,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "道瓊",
+      "price": 50539.1484375,
+      "change": 432.6875,
+      "changePct": 0.8635363422288199,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "費城半導體",
+      "price": 9743.2529296875,
+      "change": -88.0166015625,
+      "changePct": -0.8952719817387522,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "台積電 ADR",
+      "price": 348.1099853515625,
+      "change": -1.740020751953125,
+      "changePct": -0.4973619327130375,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "歐洲 STOXX 50",
+      "price": 6257.18994140625,
+      "change": 15.68994140625,
+      "changePct": 0.2513809405791877,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "日經 225",
+      "price": 60615.39,
+      "change": 418.7610937499994,
+      "changePct": 0.6956553902747218,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "韓國 KOSPI",
+      "price": 5246.43,
+      "change": 22.99005859375029,
+      "changePct": 0.4401325343382991,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "香港恆生",
+      "price": 22697.41,
+      "change": 103.91976562499985,
+      "changePct": 0.45995445832840165,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "上證指數",
+      "price": 3583.724,
+      "change": 5.09704687500016,
+      "changePct": 0.142430237679544,
+      "date": "2026-12-24"
+    }
+  ],
+  "macro": [
+    {
+      "name": "美元兌台幣",
+      "price": 32.98899841308594,
+      "change": -0.08890151977539062,
+      "changePct": -0.26876409915936406,
+      "date": "2026-12-24",
+      "digits": 3
+    },
+    {
+      "name": "美元兌日圓",
+      "price": 161.9239959716797,
+      "change": 0.31500244140625,
+      "changePct": 0.19491640565612586,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "美元指數",
+      "price": 106.06400299072266,
+      "change": -0.305999755859375,
+      "changePct": -0.2876748594135085,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "美國 10 年期殖利率（%）",
+      "price": 5.0279998779296875,
+      "change": 0,
+      "changePct": 0,
+      "date": "2026-12-24",
+      "digits": 2,
+      "unit": "pt"
+    },
+    {
+      "name": "黃金（美元／盎司）",
+      "price": 3646.699951171875,
+      "change": 28.099853515625,
+      "changePct": 0.776539345528265,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "西德州原油（美元／桶）",
+      "price": 80.93000030517578,
+      "change": -0.3600006103515625,
+      "changePct": -0.4428596460783139,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "銅（美元／磅）",
+      "price": 5.513500213623047,
+      "change": 0.10250043869018555,
+      "changePct": 1.8942975966295867,
+      "date": "2026-12-24",
+      "digits": 3
+    },
+    {
+      "name": "比特幣（美元）",
+      "price": 48232.12109375,
+      "change": 1233.3359375,
+      "changePct": 2.624186845255059,
+      "date": "2026-12-24",
+      "digits": 0
+    }
+  ],
+  "missing": [],
+  "headlines": [
+    {
+      "title": "美晶片禁令衝擊供應鏈，台股震盪與產業大洗牌- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdGpabzlHTzJBNWNmeDlidDJuc1UwQkFMWnRtYzBCQkFaWXk0d0E0NlFKREZmbnQtYjFLSk5aanctbG81QngxUFpBenJFMHlVSzBvWHAzVm9RTjE5b0ZETmZKZVduMlE5QXdTY201M0VBUFdWSzVObGJn?oc=5",
+      "published": "Thu, 24 Dec 2026 16:03:51 GMT"
+    },
+    {
+      "title": "1月台股期指漲942點 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1BxSU5wUnZYUUl5cERodFhoZEpzRERpdVFjUjhrQ3JTb20tX0tRbGF3LVNvV2Fmc1ctclRVdFhDNG91eVh1aTNtNENfcjZob0I3S25HdjJfZFF0X2JRWGhpb2V1cTEySjJldEdtQ01VY0RETl9qWVhiWV9iVUtqdNIBX0FVX3lxTE1OREZQX19WblZMVmhTbFA4TzFmQWZQLTRsY3NaS2xLcWFmdW1JWjdDR0NLRDZQeW9HUG1CU0JWRExreDZmblo0c3dobVVMc0EzdXhISm9qWnQtay1XUFc0?oc=5",
+      "published": "Thu, 24 Dec 2026 06:08:13 GMT"
+    },
+    {
+      "title": "晶圓代工漲價何時反映在毛利率？力積電先升至 48%，聯電預估均價 2027 年轉升 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92bE5pWHJINlBqRG1WSjNWYVRLb2tVWU91eE90UGFYOEhDVFlHY3RKbVY1U2s1WUZBNTFwOWhjV3BSekhmTVRJT1AtM3ZYQnpNTG82d0prWkRiZXdnWHdjcjVkVTZmQQ?oc=5",
+      "published": "Thu, 24 Dec 2026 03:41:42 GMT"
+    },
+    {
+      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYm9UZERUdUJRTy1GZ2wzcy0tS0JPeXRlN3FMYWwxU0dxUVViQVJyenNjRHdrMnlkSnRpU1JVMFdsSWJ3VWdhQmoteDFOVTVxWERmSkh4cVh1R3RWZlhMX0g3ajRtOUhEbjc1UGlkMFRIYTlhdUpEM3JzZ2hYZnZ6aTI3ZVNmeHREWmxSOWRR?oc=5",
+      "published": "Thu, 24 Dec 2026 01:41:05 GMT"
+    },
+    {
+      "title": "AI投資不再閉眼買！產業洗牌考驗選股眼光 主動式新兵00430A掌握下一波贏家 - 觀傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50QkNQdFNDNEJrdXRkZVp6dlRJQ0d2dGZXWTBydFpldW15Tm5MY0I1RU5Ma2FHcmtLVk5TQW1YZ3hzc05iUlBBVF9TQW0zX2RwcjZUOTdJaw?oc=5",
+      "published": "Thu, 24 Dec 2026 00:16:45 GMT"
+    },
+    {
+      "title": "AI應用全面落地 產業升級需求旺～2027年台股延續多頭格局 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2JVLU9zMjBmMk9tT1l5eTdnbzFYWXVJcWd5TXpyMnFYZkR5QmozUlh5MEh2VlJjNndTVlJZS2lON1U1UWFFZFBmS2F6ZEs1eWU0U3JsNVRMMEZBN0lxWXlYYk9jbjhEQ1gzQ2dpNVZuU1BXUVI3MjJYOXhKNHZjcTFCT1hmSEFu?oc=5",
+      "published": "Thu, 24 Dec 2026 01:13:00 GMT"
+    },
+    {
+      "title": "美國會通過最嚴AI晶片法案　一表看5大供應鏈影響性 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4SndMTERkUFhobF9xSlRfZGtrcWh5S2hTZXVkMU9kWEJFNTlMRHI2cDNlcUM2QVJiRVo0R1RQazNtV3NlaWpEajVJbHdpVmZYeHfSAVBBVV95cUxNbVlyTWxzOWVaWmVJYkthR3JDc0F4aG5pRFlzczJFbUU0UFY3RVp1X3lQT3F6cFlkZVRkVlQ5NWNtX2l6SENXUzktR2VaSGhaSQ?oc=5",
+      "published": "Thu, 24 Dec 2026 04:13:00 GMT"
+    },
+    {
+      "title": "美中貿易休戰晶片戰未歇，學者：AI 供應鏈迎合規新挑戰 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGZEaDdBek9ZdzUzRWN3Yzh0ZHpXZ1diYzZ3QVVaODVodndhWnRHV0M0TGYtbXFLcUp3eXZaRC1oU25pOHh0Wm00elBZWU5WOFF3NDZjY1hETXdhS1pNMjlXcGlVdzN1RDlyWmliYnR1QzdsU2hGMm1VUHhQMGlYSmdVX19IZw?oc=5",
+      "published": "Thu, 24 Dec 2026 06:02:26 GMT"
+    },
+    {
+      "title": "美晶片管制添變數機械業者：需求仍強、看好AI供應鏈發展| 產經 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tTU9QN3ltbzFCb0g0MVZLWk5oMUIzUzVLY1RoNDExS201ZC1PckFpMlJpcWw1YXI4THg4ZVI4anp4T003cVY3X2NJajEyaDI0N2hRUHJ3UThsUzVDdHc?oc=5",
+      "published": "Thu, 24 Dec 2026 11:18:00 GMT"
+    },
+    {
+      "title": "實體AI加速商業化 半導體與汽車供應鏈搶進機器人市場 - 電子工程專輯",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWThCOHFBZWVjaHdKZkY4RnJzQ3FrUGJlbzVSWnRoeWJQLTJmUEtkWDNQMmJUN01ITGF3SU1sT2JpWVNOSzZTS2hPOEFySmd5NlRQOVVkVWdtSHQtc3JJcy1ZUW1XYmFfd0J0Wm9XTVZKMnN1c29ZZWVMS0NpTUV2VENVUlJNcFlZRktqcUs2MEoydnFBS2dTLWcwQ0R4a25QNzdHNGRDQWd2LVpwOVpZSTNKM192WGM?oc=5",
+      "published": "Thu, 24 Dec 2026 01:02:10 GMT"
+    },
+    {
+      "title": "AI供應鏈擴展與金屬原物料波動交織的市場局勢[2026-12-24] - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ET2NfTi1hX1k4V2dFcENZZDdfaHVSNXdWNkJkeldUSjZNTXRZdE1TcHkwc3RPX3IzR1lqN3lkT2RzbkdiQk81MVh1UVZTYUphR1FoVTE4dnZoU192MFHSAWNBVV95cUxQYTFNdWxGd0JkVFdPNjN1MzlyMUZvbmdjZktQTjJPakVieEdvaWNGZ0dTeHRsaVBkcW9jN05jQ3VMZWxYeG13Z2pseVM2Y0pYRnRaQmxqdjBBekp5Vm52SWVUV28?oc=5",
+      "published": "Thu, 24 Dec 2026 03:29:36 GMT"
+    },
+    {
+      "title": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZVhVRGxrcDMzcjFKVE1WRUNZbFB2ckxkVktZcnppSmtzZWJjRDZDZW9VS2x6T3otcEs5aHVRcUZWcTlqNlRmLThpTlk0UU1zNXh0RDBsa1N6OHB0WjJyemR6SHhhQQ?oc=5",
+      "published": "Thu, 24 Dec 2026 05:06:00 GMT"
+    },
+    {
+      "title": "美股基金後勁十足 法人看好明年標普500企業獲利雙位數成長 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZkwyS0Z3MFJ3cjhkTDFIeHUxTkRvWGJiZzgtRS1iMzJsNEVsT2NXZ2R5aUdiOFh0RmZUZVlpMkhYSzNHVE8zWFZITWp2RzJiQ2fSAVdBVV95cUxPb2dwX1dGWkg0ekRVT2ZHWGwwbWVqMVZGM3JEMXFPZ0w5MDVha2hZWmpMNHh3UFVMLTdpeVR4cmpxbzB0cEVTMllpNDBELTZwR1VxVTgwUEk?oc=5",
+      "published": "Thu, 24 Dec 2026 17:52:01 GMT"
+    },
+    {
+      "title": "美股基金後勁十足法人看好明年標普500企業獲利雙位數成長- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0SnR0NXZ3cjhCY0tmYnVTbDczVHItSl91aWFIUlY3Zmp1XzRlc3JHQ3JySFE4bGlNTHotREp0cll2dEhGeWVkOS1hQTVBRnh5X1hZQldpUlA?oc=5",
+      "published": "Thu, 24 Dec 2026 16:54:03 GMT"
+    },
+    {
+      "title": "NXP拿下奧斯汀2026最大辦公租約，馬斯克系企業合計近19.5萬平方英尺隨後追進 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEhQaElvSkhNS1B6RGFwbjVLa1VLLVNQY1dvWGpsVmhGREZMbS1QeGVRY05EZ3B6b3UxVUNqQjF6MkVrSGVQYVNidFpNaEpFX2NGZGtzZVdxYnhqU1d5WVhTdTFDb1VWN2djU0c2Tkg4b0NqNTk2czI2M0VITVl5dTZ6a1hZM2UxTmV0cFNn?oc=5",
+      "published": "Thu, 24 Dec 2026 14:38:14 GMT"
+    },
+    {
+      "title": "2026年標普500回購規模1.2兆美元 創歷史新高 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQXBfeklpVmstSk5zWjZfdi1FNC1HZFVYbjNCbC1YN2REN1lLTGp0RnFjNDZ5ZjR4dUVOVHBzbTRsbEY5Z0xfbjlrcXhuNXNBZUZj?oc=5",
+      "published": "Thu, 24 Dec 2026 11:24:00 GMT"
+    },
+    {
+      "title": "2027年股債配置比75比25 法人正向看美股、中立看台股 | 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVzBqbkpSTThkT2R6cjJqS1ZMemJ5R0tlZlpheXd6dFRfdFJaaWctLWJJZGhUUDVETFZyMENMM29QbmZ2VUhsU1VVM0hMTlNTY0RadEJB?oc=5",
+      "published": "Thu, 24 Dec 2026 16:38:29 GMT"
+    },
+    {
+      "title": "川普調查白領工作外移 美企近1,800座海外中心成焦點 - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWThPM2ZHV1FwWlZkRW5Sb05yM3VrdjFSamtScFlDd3NsRUdTS216aDdObnUxVDJKTDF0MGVpZXh5ZUE0STltN1ZNVC00UmxzdWdZb21R?oc=5",
+      "published": "Thu, 24 Dec 2026 12:24:00 GMT"
+    },
+    {
+      "title": "三麗鷗計劃轉型為全球娛樂帝國，重金投資電影和遊戲業務 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QS1hKTlBEdktEODB3bm1hOHhrVE5sRUJ2cE9ZQ0NvVmJUd2thREp3WWtjSmFOdGxVM1pjbWZtZVFDTi0zQ19Oam1tTVFfLTRudG41c0Z4dTlaYlFNc2JLb1N1ZTY5cnlhUGc?oc=5",
+      "published": "Thu, 24 Dec 2026 13:00:55 GMT"
+    },
+    {
+      "title": "【彭永東專欄】AI投資熱潮下如何配置資產 從巴菲特哲學部署 散戶2027年投資如何趨吉避凶 - BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE1jREptczI4U052TEFjRW9hejhfOTgwQUY1ak0zdWZ6SzJQcWVRZVRSeS1SYU03WVlJbVFvdmtKOFlYZjRnYlBUV3NDLThZMDZfWFJEcnFJaE82MFpUbGlkZG5TcDhfRncxejBCN1EtZzFadDZlQlp6bk9TbEMzYUExcE1neDBGUFFHbWZjbER1azdHR1pERmlMTEtOSDl5VTM0M2kxSTFOTnNwQW53WXNsU0o4WmxweXliMlo5MFhocU5sTnpjTUdVeWR1dnlVY1I1d1h3cElZcHRKWHF3Nk1TUQ?oc=5",
+      "published": "Thu, 24 Dec 2026 10:51:33 GMT"
+    },
+    {
+      "title": "記者編輯部| 【蔡鎤銘專欄】中國製造席捲全球：第二波產業震撼 - 梅花新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iTkxqVHRPSUpKNWVlWThwSVpYS09HMkwtUmJQVjJwUklVdVdRelBORG5XazVISzFtTzl2akZ6bFdYUnlpN0VNemNWQXZFd3l4aXVLdThHUWI?oc=5",
+      "published": "Thu, 24 Dec 2026 12:02:32 GMT"
+    },
+    {
+      "title": "AI投資牽動全球經濟命脈、2027年央行面臨物價、債務與金融安全新挑戰 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JTmgyUzF3VDVyakk3Y09XM19wQ1BONXpRdUx5Y09MNlQ4bVBYT3JDWXJvSFlXcVIwaVBkWEdOQWV5dW1EaTF0S205eERDOXZFY0E?oc=5",
+      "published": "Thu, 24 Dec 2026 01:27:34 GMT"
+    },
+    {
+      "title": "商務部報告斥美單邊行為 損全球供應鏈 - 香港經濟日報HKET",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOMFlxRFZuVmY3MGcwNlZfUkR0RnhtOGVHa2ZYVm9ObWdRRFk2M0dMS29XSWJqaVBsVWlzSXBoYXFGSDk3R3dmM3RxYXNXZUQ3YTBwUDZTUTVFZUFaZFJHUk82X1U1RFpEWFJiZjFRUWVxaVRfOUFvSmhhazJaSnlHQ0tCcHdPUWxMZnV1ZHl1ZjcxSURNOHRBeG5JTTN3LVFtV29RY1JvWTVNRDdOX3E5NDNDMk1iVWlvLXpkeVk3ZFltMmVVZ2M3TG56V0c3OEF4WkVrU1JFY1JyU0p0YkM1dFRHdHZyb2RydHNnV29zNDU5NktkQUtKV1hrTFhscGJ3N3h3MFJFMjZVZ0FNT1V2VnMtLVF6RVZTVVloLXNjZjBPT2pPcV9WV0w4Yms?oc=5",
+      "published": "Thu, 24 Dec 2026 16:29:25 GMT"
+    }
+  ]
+}

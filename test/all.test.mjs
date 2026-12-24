@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseYahoo, parseTaiex, parseSectors, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
+import { parseYahoo, parseTwseIndex, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
 import { validateContent } from '../scripts/validate.mjs';
 import { decodeSubscriptions, buildPayload } from '../scripts/push-lib.mjs';
 
@@ -13,14 +13,18 @@ test('Yahoo：略過空值並算出漲跌幅', () => {
   const q = parseYahoo({ chart: { result: [{ meta: { gmtoffset: 0 }, timestamp: [0, 86400, 172800], indicators: { quote: [{ close: [100, null, 110] }] } }] } }, { name: 'x' });
   assert.equal(q.change, 10); assert.equal(q.changePct, 10); assert.equal(q.date, '1970-01-03');
 });
-test('加權指數用前一日收盤算漲跌幅', () => {
-  const r = parseTaiex([{ Date: '1151223', TradeValue: '1,000', TAIEX: '99', Change: '-1' }]);
-  assert.equal(r.quote.changePct, -1); assert.equal(r.date, '2026-12-23');
+test('Yahoo：當天收盤還沒補上時用最後成交價', () => {
+  const q = parseYahoo({ chart: { result: [{ meta: { gmtoffset: 0, regularMarketPrice: 120, regularMarketTime: 90000 }, timestamp: [0, 86400], indicators: { quote: [{ close: [100, null] }] } }] } }, { name: 'x' });
+  assert.equal(q.price, 120); assert.equal(q.date, '1970-01-02');
 });
-test('類股：處理正負號、排除報酬與合併指數、由大到小', () => {
-  const row = (n, s, p) => ({ 指數: n, 漲跌: s, 漲跌百分比: p });
-  assert.deepEqual(parseSectors([row('水泥類指數', '-', '0.50'), row('半導體類指數', '+', '1.2'), row('鋼鐵類指數', '-', '-0.3'), row('機電類指數', '+', '9'), row('半導體類報酬指數', '+', '1.2'), row('航運類指數', '', '--')]),
-    [{ name: '半導體', changePct: 1.2 }, { name: '鋼鐵', changePct: -0.3 }, { name: '水泥', changePct: -0.5 }]);
+test('證交所指數表：處理正負號、排除合併類、休市日回傳 null', () => {
+  const up = "<p style ='color:red'>+</p>", down = "<p style ='color:green'>-</p>";
+  const r = parseTwseIndex({ stat: 'OK', date: '20261224', tables: [{}, { title: '115年12月24日 價格指數(臺灣證券交易所)', data: [
+    ['發行量加權股價指數', '38,040.02', up, '768.89', '2.06', ''], ['水泥類指數', '100', down, '0.5', '-0.50', ''],
+    ['半導體類指數', '1,306.13', up, '27.68', '2.17', ''], ['機電類指數', '1', up, '1', '9', ''], ['其他類指數', '--', '', '--', '--', '']] }] });
+  assert.equal(r.taiex.change, 768.89); assert.equal(r.date, '2026-12-24');
+  assert.deepEqual(r.sectors, [{ name: '半導體', changePct: 2.17 }, { name: '水泥', changePct: -0.5 }]);
+  assert.equal(parseTwseIndex({ stat: '很抱歉，沒有符合條件的資料!' }), null);
 });
 test('三大法人合併細項，不重複計算合計', () => {
   const r = parseInstitutions({ stat: 'OK', date: '20261223', data: [['自營商(自行買賣)', '', '', '100'], ['自營商(避險)', '', '', '-300'], ['投信', '', '', '50'], ['外資及陸資(不含外資自營商)', '', '', '1,000'], ['外資自營商', '', '', '0'], ['合計', '', '', '850']] });

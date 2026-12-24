@@ -19,19 +19,16 @@ export function parseYahoo(json, { name, digits, unit }) {
   const r = json.chart?.result?.[0];
   if (!r) throw new Error(json.chart?.error?.description ?? '沒有資料');
   const closes = r.indicators.quote[0].close;
+  const day = (t) => new Date((t + (r.meta.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10);
+  // 亞洲市場當天的收盤價常晚一步才補上，先用同一天的最後成交價
+  const last = r.timestamp.length - 1;
+  if (closes[last] == null && r.meta.regularMarketPrice && day(r.meta.regularMarketTime) === day(r.timestamp[last])) closes[last] = r.meta.regularMarketPrice;
   const bars = r.timestamp.map((t, i) => [t, closes[i]]).filter(([, c]) => c != null);
   if (bars.length < 2) throw new Error('資料不足兩天');
   const [, prev] = bars.at(-2);
   const [t, price] = bars.at(-1);
   const change = price - prev;
-  return { name, price, change, changePct: (change / prev) * 100, date: new Date((t + (r.meta.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10), digits, unit };
-}
-
-export function parseTaiex(rows) {
-  const last = rows.at(-1);
-  const price = toNum(last.TAIEX);
-  const change = toNum(last.Change);
-  return { date: toISODate(last.Date), quote: { name: '加權指數', price, change, changePct: (change / (price - change)) * 100 }, turnover: toNum(last.TradeValue) };
+  return { name, price, change, changePct: (change / prev) * 100, date: day(t), digits, unit };
 }
 
 export function parseTpex(rows) {
@@ -41,19 +38,22 @@ export function parseTpex(rows) {
   return { date: toISODate(last.Date), quote: { name: '櫃買指數', price, change, changePct: (change / (price - change)) * 100 } };
 }
 
-// 只取上市類股價格指數，不含報酬指數與主題指數；水泥窯製、塑膠化工等是合併類，與細項重複
-const COMBINED = ['水泥窯製', '塑膠化工', '機電', '化學生技醫療'];
-export function parseSectors(rows) {
-  const out = [];
-  for (const r of rows) {
-    const m = r['指數'].trim().match(/^(.+)類指數$/);
-    if (!m || COMBINED.includes(m[1])) continue;
-    const pct = Math.abs(parseFloat(r['漲跌百分比']));
-    if (!Number.isFinite(pct)) continue;
-    out.push({ name: m[1], changePct: r['漲跌'].includes('-') ? -pct : pct });
-  }
-  if (!out.length) throw new Error('找不到類股指數');
-  return out.sort((a, b) => b.changePct - a.changePct);
+// 證交所當日指數表。只取類股價格指數；合併類與細項重複，不列入
+const COMBINED = ['水泥窯製', '塑膠化工', '機電', '化學生技醫療', '電子工業'];
+export function parseTwseIndex(json) {
+  const rows = (json.tables ?? []).find((t) => t.title?.includes('價格指數(臺灣證券交易所)'))?.data;
+  if (json.stat !== 'OK' || !rows?.length) return null; // 休市日
+  const parsed = rows.map(([name, close, sign, points, pct]) => {
+    const s = sign.replace(/<[^>]*>/g, '').includes('-') ? -1 : 1;
+    const abs = (v) => Math.abs(parseFloat(String(v).replace(/,/g, '')));
+    return { name: name.trim(), price: abs(close), change: s * abs(points), changePct: s * abs(pct) };
+  }).filter((r) => Number.isFinite(r.price) && Number.isFinite(r.changePct) && Number.isFinite(r.change));
+  const taiex = parsed.find((r) => r.name === '發行量加權股價指數');
+  const sectors = parsed.filter((r) => r.name.endsWith('類指數'))
+    .map((r) => ({ name: r.name.slice(0, -3), changePct: r.changePct || 0 }))
+    .filter((r) => !COMBINED.includes(r.name)).sort((a, b) => b.changePct - a.changePct);
+  if (!taiex || !sectors.length) throw new Error('證交所指數表格式改變');
+  return { date: toISODate(json.date), taiex: { ...taiex, name: '加權指數' }, sectors };
 }
 
 export function parseInstitutions(json) {

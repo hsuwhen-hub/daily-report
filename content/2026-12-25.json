@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-25",
+  "title": "台股重返三萬八，美晶片法案待簽",
+  "generatedAt": "2026-12-24T20:02:34Z",
+  "summary": [
+    "加權指數 24 日漲 2.06%，收在 38,040 點，外資買超約 253 億元。",
+    "美國國會通過 AI 晶片出口管制法案，川普要在 1 月 1 日前決定是否簽署。經濟部初估對台灣影響有限。",
+    "美中貿易休戰延長到 7 月 10 日，美股在聖誕節前的半天交易收高。"
+  ],
+  "taiwan": [
+    {
+      "industry": "半導體",
+      "headline": "台積電漲 55 元，半導體類股上漲 2.17%",
+      "body": "台積電 24 日收在 2,120 元，上漲 2.66%。前一個交易日加權指數曾下跌 1,396 點，這次反彈收復約一半的跌幅。成交金額也比前一天少，買盤是否延續還要觀察。",
+      "sources": [{ "title": "ETtoday：台股量縮漲769點收復38K", "url": "https://finance.ettoday.net/news/3294168" }]
+    },
+    {
+      "industry": "AI 供應鏈",
+      "headline": "美國晶片管制法案，經濟部初估影響有限",
+      "body": "經濟部表示，台廠的主要客戶在美國，受管制的東南亞客戶占比很低。這是初步評估，報導沒有提供占比數字。法案若生效，也會約束台積電等晶圓代工廠供應中國市場的產能。",
+      "sources": [
+        { "title": "中央社：經部評估對台灣經濟影響有限", "url": "https://www.cna.com.tw/news/aipl/202612240216.aspx" },
+        { "title": "聯合新聞網：美國會通過晶片管制法案", "url": "https://udn.com/news/story/7240/9960224" }
+      ]
+    },
+    {
+      "industry": "印刷電路板",
+      "headline": "今年產值預估首度突破一兆元",
+      "body": "台灣電路板協會與工研院預估，2026 年產值為 1 兆 2,269 億元，年增 34.1%。第三季成長主要來自 AI 伺服器、高速網通和記憶體的需求，材料短缺也推高報價。協會預估 2027 年產值會再增加到 1 兆 5,715 億元。",
+      "sources": [{ "title": "大紀元：台PCB產值首破兆元大關", "url": "https://www.epochtimes.com.tw/n521395/AI%E5%B8%B6%E5%8B%95%E9%87%8F%E5%83%B9%E9%BD%8A%E6%8F%9A-%E5%8F%B0PCB%E7%94%A2%E5%80%BC%E9%A6%96%E7%A0%B4%E5%85%86%E5%85%83%E5%A4%A7%E9%97%9C.html" }]
+    }
+  ],
+  "global": [
+    {
+      "industry": "貿易與關鍵礦物",
+      "headline": "美中休戰延長，稀土仍有變數",
+      "body": "原本 1 月 10 日到期的協議延長到 7 月 10 日，內容包括關稅上限，以及中國持續供應關鍵礦物。不過報導指出，如果川普簽署晶片法案，北京正在考慮擴大稀土出口管制。",
+      "sources": [{ "title": "The Company Chronicle：Stocks end the Christmas Eve half-day higher", "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026" }]
+    },
+    {
+      "industry": "能源",
+      "headline": "油價大跌後暫時穩住",
+      "body": "川普表示沒有立即對伊朗採取更多軍事行動的計畫，油價週三因此跌超過 3%，週四變動不大。美國原油庫存增加 82.8 萬桶，壓抑油價。中東油輪遇襲等供應風險仍在。",
+      "sources": [{ "title": "EnergyNow：Oil Prices Stabilize in Christmas Eve Trading", "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/" }]
+    }
+  ],
+  "watch": [
+    "12 月 28 日（週一）：美股聖誕節後恢復交易。",
+    "1 月 1 日：川普決定是否簽署晶片管制法案的期限。",
+    "1 月 8 日：美國公布就業報告。"
+  ]
+}
