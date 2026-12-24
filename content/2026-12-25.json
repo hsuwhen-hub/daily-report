@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "title": "台股重返三萬八，美晶片法案待簽",
-  "generatedAt": "2026-12-24T20:11:42Z",
+  "generatedAt": "2026-12-24T20:26:11Z",
   "summary": [
     "加權指數 24 日漲 2.06%，收在 38,040 點，外資買超約 253 億元。",
     "美國國會通過 AI 晶片出口管制法案，川普要在 1 月 1 日前決定是否簽署。經濟部初估對台灣影響有限。",
@@ -9,6 +9,21 @@
   ],
   "macro": {
     "items": [
+      {
+        "topic": "利率判斷",
+        "headline": "美國 1 月再升息的機會高",
+        "body": "聯準會下次會議是 1 月 26 至 27 日。截至 12 月 23 日，利率期貨顯示再升息的機率約 86%。美國 10 年期公債殖利率 5.03%，近一個月上升約 0.12 個百分點。判斷短期利率偏向上升，這對本益比較高的科技股是壓力。",
+        "sources": [
+          {
+            "title": "Matrix News：1 月升息機率 86%",
+            "url": "https://web.matrixnews.in/news/f2jk4pngrd6bo/markets-put-chance-of-a-january-fed-rate-hike-at-86-percent"
+          },
+          {
+            "title": "Kitco：Gold heads for third straight weekly loss",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+          }
+        ]
+      },
       {
         "topic": "貨幣政策",
         "headline": "美國和台灣央行 12 月都升息",
@@ -57,6 +72,21 @@
             "url": "https://www.ctee.com.tw/news/20261127701380-430104"
           }
         ]
+      },
+      {
+        "topic": "黃金與玉米",
+        "headline": "黃金受升息預期壓抑，玉米變動不大",
+        "body": "黃金期貨約 3,647 美元，報導指出現貨金價可能連續第三週下跌，主因是市場擔心美國繼續升息。玉米約每英斗 446 美分，近一個月上漲約 1.4%。美國玉米出口需求偏弱，但巴西部分地區的乾熱預報限制了跌幅。玉米漲價會影響飼料和食品成本，目前還沒有明顯的物價壓力。",
+        "sources": [
+          {
+            "title": "Kitco：Gold heads for third straight weekly loss",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+          },
+          {
+            "title": "Trading Economics：Corn",
+            "url": "https://tradingeconomics.com/commodity/corn"
+          }
+        ]
       }
     ],
     "indicators": [
@@ -95,6 +125,76 @@
         "value": "40 分，紅燈",
         "period": "10 月",
         "url": "https://www.ctee.com.tw/news/20261127701380-430104"
+      }
+    ]
+  },
+  "outlook": {
+    "horizon": "未來四週",
+    "stance": "中性",
+    "confidence": "低",
+    "view": "產業動能有利，但升息和晶片法案讓方向不明",
+    "scenarios": [
+      {
+        "name": "基本情境：區間震盪",
+        "text": "聯準會如市場預期升息、晶片法案影響有限。台股跟著美國科技股上下，沒有明確方向。"
+      },
+      {
+        "name": "偏強情境",
+        "text": "費城半導體指數續漲、外資持續買超，而且晶片法案沒有影響台廠訂單。"
+      },
+      {
+        "name": "偏弱情境",
+        "text": "法案簽署後引發中國反制，或美國公債殖利率繼續走高，資金離開科技股。"
+      }
+    ],
+    "signals": [
+      {
+        "name": "美國利率",
+        "reading": "1 月升息機率約 86%，10 年期殖利率 5.03%",
+        "effect": "不利",
+        "why": "借貸成本上升，會壓低投資人願意給成長股的價格"
+      },
+      {
+        "name": "美元兌台幣",
+        "reading": "32.99，近一個月台幣貶值約 0.4%",
+        "effect": "中性",
+        "why": "變動很小，還看不出資金大量流出"
+      },
+      {
+        "name": "費城半導體指數",
+        "reading": "近一個月上漲 11%，最近一天下跌 0.9%",
+        "effect": "有利",
+        "why": "和台股同期連動最強，但不代表能預測之後的走勢"
+      },
+      {
+        "name": "外資",
+        "reading": "24 日買超 253 億元",
+        "effect": "有利",
+        "why": "資金回流，但只有一天的數據，還不能當作趨勢"
+      },
+      {
+        "name": "黃金",
+        "reading": "約 3,647 美元，近一個月上漲 3.1%",
+        "effect": "中性",
+        "why": "漲幅溫和，沒有顯示強烈的避險需求"
+      },
+      {
+        "name": "銅",
+        "reading": "近一個月上漲 3.4%",
+        "effect": "有利",
+        "why": "銅常被視為工業需求的參考，上漲通常代表需求不差"
+      },
+      {
+        "name": "玉米",
+        "reading": "約 446 美分，近一個月上漲 1.4%",
+        "effect": "中性",
+        "why": "漲幅不大，對台灣食品和飼料成本影響有限"
+      },
+      {
+        "name": "原油",
+        "reading": "約 81 美元，近一個月下跌 3.3%",
+        "effect": "有利",
+        "why": "油價回落有助減輕物價壓力，但中東供應風險仍在"
       }
     ]
   },
@@ -210,6 +310,7 @@
   "watch": [
     "12 月 28 日（週一）：美股聖誕節後恢復交易。",
     "1 月 1 日：川普決定是否簽署晶片管制法案的期限。",
-    "1 月 8 日：美國公布就業報告。"
+    "1 月 8 日：美國公布就業報告。",
+    "1 月 26 至 27 日：美國聯準會利率會議。"
   ]
 }

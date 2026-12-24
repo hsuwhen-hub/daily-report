@@ -28,7 +28,8 @@ export function parseYahoo(json, { name, digits, unit }) {
   const [, prev] = bars.at(-2);
   const [t, price] = bars.at(-1);
   const change = price - prev;
-  return { name, price, change, changePct: (change / prev) * 100, date: day(t), digits, unit };
+  const [, first] = bars[0]; // 抓取範圍是一個月，第一筆就是約一個月前
+  return { name, price, change, monthChange: price - first, monthPct: (price / first - 1) * 100, changePct: (change / prev) * 100, date: day(t), digits, unit };
 }
 
 export function parseTpex(rows) {

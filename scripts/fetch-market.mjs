@@ -3,8 +3,10 @@ import { taipeiDate, writeJSON } from './lib.mjs';
 import { parseYahoo, parseTwseIndex, parseTpex, parseInstitutions, parseRSS } from './parse.mjs';
 
 const GLOBAL = [['^GSPC', '標普 500'], ['^IXIC', '那斯達克'], ['^DJI', '道瓊'], ['^SOX', '費城半導體'], ['TSM', '台積電 ADR'], ['^STOXX50E', '歐洲 STOXX 50'], ['^N225', '日經 225'], ['^KS11', '韓國 KOSPI'], ['^HSI', '香港恆生'], ['000001.SS', '上證指數']];
-const MACRO = [['TWD=X', '美元兌台幣', 3], ['JPY=X', '美元兌日圓', 2], ['DX-Y.NYB', '美元指數', 2], ['^TNX', '美國 10 年期殖利率（%）', 2, 'pt'], ['GC=F', '黃金（美元／盎司）', 1], ['CL=F', '西德州原油（美元／桶）', 2], ['HG=F', '銅（美元／磅）', 3], ['BTC-USD', '比特幣（美元）', 0]];
-const NEWS = ['台股 產業 when:1d', '半導體 AI 供應鏈 when:1d', '美股 企業 when:1d', '全球 產業 投資 when:1d'];
+const RATES = [['^IRX', '美國 3 個月期國庫券', 2, 'pt'], ['^FVX', '美國 5 年期公債', 2, 'pt'], ['^TNX', '美國 10 年期公債', 2, 'pt'], ['^TYX', '美國 30 年期公債', 2, 'pt']];
+const COMMODITIES = [['GC=F', '黃金（美元／盎司）', 1], ['SI=F', '白銀（美元／盎司）', 2], ['HG=F', '銅（美元／磅）', 3], ['CL=F', '西德州原油（美元／桶）', 2], ['ZC=F', '玉米（美分／英斗）', 2], ['ZW=F', '小麥（美分／英斗）', 2], ['ZS=F', '黃豆（美分／英斗）', 2]];
+const MACRO = [['TWD=X', '美元兌台幣', 3], ['JPY=X', '美元兌日圓', 2], ['DX-Y.NYB', '美元指數', 2], ['^VIX', '美股波動指數 VIX', 2], ['BTC-USD', '比特幣（美元）', 0]];
+const NEWS = ['台股 產業 when:1d', '半導體 AI 供應鏈 when:1d', '美股 企業 when:1d', '全球 產業 投資 when:1d', 'Fed 升息 利率 when:1d', '黃金 玉米 原物料 when:1d'];
 
 async function get(url, as = 'json') {
   let last;
@@ -52,8 +54,8 @@ async function taiwan() {
   return { twse, inst, tpex };
 }
 
-const [{ twse, inst, tpex }, global, macro, news] = await Promise.all([
-  taiwan(), yahoo(GLOBAL), yahoo(MACRO),
+const [{ twse, inst, tpex }, global, rates, commodities, macro, news] = await Promise.all([
+  taiwan(), yahoo(GLOBAL), yahoo(RATES), yahoo(COMMODITIES), yahoo(MACRO),
   Promise.all(NEWS.map((q) => part(`新聞（${q.split(' ')[0]}）`, async () =>
     parseRSS(await get(`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`, 'text'), 6)))),
 ]);
@@ -63,7 +65,7 @@ const out = {
   date, fetchedAt: new Date().toISOString(),
   twDate: twse?.date ?? tpex?.date ?? null,
   tw: [twse?.taiex, tpex?.quote].filter(Boolean),
-  institutions: inst, sectors: twse?.sectors ?? null, global: global.filter(Boolean), macro: macro.filter(Boolean), missing,
+  institutions: inst, sectors: twse?.sectors ?? null, global: global.filter(Boolean), rates: rates.filter(Boolean), commodities: commodities.filter(Boolean), macro: macro.filter(Boolean), missing,
   headlines: news.filter(Boolean).flat().filter((x, i, a) => a.findIndex((y) => y.title === x.title) === i),
 };
 if (!out.tw.length && !out.global.length) throw new Error('所有市場數據都抓不到，停止產生');

@@ -81,3 +81,8 @@ dl { margin: .75rem 0 0; }
 dt { color: var(--muted); font-size: .875rem; margin-top: .625rem; }
 dd { margin: 0; }
 dd + dd { margin-top: .25rem; }
+td small { display: block; color: var(--muted); }
+.signals th p { margin-top: .125rem; font-size: .9375rem; }
+.signals td { vertical-align: top; }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: .375rem 0; }
+details p { margin: .5rem 0; }

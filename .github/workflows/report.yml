@@ -6,7 +6,7 @@ on:
     - cron: '37 0 * * *'  # 台灣 08:37，分析沒完成時改發簡易版
   push:
     branches: [main]
-    paths: ['content/**', 'site/**', 'scripts/**', '.github/workflows/report.yml']
+    paths: ['content/**', 'site/**', 'scripts/**', 'state/push-test.json', '.github/workflows/report.yml']
   workflow_dispatch:
     inputs:
       task:

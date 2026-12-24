@@ -35,7 +35,8 @@ function quoteTable(title, rows) {
     h('tbody', {}, rows.map((r) => h('tr', {},
       h('th', { scope: 'row' }, r.name, r.date ? h('small', {}, ` ${Number(r.date.slice(5, 7))}/${Number(r.date.slice(8))}`) : null),
       h('td', {}, num(r.price, r.digits ?? 2)),
-      h('td', { class: dir(r.change) }, r.unit === 'pt' ? signed(r.change, ' 百分點') : signed(r.changePct, '%'))))));
+      h('td', { class: dir(r.change) }, r.unit === 'pt' ? signed(r.change, ' 百分點') : signed(r.changePct, '%'),
+        r.monthPct == null ? null : h('small', {}, `近一月 ${r.unit === 'pt' ? signed(r.monthChange, '') : signed(r.monthPct, '%')}`))))));
 }
 
 function sectorBars(sectors) {
@@ -80,6 +81,22 @@ function macro(m) {
       h('tbody', {}, m.indicators.map((x) => h('tr', {}, h('th', { scope: 'row' }, h('a', { href: safeUrl(x.url), target: '_blank', rel: 'noopener noreferrer' }, x.name), h('small', {}, ` ${x.period}`)), h('td', {}, x.value))))) : null];
 }
 
+function outlook(o, rel) {
+  if (!o) return null;
+  return [h('h2', {}, '台股預估'),
+    h('article', { class: 'item' }, h('span', { class: 'tag' }, `${o.horizon}，信心${o.confidence}`),
+      h('h3', {}, h('span', { class: 'stance' }, o.stance), o.view),
+      h('dl', {}, o.scenarios.map((s) => [h('dt', {}, s.name), h('dd', {}, s.text)]))),
+    h('table', { class: 'gap signals' }, h('caption', {}, '判斷依據'),
+      h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '對台股'))),
+      h('tbody', {}, o.signals.map((s) => h('tr', {}, h('th', { scope: 'row' }, h('strong', {}, s.name), h('p', {}, `${s.reading}。${s.why}`)), h('td', { class: { 有利: 'up', 不利: 'down' }[s.effect] ?? 'flat' }, s.effect))))),
+    rel ? h('details', { class: 'gap' }, h('summary', {}, '這些指標過去準不準？'),
+      h('p', {}, `用過去十年的週資料檢查，台股四週後上漲的比例是 ${rel.upShare}%，八成的時候漲跌介於 ${rel.p10}% 到 ${rel.p90}%。`),
+      h('p', {}, '下表數字越接近 1 或 -1，關係越強；接近 0 代表幾乎沒有關係。「領先」是指標先變動四週，再看台股後面四週，數字都很小，所以這些指標適合用來了解環境，不能準確預測漲跌。'),
+      h('table', {}, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '同期'), h('th', { scope: 'col' }, '領先'))),
+        h('tbody', {}, rel.items.map((i) => h('tr', {}, h('th', { scope: 'row' }, i.name), h('td', {}, i.same.toFixed(2)), h('td', {}, i.next.toFixed(2))))))) : null];
+}
+
 function advice(items) {
   if (!items?.length) return null;
   return [h('h2', {}, '投資建議'),
@@ -90,7 +107,8 @@ function advice(items) {
       h('dl', {}, h('dt', {}, '依據'), a.reasons.map((x) => h('dd', {}, x)), h('dt', {}, '風險'), a.risks.map((x) => h('dd', {}, x)), h('dt', {}, '什麼情況會改變看法'), h('dd', {}, a.changeIf))))];
 }
 
-function renderReport(r) {
+async function renderReport(r) {
+  const rel = r.outlook ? await getJSON('relations.json').catch(() => null) : null;
   const m = r.market ?? {};
   show(
     h('h1', {}, r.title),
@@ -99,6 +117,7 @@ function renderReport(r) {
     r.kind === 'basic' ? h('p', { class: 'notice' }, '今天的產業分析沒有準時完成，先提供市場數據與新聞標題。') : null,
     r.summary?.length ? h('ul', { class: 'points' }, r.summary.map((s) => h('li', {}, s))) : null,
     macro(r.macro),
+    outlook(r.outlook, rel),
     advice(r.advice),
     industries('台灣產業', r.taiwan),
     industries('全球產業', r.global),
@@ -107,7 +126,9 @@ function renderReport(r) {
     quoteTable(m.twDate ? `台灣（${m.twDate} 收盤）` : '台灣', m.tw),
     institutions(m.institutions),
     quoteTable('全球股市', m.global),
-    quoteTable('匯率、利率與商品', m.macro),
+    quoteTable('公債殖利率（%）', m.rates),
+    quoteTable('黃金、玉米與原物料', m.commodities),
+    quoteTable('匯率與其他', m.macro),
     sectorBars(m.sectors),
     r.watch?.length ? [h('h2', {}, '接下來留意'), h('ul', { class: 'list' }, r.watch.map((w) => h('li', {}, w)))] : null,
     r.headlines?.length ? [h('h2', {}, '新聞標題'), h('ul', { class: 'list' }, r.headlines.map((x) => h('li', {}, link(x))))] : null,
@@ -118,7 +139,7 @@ function renderReport(r) {
 async function today() {
   const list = await getJSON('data/index.json');
   if (!list.length) return show(h('h1', {}, '每日產業投資報告'), h('p', { class: 'empty' }, '還沒有報告。第一份會在明天早上出現。'));
-  renderReport(await getJSON(`data/reports/${list[0].date}.json`));
+  await renderReport(await getJSON(`data/reports/${list[0].date}.json`));
 }
 
 async function history() {
@@ -156,6 +177,7 @@ async function settings(message) {
   } else {
     const reg = await navigator.serviceWorker.ready;
     const sub = await reg.pushManager.getSubscription();
+    if (!/iPhone|iPad|Android/.test(navigator.userAgent) && !isIOS) parts.push(h('p', { class: 'notice' }, '你現在用的是電腦。想在手機收通知，請用手機打開這一頁，再複製手機上的訂閱碼。'));
     if (!sub) {
       say('每天早上報告更新後，會收到一則無聲通知。');
       parts.push(h('div', { class: 'actions' }, h('button', { onclick: async (e) => {
@@ -194,7 +216,7 @@ async function route() {
   document.querySelectorAll('nav a').forEach((a) => (a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   try {
     const one = hash.match(/^#\/r\/(\d{4}-\d{2}-\d{2})$/);
-    if (one) renderReport(await getJSON(`data/reports/${one[1]}.json`));
+    if (one) await renderReport(await getJSON(`data/reports/${one[1]}.json`));
     else if (tab === 'settings') await settings();
     else if (tab === 'history') await history();
     else await today();

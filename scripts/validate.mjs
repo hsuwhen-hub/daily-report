@@ -34,6 +34,19 @@ export function validateContent(c, date) {
     if (!STANCES.includes(a.stance)) e.push(`advice[${n}] 的 stance 只能是 ${STANCES.join('、')}`);
     for (const f of ['reasons', 'risks']) if (!Array.isArray(a[f]) || !a[f].length || !a[f].every(text)) e.push(`advice[${n}] 至少要有一項 ${f}`);
   });
+  const o = c.outlook;
+  if (!o) e.push('缺少 outlook');
+  else {
+    for (const f of ['horizon', 'view']) if (!text(o[f])) e.push(`outlook 缺少 ${f}`);
+    if (!STANCES.includes(o.stance)) e.push(`outlook 的 stance 只能是 ${STANCES.join('、')}`);
+    if (!['低', '中'].includes(o.confidence)) e.push('outlook 的 confidence 只能是低或中');
+    if (!Array.isArray(o.scenarios) || o.scenarios.length < 2 || !o.scenarios.every((s) => text(s.name) && text(s.text))) e.push('outlook.scenarios 至少要有兩種情境');
+    if (!Array.isArray(o.signals) || o.signals.length < 4) e.push('outlook.signals 至少要有四項');
+    else o.signals.forEach((s, n) => {
+      for (const f of ['name', 'reading', 'why']) if (!text(s[f])) e.push(`outlook.signals[${n}] 缺少 ${f}`);
+      if (!['有利', '中性', '不利'].includes(s.effect)) e.push(`outlook.signals[${n}] 的 effect 只能是有利、中性、不利`);
+    });
+  }
   if (c.watch && !(Array.isArray(c.watch) && c.watch.every(text))) e.push('watch 格式錯誤');
   return e;
 }

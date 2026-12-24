@@ -36,10 +36,12 @@ test('RSS 解碼', () => {
 test('分析內容沒有來源就擋下', () => {
   const item = { industry: 'a', headline: 'b', body: 'c', sources: [{ title: 't', url: 'https://x.y' }] };
   const ok = { date: '2026-12-25', title: 't', generatedAt: '2026-12-24T23:00:00Z', summary: ['s'], taiwan: [item], global: [item],
+    outlook: { horizon: 'h', stance: '中性', confidence: '低', view: 'v', scenarios: [{ name: 'a', text: 'b' }, { name: 'a', text: 'b' }], signals: Array(4).fill({ name: 'n', reading: 'r', effect: '中性', why: 'w' }) },
     macro: { items: [{ ...item, topic: 'a' }] }, advice: [{ area: 'a', horizon: 'b', stance: '中性', view: 'v', reasons: ['r'], risks: ['k'], changeIf: 'c' }] };
   assert.deepEqual(validateContent(ok, '2026-12-25'), []);
   assert.equal(validateContent({ ...ok, global: [{ ...item, sources: [] }] }, '2026-12-25').length, 1);
   assert.equal(validateContent({ ...ok, advice: [{ ...ok.advice[0], risks: [] }] }, '2026-12-25').length, 1);
+  assert.equal(validateContent({ ...ok, outlook: { ...ok.outlook, confidence: '高' } }, '2026-12-25').length, 1);
   assert.equal(validateContent({ ...ok, macro: undefined }, '2026-12-25').length, 1);
 });
 test('推播：訂閱碼來回轉換，內容標為無聲且網址完整', () => {
