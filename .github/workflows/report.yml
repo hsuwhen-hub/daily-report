@@ -1,0 +1,80 @@
+name: 每日報告
+
+on:
+  schedule:
+    - cron: '17 22 * * *' # 台灣 06:17，抓市場數據
+    - cron: '37 0 * * *'  # 台灣 08:37，分析沒完成時改發簡易版
+  push:
+    branches: [main]
+    paths: ['content/**', 'site/**', 'scripts/**', '.github/workflows/report.yml']
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 要做什麼
+        type: choice
+        options: [market, fallback, publish]
+        default: market
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: report
+  cancel-in-progress: false
+
+env:
+  TASK: ${{ inputs.task || (github.event.schedule == '17 22 * * *' && 'market') || (github.event.schedule == '37 0 * * *' && 'fallback') || 'publish' }}
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm test
+
+      - name: 抓市場數據
+        if: env.TASK == 'market'
+        run: npm run market
+      - name: 補抓市場數據
+        if: env.TASK == 'fallback'
+        run: test -f "market/$(TZ=Asia/Taipei date +%F).json" || npm run market
+      - name: 產生報告
+        run: npm run build -- ${{ env.TASK == 'fallback' && '--fallback' || '' }}
+      - name: 存回專案
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add market site/data
+          git diff --cached --quiet || { git commit -m "更新報告資料（$TASK）"; git pull --rebase; git push; }
+
+      - uses: actions/configure-pages@v6
+        id: pages
+        if: env.TASK != 'market'
+      - uses: actions/upload-pages-artifact@v5
+        if: env.TASK != 'market'
+        with: { path: site }
+      - uses: actions/deploy-pages@v5
+        id: deploy
+        if: env.TASK != 'market'
+
+      - name: 無聲推播
+        if: env.TASK != 'market'
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          PUSH_SUBSCRIPTIONS: ${{ secrets.PUSH_SUBSCRIPTIONS }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+        run: npm run push
+      - name: 記錄已通知
+        if: always() && env.TASK != 'market'
+        run: |
+          git add state 2>/dev/null || true
+          git diff --cached --quiet || { git commit -m '記錄推播日期'; git pull --rebase; git push; }

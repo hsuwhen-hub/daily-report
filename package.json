@@ -1,0 +1,17 @@
+{
+  "name": "daily-report",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "market": "node scripts/fetch-market.mjs",
+    "build": "node scripts/build-report.mjs",
+    "push": "node scripts/send-push.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "web-push": "^4.0.0"
+  }
+}
