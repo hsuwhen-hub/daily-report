@@ -10,11 +10,12 @@ const today = taipeiDate();
 const fallback = process.argv.includes('--fallback');
 const contents = await names('content');
 const good = new Set();
+const watchlist = (await readJSON('market-config/watchlist.json')).stocks.map((w) => w.id);
 const write = (r) => writeJSON(`site/data/reports/${r.date}.json`, r);
 
 for (const date of contents) {
   const content = await readJSON(`content/${date}.json`);
-  const errors = validateContent(content, date);
+  const errors = validateContent(content, date, date === today ? watchlist : []);
   if (errors.length) { 
     console.error(`::error::content/${date}.json 有錯：${errors.join('；')}`);
     if (!fallback) process.exit(1);

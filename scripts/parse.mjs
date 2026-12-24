@@ -86,7 +86,8 @@ export function parseValuation(json) {
   const [id, pe, pb, dy] = ['證券代號', '本益比', '股價淨值比', '殖利率'].map(col);
   const pick = (i) => json.data.map((r) => optional(r[i])).filter((n) => n != null && n > 0);
   const tsmc = json.data.find((r) => r[id] === '2330');
-  return { date: toISODate(json.date), pe: median(pick(pe)), pb: median(pick(pb)), yield: median(pick(dy)), tsmcPe: tsmc ? optional(tsmc[pe]) : null, tsmcPb: tsmc ? optional(tsmc[pb]) : null };
+  const stocks = Object.fromEntries(json.data.map((r) => [r[id], { pe: optional(r[pe]), pb: optional(r[pb]), yield: optional(r[dy]) }]));
+  return { stocks, date: toISODate(json.date), pe: median(pick(pe)), pb: median(pick(pb)), yield: median(pick(dy)), tsmcPe: tsmc ? optional(tsmc[pe]) : null, tsmcPb: tsmc ? optional(tsmc[pb]) : null };
 }
 
 // 目前數值在歷史中的位置：0 最低、100 最高
@@ -127,3 +128,28 @@ export function exTsmc({ taiex, tsmc, pointPerDollar }) {
 
 // 1 單位 ADR 等於 5 股
 export const adrPremium = ({ adr, usdtwd, tsmc }) => ({ inTwd: (adr * usdtwd) / 5, premiumPct: ((adr * usdtwd) / 5 / tsmc - 1) * 100 });
+
+// 三大法人買賣超股數（每檔股票）
+export function parseStockFlows(json, ids) {
+  if (json.stat !== 'OK') throw new Error(json.stat ?? '沒有資料');
+  const col = (test) => { const i = json.fields.findIndex(test); if (i < 0) throw new Error('法人個股表格式改變'); return i; };
+  const foreign = col((f) => f.startsWith('外陸資買賣超')), trust = col((f) => f.startsWith('投信買賣超')), total = col((f) => f.startsWith('三大法人買賣超'));
+  const rows = new Map(json.data.map((r) => [r[0].trim(), r]));
+  // 當天沒有法人進出的股票不會列在表上
+  return { date: toISODate(json.date), stocks: Object.fromEntries(ids.map((id) => { const r = rows.get(id); return [id, r ? { foreign: toNum(r[foreign]), trust: toNum(r[trust]), total: toNum(r[total]) } : { foreign: 0, trust: 0, total: 0 }]; })) };
+}
+
+export function parseRevenue(rows, ids) {
+  return Object.fromEntries(rows.filter((r) => ids.includes(r['公司代號'])).map((r) => [r['公司代號'], {
+    month: `${Number(r['資料年月'].slice(0, -2)) + 1911}-${r['資料年月'].slice(-2)}`,
+    value: toNum(r['營業收入-當月營收']) * 1000, yoy: toNum(r['營業收入-去年同月增減(%)']), mom: toNum(r['營業收入-上月比較增減(%)']), ytdYoy: toNum(r['累計營業收入-前期比較增減(%)']),
+  }]));
+}
+
+// 財報是當年度到該季的累計數字
+export function parseEarnings(rows, ids) {
+  return Object.fromEntries(rows.filter((r) => ids.includes(r['公司代號'])).map((r) => {
+    const revenue = toNum(r['營業收入']), profit = optional(r['營業利益']); // 金融業沒有營業利益
+    return [r['公司代號'], { year: Number(r['年度']) + 1911, quarter: Number(r['季別']), eps: toNum(r['基本每股盈餘(元)']), operatingMargin: revenue && profit != null ? (profit / revenue) * 100 : null }];
+  }));
+}

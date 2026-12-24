@@ -189,6 +189,7 @@ async function renderReport(r, latest = false) {
     health(r.health, m),
     macro(r.macro),
     advice(r.advice),
+    r.stocks?.length ? [h('h2', {}, '個股分析'), h('p', {}, h('a', { href: `#/stocks/${r.date}` }, `看 ${r.stocks.length} 檔股票的營運、估值與風險`))] : null,
     industries('台灣產業', r.taiwan),
     industries('全球產業', r.global),
     h('h2', {}, '市場數據'),
@@ -203,6 +204,54 @@ async function renderReport(r, latest = false) {
     r.headlines?.length ? [h('h2', {}, '新聞標題'), h('ul', { class: 'list' }, r.headlines.map((x) => h('li', {}, link(x))))] : null,
     h('p', { class: 'foot' }, '本報告由程式與 AI 自動整理公開資訊，可能有誤或延遲。投資建議是一般性看法，不是個人化的投資顧問服務，請自行判斷並承擔風險。'),
   );
+}
+
+const shares = (n) => `${n > 0 ? '買超' : n < 0 ? '賣超' : '持平'} ${num(Math.abs(n) / 1000, 0)} 張`;
+
+function stockCard(s, m) {
+  const d = m.stocks?.find((x) => x.id === s.id) ?? {};
+  const q = d.quote, v = d.valuation, rev = d.revenue, eps = d.earnings, f = d.flow;
+  return h('article', { class: 'item stock', id: `s${s.id}`, tabindex: '-1' },
+    h('span', { class: 'tag' }, [s.id, d.industry].filter(Boolean).join(' '), s.unchanged ? '，分析沒有新變化' : ''),
+    h('h2', {}, d.name ?? s.id, q ? h('span', { class: `price ${dir(q.changePct)}` }, `${num(q.price, (q.price * 10) % 1 ? 2 : q.price % 1 ? 1 : 0)} 元 ${signed(q.changePct, '%')}`) : null),
+    h('h3', {}, s.headline),
+    h('p', {}, s.body),
+    h('dl', {}, h('dt', {}, '利多'), s.strengths.map((x) => h('dd', {}, x)), h('dt', {}, '風險'), s.risks.map((x) => h('dd', {}, x)), h('dt', {}, '接下來看什麼'), h('dd', {}, s.watch)),
+    fold('看數據', facts(
+      q?.monthPct != null && row('近一個月股價', null, pctCell(q.monthPct)),
+      rev && row('月營收', `${Number(rev.month.slice(5))} 月，年增 ${num(rev.yoy, 1)}%`, h('td', {}, `${yi(rev.value)} 億`)),
+      eps && row('今年累計每股盈餘', `${eps.year} 年到第 ${eps.quarter} 季`, h('td', {}, `${num(eps.eps)} 元`)),
+      eps?.operatingMargin != null && row('營業利益率', '同期累計', h('td', {}, `${num(eps.operatingMargin, 1)}%`)),
+      v && row('本益比', v.median == null ? null : `自己的五年中位數 ${num(v.median, 1)} 倍`, h('td', {}, v.pe == null ? '虧損' : `${num(v.pe, 1)} 倍`, v.percentile == null ? null : h('small', {}, `高於過去 ${v.percentile}% 的月份`))),
+      v?.yield != null && row('殖利率', null, h('td', {}, `${num(v.yield)}%`)),
+      f && row('外資', `近 ${f.days} 個交易日`, h('td', { class: dir(f.foreign) }, shares(f.foreign))),
+      f && row('投信', `近 ${f.days} 個交易日`, h('td', { class: dir(f.trust) }, shares(f.trust))))),
+    sourceLine(s));
+}
+
+// 頁首的總表，點名稱會跳到那一檔
+function stockIndex(list, m) {
+  const jump = (id) => () => { const el = document.getElementById(`s${id}`); el.scrollIntoView(); el.focus({ preventScroll: true }); };
+  return h('table', { class: 'stock-index' },
+    h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '名稱'), h('th', { scope: 'col' }, '收盤'), h('th', { scope: 'col' }, '近一個月'))),
+    h('tbody', {}, list.map((s) => {
+      const d = m.stocks?.find((x) => x.id === s.id) ?? {}, q = d.quote;
+      return h('tr', {},
+        h('th', { scope: 'row' }, h('button', { class: 'link', onclick: jump(s.id) }, d.name ?? s.id), h('small', {}, ` ${d.industry ?? ''}`)),
+        h('td', {}, q ? num(q.price, (q.price * 10) % 1 ? 2 : q.price % 1 ? 1 : 0) : '—'), q?.monthPct != null ? pctCell(q.monthPct) : h('td', {}, '—'));
+    })));
+}
+
+async function stocks(date) {
+  const day = date ?? (await getJSON('data/index.json')).find((x) => x.kind === 'full')?.date;
+  const r = day ? await getJSON(`data/reports/${day}.json`) : null;
+  if (!r?.stocks?.length) return show(h('h1', {}, '個股分析'), h('p', { class: 'empty' }, '這一天沒有個股分析。'));
+  show(h('h1', {}, '個股分析'), h('p', { class: 'meta' }, longDate(r.date)),
+    h('p', { class: 'notice' }, '整理營運、估值與風險，幫助你了解公司。這不是買賣建議，也沒有目標價。'),
+    stockIndex(r.stocks, r.market ?? {}),
+    r.market?.watch ? fold('這些股票怎麼選的', h('p', {}, `${r.market.watch.criteria}市值以 ${longDate(r.market.watch.asOf)}收盤計算。`),
+      h('ul', { class: 'list' }, r.market.stocks.map((x) => h('li', {}, `${x.name}：${x.why}`)))) : null,
+    r.stocks.map((s) => stockCard(s, r.market ?? {})));
 }
 
 async function today() {
@@ -281,11 +330,12 @@ async function settings(message) {
 
 async function route() {
   const hash = location.hash || '#/';
-  const tab = hash.startsWith('#/settings') ? 'settings' : hash === '#/' ? 'today' : 'history';
+  const tab = hash.startsWith('#/settings') ? 'settings' : hash === '#/' ? 'today' : hash.startsWith('#/stocks') ? 'stocks' : 'history';
   document.querySelectorAll('nav a').forEach((a) => (a.dataset.tab === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   try {
     const one = hash.match(/^#\/r\/(\d{4}-\d{2}-\d{2})$/);
     if (one) await renderReport(await getJSON(`data/reports/${one[1]}.json`));
+    else if (tab === 'stocks') await stocks(hash.match(/^#\/stocks\/(\d{4}-\d{2}-\d{2})$/)?.[1]);
     else if (tab === 'settings') await settings();
     else if (tab === 'history') await history();
     else await today();

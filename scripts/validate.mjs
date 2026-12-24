@@ -5,7 +5,7 @@ const EFFECTS = ['有利', '中性', '不利'];
 export const HEALTH_TOPICS = ['資金動向', '台股估值', '扣掉台積電的台股', '台積電 ADR', '出口與外銷訂單'];
 export const STANCES = ['偏多', '中性', '偏保守'];
 
-export function validateContent(c, date) {
+export function validateContent(c, date, watchlist = []) {
   const e = [];
   if (c.date !== date) e.push(`date 應為 ${date}`);
   if (!text(c.title)) e.push('缺少 title');
@@ -51,6 +51,15 @@ export function validateContent(c, date) {
     if (!EFFECTS.includes(i.effect)) e.push(`health「${topic}」的 effect 只能是 ${EFFECTS.join('、')}`);
     if (topic === '出口與外銷訂單') sourced(i, `health「${topic}」`);
   });
+  if (!Array.isArray(c.stocks) || !c.stocks.length) e.push('stocks 至少要有一檔');
+  else c.stocks.forEach((s, n) => {
+    const at = `stocks[${n}]（${s.id ?? '沒有代號'}）`;
+    for (const f of ['id', 'headline', 'body', 'watch']) if (!text(s[f])) e.push(`${at} 缺少 ${f}`);
+    for (const f of ['strengths', 'risks']) if (!Array.isArray(s[f]) || !s[f].length || !s[f].every(text)) e.push(`${at} 至少要有一項 ${f}`);
+    if (/目標價|買進|賣出|停損|建議(買|賣|持有)/.test(JSON.stringify({ ...s, sources: null }))) e.push(`${at} 不能寫目標價或買賣指示`);
+    sourced(s, at);
+  });
+  watchlist.forEach((id) => { if (!c.stocks?.some((s) => s.id === id)) e.push(`stocks 缺少 ${id}`); });
   const o = c.outlook;
   if (!o) e.push('缺少 outlook');
   else {

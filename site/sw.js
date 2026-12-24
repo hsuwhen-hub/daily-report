@@ -1,4 +1,4 @@
-const CACHE = 'report-v5';
+const CACHE = 'report-v6';
 const SHELL = ['./', 'index.html', 'app.js', 'style.css', 'config.json', 'manifest.webmanifest', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

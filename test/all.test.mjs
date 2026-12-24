@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { review } from '../scripts/review.mjs';
-import { parseValuation, percentile, parseMargin, parseBreadth, parseForeignFutures, exTsmc, adrPremium, parseYahoo, parseTwseIndex, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
+import { parseStockFlows, parseRevenue, parseEarnings, parseValuation, percentile, parseMargin, parseBreadth, parseForeignFutures, exTsmc, adrPremium, parseYahoo, parseTwseIndex, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
 import { validateContent, FOCUS_AREAS, HEALTH_TOPICS } from '../scripts/validate.mjs';
 import { decodeSubscriptions, buildPayload } from '../scripts/push-lib.mjs';
 
@@ -39,6 +39,7 @@ test('分析內容沒有來源就擋下', () => {
   const ok = { date: '2026-12-25', title: 't', generatedAt: '2026-12-24T23:00:00Z', summary: ['s'], taiwan: [item], global: [item],
     focus: FOCUS_AREAS.map((area) => ({ ...item, area, impact: 'i', effect: '中性' })),
     health: HEALTH_TOPICS.map((topic) => ({ ...item, topic, effect: '中性' })),
+    stocks: [{ id: '2330', headline: 'h', body: 'b', watch: 'w', strengths: ['s'], risks: ['r'], sources: item.sources }],
     outlook: { horizon: 'h', stance: '中性', confidence: '低', view: 'v', scenarios: [{ name: 'a', text: 'b' }, { name: 'a', text: 'b' }], signals: Array(4).fill({ name: 'n', reading: 'r', effect: '中性', why: 'w' }) },
     macro: { items: [{ ...item, topic: 'a' }] }, advice: [{ area: 'a', horizon: 'b', stance: '中性', view: 'v', reasons: ['r'], risks: ['k'], changeIf: 'c' }] };
   assert.deepEqual(validateContent(ok, '2026-12-25'), []);
@@ -46,6 +47,8 @@ test('分析內容沒有來源就擋下', () => {
   assert.equal(validateContent({ ...ok, advice: [{ ...ok.advice[0], risks: [] }] }, '2026-12-25').length, 1);
   assert.equal(validateContent({ ...ok, outlook: { ...ok.outlook, confidence: '高' } }, '2026-12-25').length, 1);
   assert.equal(validateContent({ ...ok, focus: ok.focus.slice(1) }, '2026-12-25').length, 1);
+  assert.equal(validateContent({ ...ok, stocks: [{ ...ok.stocks[0], body: '目標價 100 元' }] }, '2026-12-25').length, 1);
+  assert.equal(validateContent(ok, '2026-12-25', ['2330', '2317']).length, 1);
   assert.equal(validateContent({ ...ok, macro: undefined }, '2026-12-25').length, 1);
 });
 test('推播：訂閱碼來回轉換，內容標為無聲且網址完整', () => {
@@ -75,4 +78,13 @@ test('判斷回顧：滿四週才計分，門檻 3%', () => {
   const closes = [{ date: '2026-01-02', close: 100 }, { date: '2026-01-05', close: 100 }, { date: '2026-01-30', close: 104 }];
   const r = review([{ date: '2026-01-03', twDate: '2026-01-02', stance: '偏多' }, { date: '2026-01-06', twDate: '2026-01-05', stance: '中性' }], closes);
   assert.equal(r.total, 1); assert.equal(r.hits, 1); assert.equal(r.items[0].done, false); assert.equal(r.nextDue, '2026-02-02');
+});
+test('個股：法人、月營收、累計獲利', () => {
+  const fields = ['證券代號', '證券名稱', '外陸資買賣超股數(不含外資自營商)', '投信買賣超股數', '三大法人買賣超股數'];
+  const f = parseStockFlows({ stat: 'OK', date: '20261224', fields, data: [['2330', '台積電 ', '3,014,681', '-1', '5']] }, ['2330', '9999']);
+  assert.deepEqual(f.stocks, { 2330: { foreign: 3014681, trust: -1, total: 5 }, 9999: { foreign: 0, trust: 0, total: 0 } });
+  const r = parseRevenue([{ 公司代號: '2330', 資料年月: '11511', '營業收入-當月營收': '561906541', '營業收入-去年同月增減(%)': '63.5', '營業收入-上月比較增減(%)': '-4.2', '累計營業收入-前期比較增減(%)': '45' }], ['2330']);
+  assert.equal(r[2330].month, '2026-11'); assert.equal(r[2330].value, 561906541000);
+  const e = parseEarnings([{ 公司代號: '2330', 年度: '115', 季別: '3', '基本每股盈餘(元)': '78.75', 營業收入: '100', 營業利益: '59' }], ['2330']);
+  assert.equal(e[2330].operatingMargin, 59); assert.equal(e[2330].eps, 78.75);
 });
