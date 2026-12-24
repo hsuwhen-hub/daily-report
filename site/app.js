@@ -134,6 +134,7 @@ const standalone = matchMedia('(display-mode: standalone)').matches || navigator
 const b64ToBytes = (s) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
 const subCode = (sub) => btoa(JSON.stringify(sub)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const SAVED = 'copied-subscription';
+const swError = 'serviceWorker' in navigator ? navigator.serviceWorker.register('sw.js').then(() => null, (err) => err) : Promise.resolve(null);
 
 async function settings(message) {
   const parts = [h('h1', {}, '推播設定')];
@@ -148,6 +149,8 @@ async function settings(message) {
     say('這個瀏覽器不支援推播。iPhone 需要 iOS 16.4 以上，Android 請用 Chrome。');
   } else if (!vapidPublicKey) {
     say('推播還沒設定完成，目前可以先看報告。');
+  } else if (await swError) {
+    say('這個瀏覽器無法啟用推播功能，請改用手機的 Safari（iPhone）或 Chrome（Android）開啟。');
   } else if (Notification.permission === 'denied') {
     say('通知被封鎖了。請到手機的「設定」裡找到這個網頁或「產業日報」，允許通知後再回來。');
   } else {
@@ -202,7 +205,6 @@ async function route() {
   scrollTo(0, 0);
 }
 
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 addEventListener('hashchange', route);
 // 手機常把 PWA 留在背景，隔天打開時要重新抓最新報告
 document.addEventListener('visibilitychange', () => { if (!document.hidden && (location.hash || '#/') === '#/') route(); });
