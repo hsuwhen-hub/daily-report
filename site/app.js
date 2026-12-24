@@ -81,6 +81,18 @@ function macro(m) {
       h('tbody', {}, m.indicators.map((x) => h('tr', {}, h('th', { scope: 'row' }, h('a', { href: safeUrl(x.url), target: '_blank', rel: 'noopener noreferrer' }, x.name), h('small', {}, ` ${x.period}`)), h('td', {}, x.value))))) : null];
 }
 
+const effectClass = (e) => ({ 有利: 'up', 不利: 'down' }[e] ?? 'flat');
+
+function focus(items) {
+  if (!items?.length) return null;
+  return [h('h2', {}, '影響台股的三大因素'), items.map((i) => h('article', { class: 'item' },
+    h('span', { class: 'tag' }, i.area),
+    h('h3', {}, i.headline),
+    h('p', {}, i.body),
+    h('dl', {}, h('dt', {}, '對台股的影響：', h('strong', { class: effectClass(i.effect) }, i.effect)), h('dd', {}, i.impact)),
+    h('p', { class: 'sources' }, '來源：', i.sources.map(link))))];
+}
+
 function outlook(o, rel) {
   if (!o) return null;
   return [h('h2', {}, '台股預估'),
@@ -89,7 +101,7 @@ function outlook(o, rel) {
       h('dl', {}, o.scenarios.map((s) => [h('dt', {}, s.name), h('dd', {}, s.text)]))),
     h('table', { class: 'gap signals' }, h('caption', {}, '判斷依據'),
       h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '對台股'))),
-      h('tbody', {}, o.signals.map((s) => h('tr', {}, h('th', { scope: 'row' }, h('strong', {}, s.name), h('p', {}, `${s.reading}。${s.why}`)), h('td', { class: { 有利: 'up', 不利: 'down' }[s.effect] ?? 'flat' }, s.effect))))),
+      h('tbody', {}, o.signals.map((s) => h('tr', {}, h('th', { scope: 'row' }, h('strong', {}, s.name), h('p', {}, `${s.reading}。${s.why}`)), h('td', { class: effectClass(s.effect) }, s.effect))))),
     rel ? h('details', { class: 'gap' }, h('summary', {}, '這些指標過去準不準？'),
       h('p', {}, `用過去十年的週資料檢查，台股四週後上漲的比例是 ${rel.upShare}%，八成的時候漲跌介於 ${rel.p10}% 到 ${rel.p90}%。`),
       h('p', {}, '下表數字越接近 1 或 -1，關係越強；接近 0 代表幾乎沒有關係。「領先」是指標先變動四週，再看台股後面四週，數字都很小，所以這些指標適合用來了解環境，不能準確預測漲跌。'),
@@ -116,6 +128,7 @@ async function renderReport(r) {
     r.kind === 'demo' ? h('p', { class: 'notice' }, '這是版面示範，數字與內容都是假的。') : null,
     r.kind === 'basic' ? h('p', { class: 'notice' }, '今天的產業分析沒有準時完成，先提供市場數據與新聞標題。') : null,
     r.summary?.length ? h('ul', { class: 'points' }, r.summary.map((s) => h('li', {}, s))) : null,
+    focus(r.focus),
     macro(r.macro),
     outlook(r.outlook, rel),
     advice(r.advice),
@@ -125,6 +138,8 @@ async function renderReport(r) {
     m.missing?.length ? h('p', { class: 'notice' }, `以下資料今天沒有取得：${m.missing.join('、')}`) : null,
     quoteTable(m.twDate ? `台灣（${m.twDate} 收盤）` : '台灣', m.tw),
     institutions(m.institutions),
+    quoteTable('台積電與台灣 AI 供應鏈（元）', m.aiTw),
+    quoteTable('全球 AI 相關公司（美元）', m.aiGlobal),
     quoteTable('全球股市', m.global),
     quoteTable('公債殖利率（%）', m.rates),
     quoteTable('黃金、玉米與原物料', m.commodities),

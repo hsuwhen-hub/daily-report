@@ -1,11 +1,72 @@
 {
   "date": "2026-12-25",
   "title": "台股重返三萬八，美晶片法案待簽",
-  "generatedAt": "2026-12-24T20:26:11Z",
+  "generatedAt": "2026-12-24T20:30:50Z",
   "summary": [
     "加權指數 24 日漲 2.06%，收在 38,040 點，外資買超約 253 億元。",
     "美國國會通過 AI 晶片出口管制法案，川普要在 1 月 1 日前決定是否簽署。經濟部初估對台灣影響有限。",
     "美中貿易休戰延長到 7 月 10 日，美股在聖誕節前的半天交易收高。"
+  ],
+  "focus": [
+    {
+      "area": "台積電與 AI 產業",
+      "headline": "營收年增 63.5%，但股價近一個月下跌",
+      "body": "台積電 11 月營收 5,619 億元，年增 63.5%，主因是客戶需求強勁和 2 奈米開始量產。24 日股價漲 2.66%，收在 2,120 元，但近一個月仍下跌約 5%。大型雲端業者表示 2027 年會繼續增加投資，多數公司還沒公布具體金額。",
+      "impact": "台積電約占加權指數四成（10 月底為 41.6%），股價每變動 1 元，大盤約變動 7.9 點。依此推算，24 日大盤上漲的 769 點中，約有 430 點來自台積電。AI 需求仍有支撐，但大盤也高度集中在同一家公司。",
+      "effect": "有利",
+      "sources": [
+        {
+          "title": "自由財經：台積電11月營收5619億",
+          "url": "https://stock.ltn.com.tw/article/22dpquhn9dap"
+        },
+        {
+          "title": "康和期貨：台積電權重試算",
+          "url": "https://www.barits.com.tw/tsmc-index-weight/"
+        },
+        {
+          "title": "ETtoday：台股量縮漲769點收復38K",
+          "url": "https://finance.ettoday.net/news/3294168"
+        },
+        {
+          "title": "Luminix：AI Capex 2027",
+          "url": "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"
+        }
+      ]
+    },
+    {
+      "area": "石油與能源",
+      "headline": "油價回落，中東供應風險還在",
+      "body": "西德州原油約 81 美元，近一個月下跌約 3%。川普表示沒有立即對伊朗採取新軍事行動的計畫，美國原油庫存也增加 82.8 萬桶。不過荷姆茲海峽附近仍有船隻遇襲，油價今年以來仍上漲約四成。",
+      "impact": "油價回落可以減輕台灣的物價和運輸成本壓力。台灣約 34% 的進口天然氣要經過荷姆茲海峽，如果航運中斷，發電和工業成本會受影響。",
+      "effect": "中性",
+      "sources": [
+        {
+          "title": "Yahoo Finance：Oil steadies as Trump eases Iran fears",
+          "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html"
+        },
+        {
+          "title": "APPI News：台灣能源地緣風險",
+          "url": "https://appi.news/articles/taiwan-energy-food-security-geopolitical-exposure/"
+        }
+      ]
+    },
+    {
+      "area": "世界情勢",
+      "headline": "美中休戰延長，晶片法案是下一個關卡",
+      "body": "美中貿易休戰延長到 7 月 10 日。美國國會已通過 AI 晶片出口管制法案，川普要在 1 月 1 日前決定是否簽署。報導指出，如果簽署，北京正考慮擴大稀土出口管制。",
+      "impact": "休戰延長降低了關稅的不確定性。晶片法案則可能影響台灣半導體的接單和材料供應，經濟部初估影響有限。兩個消息方向相反，所以先看中性。",
+      "effect": "中性",
+      "sources": [
+        {
+          "title": "The Company Chronicle：Stocks end the Christmas Eve half-day higher",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+        },
+        {
+          "title": "中央社：經部評估對台灣經濟影響有限",
+          "url": "https://www.cna.com.tw/news/aipl/202612240216.aspx"
+        }
+      ]
+    }
   ],
   "macro": {
     "items": [
@@ -132,7 +193,7 @@
     "horizon": "未來四週",
     "stance": "中性",
     "confidence": "低",
-    "view": "產業動能有利，但升息和晶片法案讓方向不明",
+    "view": "AI 需求有支撐，但升息和晶片法案讓方向不明",
     "scenarios": [
       {
         "name": "基本情境：區間震盪",
@@ -149,6 +210,12 @@
     ],
     "signals": [
       {
+        "name": "台積電",
+        "reading": "2,120 元，近一個月下跌約 5%",
+        "effect": "有利",
+        "why": "營收成長強勁，但股價還沒跟上，而且它約占大盤四成，風險很集中"
+      },
+      {
         "name": "美國利率",
         "reading": "1 月升息機率約 86%，10 年期殖利率 5.03%",
         "effect": "不利",
@@ -164,7 +231,7 @@
         "name": "費城半導體指數",
         "reading": "近一個月上漲 11%，最近一天下跌 0.9%",
         "effect": "有利",
-        "why": "和台股同期連動最強，但不代表能預測之後的走勢"
+        "why": "和台股同期連動很強，但不代表能預測之後的走勢"
       },
       {
         "name": "外資",
@@ -246,17 +313,6 @@
   ],
   "taiwan": [
     {
-      "industry": "半導體",
-      "headline": "台積電漲 55 元，半導體類股上漲 2.17%",
-      "body": "台積電 24 日收在 2,120 元，上漲 2.66%。前一個交易日加權指數曾下跌 1,396 點，這次反彈收復約一半的跌幅。成交金額也比前一天少，買盤是否延續還要觀察。",
-      "sources": [
-        {
-          "title": "ETtoday：台股量縮漲769點收復38K",
-          "url": "https://finance.ettoday.net/news/3294168"
-        }
-      ]
-    },
-    {
       "industry": "AI 供應鏈",
       "headline": "美國晶片管制法案，經濟部初估影響有限",
       "body": "經濟部表示，台廠的主要客戶在美國，受管制的東南亞客戶占比很低。這是初步評估，報導沒有提供占比數字。法案若生效，也會約束台積電等晶圓代工廠供應中國市場的產能。",
@@ -285,24 +341,24 @@
   ],
   "global": [
     {
-      "industry": "貿易與關鍵礦物",
-      "headline": "美中休戰延長，稀土仍有變數",
-      "body": "原本 1 月 10 日到期的協議延長到 7 月 10 日，內容包括關稅上限，以及中國持續供應關鍵礦物。不過報導指出，如果川普簽署晶片法案，北京正在考慮擴大稀土出口管制。",
+      "industry": "雲端與資料中心",
+      "headline": "雲端業者明年繼續加碼，細節要等財報",
+      "body": "Alphabet 今年預計投資 1,950 至 2,050 億美元，並表示 2027 年會明顯增加。亞馬遜今年約 2,200 億美元，也預告明年更多。微軟則把 2026 年的金額下修到約 1,700 億美元，顯示各家步調不同。正式的 2027 年預算預計在 1 月底到 2 月初公布。",
       "sources": [
         {
-          "title": "The Company Chronicle：Stocks end the Christmas Eve half-day higher",
-          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+          "title": "Luminix：AI Capex 2027",
+          "url": "https://www.useluminix.com/reports/industry-analysis/ai-capex-2027-what-is-committed"
         }
       ]
     },
     {
-      "industry": "能源",
-      "headline": "油價大跌後暫時穩住",
-      "body": "川普表示沒有立即對伊朗採取更多軍事行動的計畫，油價週三因此跌超過 3%，週四變動不大。美國原油庫存增加 82.8 萬桶，壓抑油價。中東油輪遇襲等供應風險仍在。",
+      "industry": "關鍵礦物",
+      "headline": "稀土供應維持，但保障只到明年 7 月",
+      "body": "美中協議讓中國繼續供應關鍵礦物，期限延長到 7 月 10 日。稀土用在馬達、電子零件和國防設備，供應如果再受限制，電動車和電子業的成本會先受到影響。",
       "sources": [
         {
-          "title": "EnergyNow：Oil Prices Stabilize in Christmas Eve Trading",
-          "url": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/"
+          "title": "The Company Chronicle：Stocks end the Christmas Eve half-day higher",
+          "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
         }
       ]
     }
@@ -311,6 +367,7 @@
     "12 月 28 日（週一）：美股聖誕節後恢復交易。",
     "1 月 1 日：川普決定是否簽署晶片管制法案的期限。",
     "1 月 8 日：美國公布就業報告。",
-    "1 月 26 至 27 日：美國聯準會利率會議。"
+    "1 月 26 至 27 日：美國聯準會利率會議。",
+    "1 月底到 2 月初：大型雲端業者公布財報與 2027 年投資計畫。"
   ]
 }

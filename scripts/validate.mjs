@@ -1,5 +1,7 @@
 const text = (v) => typeof v === 'string' && v.trim().length > 0;
 
+export const FOCUS_AREAS = ['台積電與 AI 產業', '石油與能源', '世界情勢'];
+const EFFECTS = ['有利', '中性', '不利'];
 export const STANCES = ['偏多', '中性', '偏保守'];
 
 export function validateContent(c, date) {
@@ -34,6 +36,13 @@ export function validateContent(c, date) {
     if (!STANCES.includes(a.stance)) e.push(`advice[${n}] 的 stance 只能是 ${STANCES.join('、')}`);
     for (const f of ['reasons', 'risks']) if (!Array.isArray(a[f]) || !a[f].length || !a[f].every(text)) e.push(`advice[${n}] 至少要有一項 ${f}`);
   });
+  FOCUS_AREAS.forEach((area) => {
+    const i = Array.isArray(c.focus) ? c.focus.find((x) => x.area === area) : null;
+    if (!i) { e.push(`focus 缺少「${area}」`); return; }
+    for (const f of ['headline', 'body', 'impact']) if (!text(i[f])) e.push(`focus「${area}」缺少 ${f}`);
+    if (!EFFECTS.includes(i.effect)) e.push(`focus「${area}」的 effect 只能是 ${EFFECTS.join('、')}`);
+    sourced(i, `focus「${area}」`);
+  });
   const o = c.outlook;
   if (!o) e.push('缺少 outlook');
   else {
@@ -44,7 +53,7 @@ export function validateContent(c, date) {
     if (!Array.isArray(o.signals) || o.signals.length < 4) e.push('outlook.signals 至少要有四項');
     else o.signals.forEach((s, n) => {
       for (const f of ['name', 'reading', 'why']) if (!text(s[f])) e.push(`outlook.signals[${n}] 缺少 ${f}`);
-      if (!['有利', '中性', '不利'].includes(s.effect)) e.push(`outlook.signals[${n}] 的 effect 只能是有利、中性、不利`);
+      if (!EFFECTS.includes(s.effect)) e.push(`outlook.signals[${n}] 的 effect 只能是有利、中性、不利`);
     });
   }
   if (c.watch && !(Array.isArray(c.watch) && c.watch.every(text))) e.push('watch 格式錯誤');

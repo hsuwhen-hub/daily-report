@@ -1,7 +1,7 @@
 // 用十年週資料檢查各指標與加權指數的關係，寫入 site/relations.json。偶爾手動執行：npm run relations
 import { writeJSON, taipeiDate } from './lib.mjs';
 
-const SYMBOLS = { 費城半導體: '^SOX', 美元兌台幣: 'TWD=X', '美國 10 年期殖利率': '^TNX', 黃金: 'GC=F', 銅: 'HG=F', 原油: 'CL=F', 玉米: 'ZC=F' };
+const SYMBOLS = { 台積電: '2330.TW', 費城半導體: '^SOX', 美元兌台幣: 'TWD=X', '美國 10 年期殖利率': '^TNX', 黃金: 'GC=F', 銅: 'HG=F', 原油: 'CL=F', 玉米: 'ZC=F' };
 const WEEKS = 4;
 
 async function weekly(symbol) {
