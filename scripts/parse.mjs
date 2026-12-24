@@ -75,3 +75,55 @@ export function parseRSS(xml, limit) {
     return { title: field('title'), url: field('link'), published: field('pubDate') };
   });
 }
+
+const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const optional = (s) => { const n = parseFloat(String(s).replace(/,/g, '')); return Number.isFinite(n) ? n : null; };
+
+// 證交所個股本益比表。欄位順序在不同年份可能不同，所以依欄名找
+export function parseValuation(json) {
+  if (json.stat !== 'OK' || !json.data?.length) return null; // 休市日
+  const col = (name) => { const i = json.fields.findIndex((f) => f.startsWith(name)); if (i < 0) throw new Error(`本益比表缺少欄位：${name}`); return i; };
+  const [id, pe, pb, dy] = ['證券代號', '本益比', '股價淨值比', '殖利率'].map(col);
+  const pick = (i) => json.data.map((r) => optional(r[i])).filter((n) => n != null && n > 0);
+  const tsmc = json.data.find((r) => r[id] === '2330');
+  return { date: toISODate(json.date), pe: median(pick(pe)), pb: median(pick(pb)), yield: median(pick(dy)), tsmcPe: tsmc ? optional(tsmc[pe]) : null, tsmcPb: tsmc ? optional(tsmc[pb]) : null };
+}
+
+// 目前數值在歷史中的位置：0 最低、100 最高
+export const percentile = (history, value) => Math.round((history.filter((h) => h < value).length / history.length) * 100);
+
+export function parseMargin(json) {
+  if (json.stat !== 'OK') throw new Error(json.stat ?? '沒有資料');
+  const row = json.tables?.[0]?.data?.find((r) => r[0].startsWith('融資金額'));
+  if (!row) throw new Error('找不到融資金額');
+  return { date: toISODate(json.date), value: toNum(row[5]) * 1000 };
+}
+
+export function parseBreadth(json) {
+  const rows = json.tables?.find((t) => t.title?.includes('漲跌證券數'))?.data;
+  if (!rows) throw new Error('找不到漲跌家數');
+  const count = (name) => toNum(rows.find((r) => r[0].startsWith(name))[2]);
+  return { up: count('上漲'), down: count('下跌'), flat: count('持平') };
+}
+
+export function parseForeignFutures(rows) {
+  const row = rows.find((r) => r.ContractCode === '臺股期貨' && r.Item.startsWith('外資'));
+  if (!row) throw new Error('找不到外資臺股期貨');
+  return { date: toISODate(row.Date), net: toNum(row['OpenInterest(Net)']) };
+}
+
+export function parseTaiexMonth(json) {
+  if (json.stat !== 'OK') return [];
+  return (json.data ?? []).map((r) => ({ date: toISODate(r[0]), close: toNum(r[4]) }));
+}
+
+// 台積電每變動 1 元，大盤約變動 pointPerDollar 點；扣掉它的影響後，推算其他股票的漲跌
+export function exTsmc({ taiex, tsmc, pointPerDollar }) {
+  const before = taiex.price - taiex.change;
+  const tsmcBefore = tsmc.price - tsmc.change;
+  const contribution = tsmc.change * pointPerDollar;
+  return { contribution, restPct: ((taiex.change - contribution) / (before - tsmcBefore * pointPerDollar)) * 100 };
+}
+
+// 1 單位 ADR 等於 5 股
+export const adrPremium = ({ adr, usdtwd, tsmc }) => ({ inTwd: (adr * usdtwd) / 5, premiumPct: ((adr * usdtwd) / 5 / tsmc - 1) * 100 });

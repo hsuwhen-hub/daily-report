@@ -1,0 +1,16 @@
+{
+  "band": 3,
+  "total": 0,
+  "hits": 0,
+  "nextDue": "2027-01-21",
+  "items": [
+    {
+      "date": "2026-12-25",
+      "stance": "中性",
+      "due": "2027-01-21",
+      "done": false,
+      "pct": 0,
+      "hit": null
+    }
+  ]
+}

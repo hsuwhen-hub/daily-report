@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "fetchedAt": "2026-12-24T20:30:30.310Z",
+  "fetchedAt": "2026-12-24T20:39:49.878Z",
   "twDate": "2026-12-24",
   "tw": [
     {
@@ -16,6 +16,121 @@
       "changePct": 0.09657170449058425
     }
   ],
+  "flows": [
+    {
+      "date": "2026-12-11",
+      "foreign": -50187919204,
+      "trust": -9715877066,
+      "dealer": -10849854066
+    },
+    {
+      "date": "2026-12-14",
+      "foreign": 24907277963,
+      "trust": -2083249737,
+      "dealer": 154847357
+    },
+    {
+      "date": "2026-12-15",
+      "foreign": -8976774451,
+      "trust": -19870215438,
+      "dealer": 533154576
+    },
+    {
+      "date": "2026-12-16",
+      "foreign": 55664051,
+      "trust": 1182201225,
+      "dealer": 3374744213
+    },
+    {
+      "date": "2026-12-17",
+      "foreign": -9622156445,
+      "trust": 19512394699,
+      "dealer": 5694245811
+    },
+    {
+      "date": "2026-12-18",
+      "foreign": 20770858207,
+      "trust": -1082472535,
+      "dealer": 1781352428
+    },
+    {
+      "date": "2026-12-21",
+      "foreign": 50558666200,
+      "trust": 4180039564,
+      "dealer": 9781972811
+    },
+    {
+      "date": "2026-12-22",
+      "foreign": -15810879436,
+      "trust": -2060027274,
+      "dealer": 11549298
+    },
+    {
+      "date": "2026-12-23",
+      "foreign": 10437493070,
+      "trust": -9511529290,
+      "dealer": -5874529345
+    },
+    {
+      "date": "2026-12-24",
+      "foreign": 25299859370,
+      "trust": -4989672547,
+      "dealer": 2068883781
+    }
+  ],
+  "margin": {
+    "date": "2026-12-24",
+    "value": 420395390000,
+    "since": "2026-12-11",
+    "changePct": -0.808992934632502
+  },
+  "breadth": {
+    "up": 651,
+    "down": 321,
+    "flat": 105
+  },
+  "valuation": {
+    "date": "2026-12-24",
+    "months": 60,
+    "pe": {
+      "now": 15.04,
+      "median": 18.55,
+      "percentile": 17
+    },
+    "pb": {
+      "now": 1.41,
+      "median": 1.62,
+      "percentile": 7
+    },
+    "yield": {
+      "now": 3.84,
+      "median": 3.8,
+      "percentile": 52
+    },
+    "tsmcPe": {
+      "now": 21.58,
+      "median": 23.21,
+      "percentile": 43
+    }
+  },
+  "futures": [
+    {
+      "date": "2026-12-23",
+      "net": -98603
+    }
+  ],
+  "exTsmc": {
+    "contribution": 436.86499999999995,
+    "restPct": 1.5910087937347728,
+    "weightPct": 41.6361,
+    "asOf": "2026-10-30"
+  },
+  "adr": {
+    "inTwd": 2297.038551465515,
+    "premiumPct": 8.350875069128062,
+    "adrDate": "2026-12-24",
+    "twDate": "2026-12-24"
+  },
   "institutions": [
     {
       "name": "外資",
@@ -524,11 +639,11 @@
     },
     {
       "name": "美元兌日圓",
-      "price": 161.9290008544922,
-      "change": 0.32000732421875,
-      "monthChange": 2.9199981689453125,
-      "monthPct": 1.836372859164359,
-      "changePct": 0.1980133142520961,
+      "price": 161.93499755859375,
+      "change": 0.3260040283203125,
+      "monthChange": 2.925994873046875,
+      "monthPct": 1.8401441576445077,
+      "changePct": 0.20172393949056044,
       "date": "2026-12-24",
       "digits": 2
     },
@@ -554,11 +669,11 @@
     },
     {
       "name": "比特幣（美元）",
-      "price": 48340.8515625,
-      "change": 1342.06640625,
-      "monthChange": -11406.9140625,
-      "monthPct": -19.091783505502423,
-      "changePct": 2.8555342479347665,
+      "price": 48358.98828125,
+      "change": 1360.203125,
+      "monthChange": -11388.77734375,
+      "monthPct": -19.06142802934315,
+      "changePct": 2.8941240086907167,
       "date": "2026-12-24",
       "digits": 0
     }
@@ -636,11 +751,6 @@
       "published": "Thu, 24 Dec 2026 16:54:03 GMT"
     },
     {
-      "title": "火幣HTX正式上線TRON美股代幣：進一步連接波場生態與傳統資本市場 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QYVgxX0JZZDdkREpOTHdyVWo1a0tySGFON0xjU19kWkEwNGE2X1ZVaEpoNmtpR1Y0SHRVRTVvMktUYWs1NFBhdmpjQVFtWkU?oc=5",
-      "published": "Thu, 24 Dec 2026 16:31:33 GMT"
-    },
-    {
       "title": "NXP拿下奧斯汀2026最大辦公租約，馬斯克系企業合計近19.5萬平方英尺隨後追進 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEhQaElvSkhNS1B6RGFwbjVLa1VLLVNQY1dvWGpsVmhGREZMbS1QeGVRY05EZ3B6b3UxVUNqQjF6MkVrSGVQYVNidFpNaEpFX2NGZGtzZVdxYnhqU1d5WVhTdTFDb1VWN2djU0c2Tkg4b0NqNTk2czI2M0VITVl5dTZ6a1hZM2UxTmV0cFNn?oc=5",
       "published": "Thu, 24 Dec 2026 14:38:14 GMT"
@@ -649,6 +759,11 @@
       "title": "2027年股債配置比75比25 法人正向看美股、中立看台股 | 太報 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVzBqbkpSTThkT2R6cjJqS1ZMemJ5R0tlZlpheXd6dFRfdFJaaWctLWJJZGhUUDVETFZyMENMM29QbmZ2VUhsU1VVM0hMTlNTY0RadEJB?oc=5",
       "published": "Thu, 24 Dec 2026 16:38:29 GMT"
+    },
+    {
+      "title": "2026年標普500回購規模1.2兆美元 創歷史新高 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQXBfeklpVmstSk5zWjZfdi1FNC1HZFVYbjNCbC1YN2REN1lLTGp0RnFjNDZ5ZjR4dUVOVHBzbTRsbEY5Z0xfbjlrcXhuNXNBZUZj?oc=5",
+      "published": "Thu, 24 Dec 2026 11:24:00 GMT"
     },
     {
       "title": "川普調查白領工作外移 美企近1,800座海外中心成焦點 - 優分析 UAnalyze",
@@ -789,6 +904,11 @@
       "title": "美國 11 月核心 PCE 創三年新高，1 月升息機率 85%，美股為何還能收紅？ - 口袋證券",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41RG5zY3N6Z1RMY284TzB6alhvbEwwRWhtand5Q2dpZ1drUkdZcjl5QkFuY0xTcnQ2NnBpb2haQ09oaDNNWUVwcU85WGtNdGpBV1kzVzRfdk54ZjJ0b0VaZmJXOE4yZw?oc=5",
       "published": "Thu, 24 Dec 2026 01:35:22 GMT"
+    },
+    {
+      "title": "美Fed有望再升息！美元定存年息最高還有10% 但要留意匯率風險 | 股匯投資 | 財經 - NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE04X1FpdEh1RlUtNzJ5UU9vYTFCZzNERjJPMmdQTkdDYUR0VHZJYzJ1eWRhNFFRSGZGdVdIZ1BHQ3Rqb3pZbk1KN1NLQTQ?oc=5",
+      "published": "Thu, 24 Dec 2026 03:30:11 GMT"
     }
   ]
 }

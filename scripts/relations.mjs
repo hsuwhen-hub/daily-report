@@ -1,5 +1,6 @@
 // 用十年週資料檢查各指標與加權指數的關係，寫入 site/relations.json。偶爾手動執行：npm run relations
 import { writeJSON, taipeiDate } from './lib.mjs';
+import { BAND } from './review.mjs';
 
 const SYMBOLS = { 台積電: '2330.TW', 費城半導體: '^SOX', 美元兌台幣: 'TWD=X', '美國 10 年期殖利率': '^TNX', 黃金: 'GC=F', 銅: 'HG=F', 原油: 'CL=F', 玉米: 'ZC=F' };
 const WEEKS = 4;
@@ -38,4 +39,6 @@ for (const [name, symbol] of Object.entries(SYMBOLS)) {
 const w = [...tw.keys()].sort((a, b) => a - b);
 const returns = w.slice(0, -WEEKS).map((k, i) => (tw.get(w[i + WEEKS]) / tw.get(k) - 1) * 100).sort((a, b) => a - b);
 const at = (q) => round(returns[Math.floor(returns.length * q)], 1);
-await writeJSON('site/relations.json', { asOf: taipeiDate(), samples: returns.length, upShare: round((returns.filter((r) => r > 0).length / returns.length) * 100, 0), p10: at(0.1), median: at(0.5), p90: at(0.9), items });
+const share = (f) => round((returns.filter(f).length / returns.length) * 100, 0);
+await writeJSON('site/relations.json', { asOf: taipeiDate(), samples: returns.length, upShare: round((returns.filter((r) => r > 0).length / returns.length) * 100, 0), p10: at(0.1), median: at(0.5), p90: at(0.9),
+  bands: { 偏多: share((r) => r > BAND), 中性: share((r) => Math.abs(r) <= BAND), 偏保守: share((r) => r < -BAND) }, items });

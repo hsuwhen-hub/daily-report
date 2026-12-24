@@ -86,3 +86,16 @@ td small { display: block; color: var(--muted); }
 .signals td { vertical-align: top; }
 summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: .375rem 0; }
 details p { margin: .5rem 0; }
+.fold { border-bottom: 1px solid var(--line); padding: .375rem 0; }
+.fold[open] { padding-bottom: 1rem; }
+.fold > table:first-of-type { margin-top: .5rem; }
+.item table { margin-top: .75rem; background: transparent; border-radius: 0; }
+.item th, .item td { padding-inline: 0; border-bottom: 0; border-top: 1px solid var(--line); }
+.item th[scope=row] { padding-right: .75rem; }
+.item > summary { color: var(--ink); font-weight: 400; padding: 0; list-style: none; position: relative; padding-right: 1.75rem; }
+.item > summary::-webkit-details-marker { display: none; }
+.item > summary::after { content: ""; position: absolute; right: .25rem; top: 50%; width: .5rem; height: .5rem; border: solid var(--muted); border-width: 0 2px 2px 0; transform: translateY(-70%) rotate(45deg); }
+.item[open] > summary::after { transform: translateY(-20%) rotate(225deg); }
+.item > summary small { color: var(--muted); }
+.item th small { display: block; }
+.item table + .sources { margin-top: .75rem; }

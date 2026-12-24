@@ -2,6 +2,7 @@ const text = (v) => typeof v === 'string' && v.trim().length > 0;
 
 export const FOCUS_AREAS = ['台積電與 AI 產業', '石油與能源', '世界情勢'];
 const EFFECTS = ['有利', '中性', '不利'];
+export const HEALTH_TOPICS = ['資金動向', '台股估值', '扣掉台積電的台股', '台積電 ADR', '出口與外銷訂單'];
 export const STANCES = ['偏多', '中性', '偏保守'];
 
 export function validateContent(c, date) {
@@ -42,6 +43,13 @@ export function validateContent(c, date) {
     for (const f of ['headline', 'body', 'impact']) if (!text(i[f])) e.push(`focus「${area}」缺少 ${f}`);
     if (!EFFECTS.includes(i.effect)) e.push(`focus「${area}」的 effect 只能是 ${EFFECTS.join('、')}`);
     sourced(i, `focus「${area}」`);
+  });
+  HEALTH_TOPICS.forEach((topic) => {
+    const i = Array.isArray(c.health) ? c.health.find((x) => x.topic === topic) : null;
+    if (!i) { e.push(`health 缺少「${topic}」`); return; }
+    for (const f of ['headline', 'body']) if (!text(i[f])) e.push(`health「${topic}」缺少 ${f}`);
+    if (!EFFECTS.includes(i.effect)) e.push(`health「${topic}」的 effect 只能是 ${EFFECTS.join('、')}`);
+    if (topic === '出口與外銷訂單') sourced(i, `health「${topic}」`);
   });
   const o = c.outlook;
   if (!o) e.push('缺少 outlook');

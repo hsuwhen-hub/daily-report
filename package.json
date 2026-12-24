@@ -8,6 +8,7 @@
   "scripts": {
     "market": "node scripts/fetch-market.mjs",
     "build": "node scripts/build-report.mjs",
+    "valuation": "node scripts/valuation-history.mjs",
     "relations": "node scripts/relations.mjs",
     "push": "node scripts/send-push.mjs",
     "test": "node --test test/*.test.mjs"

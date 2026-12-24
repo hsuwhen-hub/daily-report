@@ -43,7 +43,7 @@ function sectorBars(sectors) {
   if (!sectors?.length) return null;
   const max = Math.max(...sectors.map((s) => Math.abs(s.changePct)), 0.01);
   return [
-    h('h2', {}, '台股類股漲跌'),
+    h('h3', { class: 'gap' }, '台股類股漲跌'),
     h('ul', { class: 'bars' }, sectors.map((s) => {
       const d = dir(s.changePct);
       return h('li', {}, h('span', {}, s.name),
@@ -63,34 +63,41 @@ function institutions(rows) {
 const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : null);
 const link = (s) => h('a', { href: safeUrl(s.url), target: '_blank', rel: 'noopener noreferrer' }, s.title);
 
+const sourceLine = (i) => (i.sources?.length ? h('p', { class: 'sources' }, '來源：', i.sources.map(link)) : null);
+
 function industries(title, items) {
   if (!items?.length) return null;
-  return [h('h2', {}, title), items.map((i) => h('article', { class: 'item' },
-    h('span', { class: 'tag' }, i.industry),
-    h('h3', {}, i.headline),
-    h('p', {}, i.body),
-    i.sources?.length ? h('p', { class: 'sources' }, '來源：', i.sources.map(link)) : null))];
+  return [h('h2', {}, title), items.map((i) => card(i, h('span', { class: 'tag' }, i.industry), h('p', {}, i.body), sourceLine(i)))];
 }
 
 function macro(m) {
   if (!m) return null;
   return [h('h2', {}, '總體經濟'),
-    m.items.map((i) => h('article', { class: 'item' }, h('span', { class: 'tag' }, i.topic), h('h3', {}, i.headline), h('p', {}, i.body), h('p', { class: 'sources' }, '來源：', i.sources.map(link)))),
-    m.indicators?.length ? h('table', { class: 'gap' }, h('caption', {}, '重要指標'),
+    m.items.map((i) => card(i, h('span', { class: 'tag' }, i.topic), h('p', {}, i.body), sourceLine(i))),
+    m.indicators?.length ? fold('重要經濟指標', h('table', {},
       h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '數值'))),
-      h('tbody', {}, m.indicators.map((x) => h('tr', {}, h('th', { scope: 'row' }, h('a', { href: safeUrl(x.url), target: '_blank', rel: 'noopener noreferrer' }, x.name), h('small', {}, ` ${x.period}`)), h('td', {}, x.value))))) : null];
+      h('tbody', {}, m.indicators.map((x) => h('tr', {}, h('th', { scope: 'row' }, h('a', { href: safeUrl(x.url), target: '_blank', rel: 'noopener noreferrer' }, x.name), h('small', {}, ` ${x.period}`)), h('td', {}, x.value)))))) : null];
 }
+
+// 三大因素直接顯示全文；其他項目先只顯示標題，點開才看內容。和前一天相同的一律收合
+function card(i, head, ...body) {
+  return h('details', { class: 'item' }, h('summary', {}, head, h('h3', {}, i.headline), i.unchanged ? h('small', {}, '沒有新變化') : null), body);
+}
+function openCard(i, ...rest) {
+  const el = card(i, ...rest);
+  el.open = !i.unchanged;
+  return el;
+}
+const fold = (title, ...kids) => h('details', { class: 'fold' }, h('summary', {}, title), kids);
 
 const effectClass = (e) => ({ 有利: 'up', 不利: 'down' }[e] ?? 'flat');
 
 function focus(items) {
   if (!items?.length) return null;
-  return [h('h2', {}, '影響台股的三大因素'), items.map((i) => h('article', { class: 'item' },
-    h('span', { class: 'tag' }, i.area),
-    h('h3', {}, i.headline),
+  return [h('h2', {}, '影響台股的三大因素'), items.map((i) => openCard(i, h('span', { class: 'tag' }, i.area),
     h('p', {}, i.body),
     h('dl', {}, h('dt', {}, '對台股的影響：', h('strong', { class: effectClass(i.effect) }, i.effect)), h('dd', {}, i.impact)),
-    h('p', { class: 'sources' }, '來源：', i.sources.map(link))))];
+    sourceLine(i)))];
 }
 
 function outlook(o, rel) {
@@ -102,7 +109,7 @@ function outlook(o, rel) {
     h('table', { class: 'gap signals' }, h('caption', {}, '判斷依據'),
       h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '對台股'))),
       h('tbody', {}, o.signals.map((s) => h('tr', {}, h('th', { scope: 'row' }, h('strong', {}, s.name), h('p', {}, `${s.reading}。${s.why}`)), h('td', { class: effectClass(s.effect) }, s.effect))))),
-    rel ? h('details', { class: 'gap' }, h('summary', {}, '這些指標過去準不準？'),
+    rel ? fold('這些指標過去準不準？',
       h('p', {}, `用過去十年的週資料檢查，台股四週後上漲的比例是 ${rel.upShare}%，八成的時候漲跌介於 ${rel.p10}% 到 ${rel.p90}%。`),
       h('p', {}, '下表數字越接近 1 或 -1，關係越強；接近 0 代表幾乎沒有關係。「領先」是指標先變動四週，再看台股後面四週，數字都很小，所以這些指標適合用來了解環境，不能準確預測漲跌。'),
       h('table', {}, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '指標'), h('th', { scope: 'col' }, '同期'), h('th', { scope: 'col' }, '領先'))),
@@ -119,8 +126,56 @@ function advice(items) {
       h('dl', {}, h('dt', {}, '依據'), a.reasons.map((x) => h('dd', {}, x)), h('dt', {}, '風險'), a.risks.map((x) => h('dd', {}, x)), h('dt', {}, '什麼情況會改變看法'), h('dd', {}, a.changeIf))))];
 }
 
-async function renderReport(r) {
-  const rel = r.outlook ? await getJSON('relations.json').catch(() => null) : null;
+const yi = (n) => num(Math.abs(n) / 1e8, 1);
+const pctCell = (n) => h('td', { class: dir(n) }, signed(n, '%'));
+const row = (name, note, cell) => h('tr', {}, h('th', { scope: 'row' }, name, note ? h('small', {}, ` ${note}`) : null), cell);
+const facts = (...rows) => (rows.some(Boolean) ? h('table', {}, h('tbody', {}, rows.filter(Boolean))) : null);
+const netCell = (n) => h('td', { class: dir(n) }, `${n > 0 ? '買超' : n < 0 ? '賣超' : '持平'} ${yi(n)} 億`);
+
+// 每個主題下面由程式填的數字
+function healthFacts(topic, m) {
+  const sum = (key) => m.flows.reduce((t, f) => t + f[key], 0);
+  if (topic === '資金動向') return facts(
+    m.flows?.length && row('外資', `近 ${m.flows.length} 個交易日合計`, netCell(sum('foreign'))),
+    m.flows?.length && row('投信', `近 ${m.flows.length} 個交易日合計`, netCell(sum('trust'))),
+    m.flows?.length && row('外資買超天數', null, h('td', {}, `${m.flows.filter((f) => f.foreign > 0).length}／${m.flows.length} 天`)),
+    m.margin && row('融資餘額', m.margin.changePct == null ? null : `十個交易日 ${signed(m.margin.changePct, '%')}`, h('td', {}, `${yi(m.margin.value)} 億`)),
+    m.futures?.length && row('外資臺股期貨未平倉', m.futures.at(-1).date.slice(5).replace('-', '/'), h('td', {}, `淨${m.futures.at(-1).net < 0 ? '空' : '多'}單 ${num(Math.abs(m.futures.at(-1).net), 0)} 口`)));
+  if (topic === '台股估值' && m.valuation) {
+    const v = m.valuation;
+    const line = (name, x, unit) => x.now != null && row(name, x.median == null ? null : `五年中位數 ${num(x.median, 2)}${unit}`, h('td', {}, `${num(x.now, 2)}${unit}`, x.percentile == null ? null : h('small', {}, `高於過去 ${x.percentile}% 的月份`)));
+    return facts(line('本益比', v.pe, ' 倍'), line('股價淨值比', v.pb, ' 倍'), line('殖利率', v.yield, '%'), line('台積電本益比', v.tsmcPe, ' 倍'));
+  }
+  if (topic === '扣掉台積電的台股') return facts(
+    m.exTsmc && row('台積電貢獻', '推算', h('td', { class: dir(m.exTsmc.contribution) }, signed(m.exTsmc.contribution, ' 點'))),
+    m.exTsmc && row('其他股票合計', '推算', pctCell(m.exTsmc.restPct)),
+    m.breadth && row('上漲／下跌家數', '上市股票', h('td', {}, `${m.breadth.up}／${m.breadth.down}`)));
+  if (topic === '台積電 ADR' && m.adr) return facts(
+    row('ADR 換算台股價格', `美股 ${m.adr.adrDate.slice(5).replace('-', '/')}`, h('td', {}, `${num(m.adr.inTwd, 0)} 元`)),
+    row('和台股收盤的差距', `台股 ${m.adr.twDate.slice(5).replace('-', '/')}`, pctCell(m.adr.premiumPct)));
+  return null;
+}
+
+function health(items, m) {
+  if (!items?.length) return null;
+  return [h('h2', {}, '台股體檢'), h('p', { class: 'meta', style: 'margin:-.5rem 0 .75rem' }, '點開標題可以看說明和數字。'), items.map((i) => card(i, h('span', { class: 'tag' }, i.topic, '，', h('strong', { class: effectClass(i.effect) }, i.effect)),
+    h('p', {}, i.body), healthFacts(i.topic, m), sourceLine(i)))];
+}
+
+function reviewSection(v, rel) {
+  if (!v) return null;
+  const label = (i) => (i.done ? (i.hit ? '符合' : '不符') : '進行中');
+  const base = rel?.bands ? `過去十年任選四週，漲超過 ${v.band}% 占 ${rel.bands['偏多']}%，漲跌 ${v.band}% 以內占 ${rel.bands['中性']}%，跌超過 ${v.band}% 占 ${rel.bands['偏保守']}%。符合率要高於這些比例，預估才有參考價值。` : null;
+  return [h('h2', {}, '判斷回顧'),
+    h('p', {}, v.total ? `已經滿四週的預估有 ${v.total} 次，其中 ${v.hits} 次符合實際走勢（${Math.round((v.hits / v.total) * 100)}%）。` : v.nextDue ? `還沒有滿四週的預估。第一筆結果會在 ${Number(v.nextDue.slice(5, 7))} 月 ${Number(v.nextDue.slice(8))} 日之後出現。` : '還沒有預估。'),
+    v.items.length ? fold('看每一次預估', h('p', {}, `四週後漲超過 ${v.band}% 算「偏多」，跌超過 ${v.band}% 算「偏保守」，其他算「中性」。每天的預估期間互相重疊，所以次數多不代表都是獨立的結果。`), base ? h('p', {}, base) : null,
+      h('table', {}, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, '日期與預估'), h('th', { scope: 'col' }, '台股漲跌'), h('th', { scope: 'col' }, '結果'))),
+        h('tbody', {}, v.items.map((i) => h('tr', {}, h('th', { scope: 'row' }, i.stance, h('small', {}, ` ${i.date.slice(5).replace('-', '/')}`)), pctCell(i.pct), h('td', {}, label(i))))))) : null];
+}
+
+async function renderReport(r, latest = false) {
+  const optional = (path) => getJSON(path).catch(() => null);
+  const [rel, past] = r.outlook ? await Promise.all([optional('relations.json'), latest ? optional('data/review.json') : null]) : [null, null];
   const m = r.market ?? {};
   show(
     h('h1', {}, r.title),
@@ -129,22 +184,21 @@ async function renderReport(r) {
     r.kind === 'basic' ? h('p', { class: 'notice' }, '今天的產業分析沒有準時完成，先提供市場數據與新聞標題。') : null,
     r.summary?.length ? h('ul', { class: 'points' }, r.summary.map((s) => h('li', {}, s))) : null,
     focus(r.focus),
-    macro(r.macro),
     outlook(r.outlook, rel),
+    reviewSection(past, rel),
+    health(r.health, m),
+    macro(r.macro),
     advice(r.advice),
     industries('台灣產業', r.taiwan),
     industries('全球產業', r.global),
     h('h2', {}, '市場數據'),
     m.missing?.length ? h('p', { class: 'notice' }, `以下資料今天沒有取得：${m.missing.join('、')}`) : null,
     quoteTable(m.twDate ? `台灣（${m.twDate} 收盤）` : '台灣', m.tw),
-    institutions(m.institutions),
-    quoteTable('台積電與台灣 AI 供應鏈（元）', m.aiTw),
-    quoteTable('全球 AI 相關公司（美元）', m.aiGlobal),
-    quoteTable('全球股市', m.global),
-    quoteTable('公債殖利率（%）', m.rates),
-    quoteTable('黃金、玉米與原物料', m.commodities),
-    quoteTable('匯率與其他', m.macro),
-    sectorBars(m.sectors),
+    fold('台積電與 AI 相關公司', quoteTable('台積電與台灣 AI 供應鏈（元）', m.aiTw), quoteTable('全球 AI 相關公司（美元）', m.aiGlobal)),
+    fold('全球股市', quoteTable('主要指數', m.global)),
+    fold('利率、黃金、玉米與原物料', quoteTable('公債殖利率（%）', m.rates), quoteTable('原物料', m.commodities)),
+    fold('匯率與其他', quoteTable('報價', m.macro)),
+    fold('三大法人與類股漲跌', institutions(m.institutions), sectorBars(m.sectors)),
     r.watch?.length ? [h('h2', {}, '接下來留意'), h('ul', { class: 'list' }, r.watch.map((w) => h('li', {}, w)))] : null,
     r.headlines?.length ? [h('h2', {}, '新聞標題'), h('ul', { class: 'list' }, r.headlines.map((x) => h('li', {}, link(x))))] : null,
     h('p', { class: 'foot' }, '本報告由程式與 AI 自動整理公開資訊，可能有誤或延遲。投資建議是一般性看法，不是個人化的投資顧問服務，請自行判斷並承擔風險。'),
@@ -154,7 +208,7 @@ async function renderReport(r) {
 async function today() {
   const list = await getJSON('data/index.json');
   if (!list.length) return show(h('h1', {}, '每日產業投資報告'), h('p', { class: 'empty' }, '還沒有報告。第一份會在明天早上出現。'));
-  await renderReport(await getJSON(`data/reports/${list[0].date}.json`));
+  await renderReport(await getJSON(`data/reports/${list[0].date}.json`), true);
 }
 
 async function history() {

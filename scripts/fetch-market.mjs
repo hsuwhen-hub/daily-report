@@ -1,6 +1,8 @@
 // 抓取市場數據與新聞標題，存成 market/日期.json。個別來源失敗時記在 missing，不中斷其他來源。
-import { taipeiDate, writeJSON } from './lib.mjs';
-import { parseYahoo, parseTwseIndex, parseTpex, parseInstitutions, parseRSS } from './parse.mjs';
+import { readdir } from 'node:fs/promises';
+import { taipeiDate, readJSON, writeJSON } from './lib.mjs';
+import { get, pause } from './http.mjs';
+import { parseYahoo, parseTwseIndex, parseTpex, parseInstitutions, parseRSS, parseValuation, percentile, parseMargin, parseBreadth, parseForeignFutures, parseTaiexMonth, exTsmc, adrPremium } from './parse.mjs';
 
 const GLOBAL = [['^GSPC', '標普 500'], ['^IXIC', '那斯達克'], ['^DJI', '道瓊'], ['^SOX', '費城半導體'], ['TSM', '台積電 ADR'], ['^STOXX50E', '歐洲 STOXX 50'], ['^N225', '日經 225'], ['^KS11', '韓國 KOSPI'], ['^HSI', '香港恆生'], ['000001.SS', '上證指數']];
 const AI_TW = [['2330.TW', '台積電', 0], ['2317.TW', '鴻海', 1], ['2382.TW', '廣達', 1], ['2454.TW', '聯發科', 0], ['2308.TW', '台達電', 0], ['3711.TW', '日月光投控', 1]];
@@ -9,19 +11,6 @@ const RATES = [['^IRX', '美國 3 個月期國庫券', 2, 'pt'], ['^FVX', '美�
 const COMMODITIES = [['GC=F', '黃金（美元／盎司）', 1], ['SI=F', '白銀（美元／盎司）', 2], ['HG=F', '銅（美元／磅）', 3], ['CL=F', '西德州原油（美元／桶）', 2], ['ZC=F', '玉米（美分／英斗）', 2], ['ZW=F', '小麥（美分／英斗）', 2], ['ZS=F', '黃豆（美分／英斗）', 2]];
 const MACRO = [['TWD=X', '美元兌台幣', 3], ['JPY=X', '美元兌日圓', 2], ['DX-Y.NYB', '美元指數', 2], ['^VIX', '美股波動指數 VIX', 2], ['BTC-USD', '比特幣（美元）', 0]];
 const NEWS = ['台股 產業 when:1d', '半導體 AI 供應鏈 when:1d', '美股 企業 when:1d', '全球 產業 投資 when:1d', '台積電 AI 需求 when:1d', '油價 中東 when:1d', '國際 地緣政治 關稅 when:1d', 'Fed 升息 利率 when:1d', '黃金 玉米 原物料 when:1d'];
-
-async function get(url, as = 'json') {
-  let last;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    if (attempt) await new Promise((r) => setTimeout(r, 2000 * attempt));
-    try {
-      const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; daily-report)' }, signal: AbortSignal.timeout(20000) });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      return await res[as]();
-    } catch (err) { last = err; }
-  }
-  throw last;
-}
 
 const missing = [];
 async function part(name, fn) {
@@ -37,7 +26,7 @@ async function latestTwse() {
     const day = taipeiDate(new Date(Date.now() - back * 86400000)).replaceAll('-', '');
     const r = parseTwseIndex(await get(`https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=${day}&type=IND&response=json`));
     if (r) return r;
-    await new Promise((ok) => setTimeout(ok, 1500));
+    await pause(1500);
   }
   throw new Error('15 天內找不到交易日');
 }
@@ -56,17 +45,83 @@ async function taiwan() {
   return { twse, inst, tpex };
 }
 
+const TWSE = 'https://www.twse.com.tw/rwd/zh';
+const compact = (d) => d.replaceAll('-', '');
+const date = taipeiDate();
+
+// 前一份市場檔，用來沿用已抓過的歷史，減少對證交所的請求
+async function previous() {
+  const files = (await readdir('market')).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f) && f < `${date}.json`).sort();
+  return files.length ? readJSON(`market/${files.at(-1)}`) : {};
+}
+
+// 資金動向、估值、漲跌家數。證交所的請求要依序並間隔，太快會被擋
+async function taiwanDetail(twDate) {
+  const before = await previous();
+  const history = await part('加權指數歷史', async () => {
+    const old = await readJSON('market-config/taiex.json', []);
+    const months = [new Date(Date.parse(twDate) - 31 * 86400000).toISOString().slice(0, 7), twDate.slice(0, 7)];
+    const fresh = [];
+    for (const m of new Set(months)) { fresh.push(...parseTaiexMonth(await get(`${TWSE}/afterTrading/FMTQIK?date=${compact(m)}01&response=json`))); await pause(1500); }
+    const merged = [...new Map([...old, ...fresh].map((d) => [d.date, d])).values()].sort((a, b) => a.date.localeCompare(b.date));
+    await writeJSON('market-config/taiex.json', merged);
+    return merged;
+  });
+  const days = (history ?? []).filter((d) => d.date <= twDate).slice(-10).map((d) => d.date);
+  const flows = await part('法人十日買賣超', async () => {
+    const known = new Map((before.flows ?? []).map((f) => [f.date, f]));
+    const out = [];
+    for (const d of days) {
+      if (!known.has(d)) {
+        const r = parseInstitutions(await get(`${TWSE}/fund/BFI82U?type=day&dayDate=${compact(d)}&response=json`));
+        if (r.date !== d) throw new Error(`日期不符：${r.date}`);
+        known.set(d, { date: d, foreign: r.rows[0].net, trust: r.rows[1].net, dealer: r.rows[2].net });
+        await pause(1500);
+      }
+      out.push(known.get(d));
+    }
+    return out;
+  });
+  const margin = await part('融資餘額', async () => {
+    const at = async (d) => { const r = parseMargin(await get(`${TWSE}/marginTrading/MI_MARGN?date=${compact(d)}&selectType=MS&response=json`)); await pause(1500); return r; };
+    const now = await at(twDate);
+    const then = days.length === 10 ? await at(days[0]) : null;
+    return { ...now, since: then?.date ?? null, changePct: then ? (now.value / then.value - 1) * 100 : null };
+  });
+  const breadth = await part('漲跌家數', async () => { const r = parseBreadth(await get(`${TWSE}/afterTrading/MI_INDEX?date=${compact(twDate)}&type=MS&response=json`)); await pause(1500); return r; });
+  const valuation = await part('台股估值', async () => {
+    const now = parseValuation(await get(`${TWSE}/afterTrading/BWIBBU_d?date=${compact(twDate)}&selectType=ALL&response=json`));
+    if (!now) throw new Error('沒有資料');
+    const past = await readJSON('market-config/valuation-history.json', []);
+    const compare = (key) => ({ now: now[key], median: past.length ? [...past.map((p) => p[key])].sort((a, b) => a - b)[past.length >> 1] : null, percentile: past.length ? percentile(past.map((p) => p[key]), now[key]) : null });
+    return { date: now.date, months: past.length, pe: compare('pe'), pb: compare('pb'), yield: compare('yield'), tsmcPe: compare('tsmcPe') };
+  });
+  const futures = await part('外資期貨部位', async () => {
+    const now = parseForeignFutures(await get('https://openapi.taifex.com.tw/v1/MarketDataOfMajorInstitutionalTradersDetailsOfFuturesContractsBytheDate'));
+    return [...(before.futures ?? []).filter((f) => f.date !== now.date), now].slice(-10);
+  });
+  return { flows, margin, breadth, valuation, futures };
+}
+
 const [{ twse, inst, tpex }, aiTw, aiGlobal, global, rates, commodities, macro, news] = await Promise.all([
   taiwan(), yahoo(AI_TW), yahoo(AI_GLOBAL), yahoo(GLOBAL), yahoo(RATES), yahoo(COMMODITIES), yahoo(MACRO),
   Promise.all(NEWS.map((q) => part(`新聞（${q.split(' ')[0]}）`, async () =>
     parseRSS(await get(`https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant`, 'text'), 6)))),
 ]);
 
-const date = taipeiDate();
+const detail = twse ? await taiwanDetail(twse.date) : {};
+const find = (list, name) => list.find((q) => q?.name === name);
+const tsmc = find(aiTw, '台積電');
+const weight = await readJSON('market-config/tsmc-weight.json');
+const rest = twse && tsmc?.date === twse.date ? { ...exTsmc({ taiex: twse.taiex, tsmc, pointPerDollar: weight.pointPerDollar }), weightPct: weight.weightPct, asOf: weight.asOf } : null;
+const adr = find(global, '台積電 ADR'), usdtwd = find(macro, '美元兌台幣');
+const adrGap = adr && usdtwd && tsmc ? { ...adrPremium({ adr: adr.price, usdtwd: usdtwd.price, tsmc: tsmc.price }), adrDate: adr.date, twDate: tsmc.date } : null;
+
 const out = {
   date, fetchedAt: new Date().toISOString(),
   twDate: twse?.date ?? tpex?.date ?? null,
   tw: [twse?.taiex, tpex?.quote].filter(Boolean),
+  ...detail, exTsmc: rest, adr: adrGap,
   institutions: inst, sectors: twse?.sectors ?? null, aiTw: aiTw.filter(Boolean), aiGlobal: aiGlobal.filter(Boolean), global: global.filter(Boolean), rates: rates.filter(Boolean), commodities: commodities.filter(Boolean), macro: macro.filter(Boolean), missing,
   headlines: news.filter(Boolean).flat().filter((x, i, a) => a.findIndex((y) => y.title === x.title) === i),
 };

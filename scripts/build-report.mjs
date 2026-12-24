@@ -2,6 +2,7 @@
 // 加上 --fallback：今天沒有分析時，用數據與新聞標題產生簡易版。
 import { readdir } from 'node:fs/promises';
 import { readJSON, writeJSON, taipeiDate } from './lib.mjs';
+import { review } from './review.mjs';
 import { validateContent } from './validate.mjs';
 
 const names = async (dir) => (await readdir(dir).catch(() => [])).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).map((f) => f.slice(0, 10));
@@ -36,6 +37,15 @@ if (fallback && !good.has(today)) {
     headlines, market: rest,
   });
 }
+
+// 只回顧有預估的報告；基準日用當時最近的台股交易日
+const forecasts = [];
+for (const date of good) {
+  const { outlook } = await readJSON(`content/${date}.json`);
+  const { twDate } = await readJSON(`market/${date}.json`, {});
+  if (outlook && twDate) forecasts.push({ date, twDate, stance: outlook.stance });
+}
+await writeJSON('site/data/review.json', review(forecasts, await readJSON('market-config/taiex.json', [])));
 
 const index = [];
 for (const date of (await names('site/data/reports')).sort().reverse()) {

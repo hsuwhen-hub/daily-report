@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseYahoo, parseTwseIndex, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
-import { validateContent, FOCUS_AREAS } from '../scripts/validate.mjs';
+import { review } from '../scripts/review.mjs';
+import { parseValuation, percentile, parseMargin, parseBreadth, parseForeignFutures, exTsmc, adrPremium, parseYahoo, parseTwseIndex, parseInstitutions, parseRSS, toISODate } from '../scripts/parse.mjs';
+import { validateContent, FOCUS_AREAS, HEALTH_TOPICS } from '../scripts/validate.mjs';
 import { decodeSubscriptions, buildPayload } from '../scripts/push-lib.mjs';
 
 test('日期：民國與西元', () => {
@@ -37,6 +38,7 @@ test('分析內容沒有來源就擋下', () => {
   const item = { industry: 'a', headline: 'b', body: 'c', sources: [{ title: 't', url: 'https://x.y' }] };
   const ok = { date: '2026-12-25', title: 't', generatedAt: '2026-12-24T23:00:00Z', summary: ['s'], taiwan: [item], global: [item],
     focus: FOCUS_AREAS.map((area) => ({ ...item, area, impact: 'i', effect: '中性' })),
+    health: HEALTH_TOPICS.map((topic) => ({ ...item, topic, effect: '中性' })),
     outlook: { horizon: 'h', stance: '中性', confidence: '低', view: 'v', scenarios: [{ name: 'a', text: 'b' }, { name: 'a', text: 'b' }], signals: Array(4).fill({ name: 'n', reading: 'r', effect: '中性', why: 'w' }) },
     macro: { items: [{ ...item, topic: 'a' }] }, advice: [{ area: 'a', horizon: 'b', stance: '中性', view: 'v', reasons: ['r'], risks: ['k'], changeIf: 'c' }] };
   assert.deepEqual(validateContent(ok, '2026-12-25'), []);
@@ -52,4 +54,25 @@ test('推播：訂閱碼來回轉換，內容標為無聲且網址完整', () =>
   assert.throws(() => decodeSubscriptions('abc'));
   const p = buildPayload({ date: '2026-12-25', title: 't', summary: ['s'] }, 'https://u.github.io/r/');
   assert.equal(p.notification.silent, true); assert.equal(p.notification.navigate, 'https://u.github.io/r/#/r/2026-12-25');
+});
+test('估值：依欄名取值、略過虧損公司，休市日回傳 null', () => {
+  const r = parseValuation({ stat: 'OK', date: '20261224', fields: ['證券代號', '殖利率(%)', '本益比', '股價淨值比'], data: [['1', '1', '10', '1'], ['2', '3', '-', '2'], ['2330', '0.00', '1,020', '3']] });
+  assert.equal(r.pe, 515); assert.equal(r.pb, 2); assert.equal(r.yield, 2); assert.equal(r.tsmcPe, 1020);
+  assert.equal(parseValuation({ stat: '沒有符合條件的資料' }), null);
+  assert.equal(percentile([1, 2, 3, 4], 3.5), 75);
+});
+test('融資、漲跌家數、外資期貨', () => {
+  assert.equal(parseMargin({ stat: 'OK', date: '20261224', tables: [{ data: [['融資金額(仟元)', '', '', '', '1', '420,395,390']] }] }).value, 420395390000);
+  assert.deepEqual(parseBreadth({ tables: [{}, { title: '漲跌證券數合計', data: [['上漲(漲停)', '5,024(48)', '651(18)'], ['下跌(跌停)', '1', '321(1)'], ['持平', '1', '105']] }] }), { up: 651, down: 321, flat: 105 });
+  assert.equal(parseForeignFutures([{ Date: '20261223', ContractCode: '臺股期貨', Item: '外資及陸資', 'OpenInterest(Net)': '-98603' }]).net, -98603);
+});
+test('扣掉台積電與 ADR 價差', () => {
+  const r = exTsmc({ taiex: { price: 110, change: 10 }, tsmc: { price: 12, change: 2 }, pointPerDollar: 4 });
+  assert.equal(r.contribution, 8); assert.ok(Math.abs(r.restPct - 2 / 60 * 100) < 1e-9);
+  assert.equal(adrPremium({ adr: 50, usdtwd: 30, tsmc: 250 }).premiumPct, 19.999999999999996);
+});
+test('判斷回顧：滿四週才計分，門檻 3%', () => {
+  const closes = [{ date: '2026-01-02', close: 100 }, { date: '2026-01-05', close: 100 }, { date: '2026-01-30', close: 104 }];
+  const r = review([{ date: '2026-01-03', twDate: '2026-01-02', stance: '偏多' }, { date: '2026-01-06', twDate: '2026-01-05', stance: '中性' }], closes);
+  assert.equal(r.total, 1); assert.equal(r.hits, 1); assert.equal(r.items[0].done, false); assert.equal(r.nextDue, '2026-02-02');
 });
