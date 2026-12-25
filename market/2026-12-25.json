@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "fetchedAt": "2026-12-24T20:51:11.072Z",
+  "fetchedAt": "2026-12-25T02:39:55.130Z",
   "twDate": "2026-12-24",
   "tw": [
     {
@@ -115,297 +115,11 @@
   },
   "futures": [
     {
-      "date": "2026-12-23",
-      "net": -98603
+      "date": "2026-12-24",
+      "net": -99484
     }
   ],
-  "stockFlows": {
-    "2026-12-18": {
-      "1303": {
-        "foreign": 18644993,
-        "trust": -29382536,
-        "total": -11452094
-      },
-      "2308": {
-        "foreign": 1633010,
-        "trust": 170608,
-        "total": 1792397
-      },
-      "2317": {
-        "foreign": 2891897,
-        "trust": 13271665,
-        "total": 16522031
-      },
-      "2330": {
-        "foreign": 6480117,
-        "trust": -2788631,
-        "total": 4572542
-      },
-      "2382": {
-        "foreign": -19456023,
-        "trust": 23235687,
-        "total": 3693863
-      },
-      "2412": {
-        "foreign": 2024309,
-        "trust": -319555,
-        "total": 2095385
-      },
-      "2454": {
-        "foreign": 1882992,
-        "trust": -742335,
-        "total": 1172760
-      },
-      "2603": {
-        "foreign": 2800040,
-        "trust": -1932500,
-        "total": 1058202
-      },
-      "2881": {
-        "foreign": 4412696,
-        "trust": -8761191,
-        "total": -3984649
-      },
-      "3711": {
-        "foreign": 2317035,
-        "trust": -2747905,
-        "total": -301213
-      },
-      "0050": {
-        "foreign": 10233925,
-        "trust": 1870000,
-        "total": 28807348
-      }
-    },
-    "2026-12-21": {
-      "1303": {
-        "foreign": 33138432,
-        "trust": -28485000,
-        "total": 6565044
-      },
-      "2308": {
-        "foreign": 192883,
-        "trust": 1300071,
-        "total": 1529601
-      },
-      "2317": {
-        "foreign": -3282728,
-        "trust": 10792803,
-        "total": 8423740
-      },
-      "2330": {
-        "foreign": 6388746,
-        "trust": 583365,
-        "total": 8944482
-      },
-      "2382": {
-        "foreign": -13308585,
-        "trust": 15910322,
-        "total": 2265811
-      },
-      "2412": {
-        "foreign": 6924402,
-        "trust": 432161,
-        "total": 7599393
-      },
-      "2454": {
-        "foreign": 2062942,
-        "trust": -90426,
-        "total": 2306011
-      },
-      "2603": {
-        "foreign": 4003712,
-        "trust": -1402164,
-        "total": 3004260
-      },
-      "2881": {
-        "foreign": 8143566,
-        "trust": -8495036,
-        "total": 102154
-      },
-      "3711": {
-        "foreign": 7396804,
-        "trust": -3598331,
-        "total": 4114360
-      },
-      "0050": {
-        "foreign": 3937244,
-        "trust": 2200000,
-        "total": 54017062
-      }
-    },
-    "2026-12-22": {
-      "1303": {
-        "foreign": 18284583,
-        "trust": -23736308,
-        "total": -4569931
-      },
-      "2308": {
-        "foreign": -867043,
-        "trust": 65929,
-        "total": -821347
-      },
-      "2317": {
-        "foreign": -8239321,
-        "trust": 10347519,
-        "total": 2259511
-      },
-      "2330": {
-        "foreign": -6569925,
-        "trust": 343492,
-        "total": -5481602
-      },
-      "2382": {
-        "foreign": -12523235,
-        "trust": 15484809,
-        "total": 1998165
-      },
-      "2412": {
-        "foreign": 933103,
-        "trust": 369379,
-        "total": 1675352
-      },
-      "2454": {
-        "foreign": 558034,
-        "trust": -357700,
-        "total": 188507
-      },
-      "2603": {
-        "foreign": -1583738,
-        "trust": 1171069,
-        "total": -439441
-      },
-      "2881": {
-        "foreign": 4502965,
-        "trust": -7427469,
-        "total": -2745542
-      },
-      "3711": {
-        "foreign": 131439,
-        "trust": -2356380,
-        "total": -2200695
-      },
-      "0050": {
-        "foreign": -13585376,
-        "trust": 1620000,
-        "total": -25294377
-      }
-    },
-    "2026-12-23": {
-      "1303": {
-        "foreign": 27223038,
-        "trust": -24194794,
-        "total": 3843521
-      },
-      "2308": {
-        "foreign": -880004,
-        "trust": -142079,
-        "total": -1022639
-      },
-      "2317": {
-        "foreign": -8561453,
-        "trust": 8329087,
-        "total": 134561
-      },
-      "2330": {
-        "foreign": -3410843,
-        "trust": -66728,
-        "total": -3039726
-      },
-      "2382": {
-        "foreign": -7004012,
-        "trust": 15449531,
-        "total": 7939839
-      },
-      "2412": {
-        "foreign": 2489491,
-        "trust": 954650,
-        "total": 3581395
-      },
-      "2454": {
-        "foreign": -53565,
-        "trust": -638301,
-        "total": -719716
-      },
-      "2603": {
-        "foreign": -1537878,
-        "trust": 1463084,
-        "total": 51684
-      },
-      "2881": {
-        "foreign": 5571566,
-        "trust": -7319113,
-        "total": -1504376
-      },
-      "3711": {
-        "foreign": 358006,
-        "trust": -3148390,
-        "total": -2844671
-      },
-      "0050": {
-        "foreign": -36851356,
-        "trust": 4300000,
-        "total": -87746638
-      }
-    },
-    "2026-12-24": {
-      "1303": {
-        "foreign": 20219309,
-        "trust": -23699000,
-        "total": -1714337
-      },
-      "2308": {
-        "foreign": 861871,
-        "trust": -107398,
-        "total": 884756
-      },
-      "2317": {
-        "foreign": -7023422,
-        "trust": 12527779,
-        "total": 6246045
-      },
-      "2330": {
-        "foreign": 3014681,
-        "trust": 134312,
-        "total": 3801919
-      },
-      "2382": {
-        "foreign": -5460021,
-        "trust": 13246244,
-        "total": 7645779
-      },
-      "2412": {
-        "foreign": -21201,
-        "trust": -763883,
-        "total": -543316
-      },
-      "2454": {
-        "foreign": 499549,
-        "trust": -514254,
-        "total": 172495
-      },
-      "2603": {
-        "foreign": -1362671,
-        "trust": 926227,
-        "total": -302975
-      },
-      "2881": {
-        "foreign": 8530503,
-        "trust": -12480000,
-        "total": -3304676
-      },
-      "3711": {
-        "foreign": 3466099,
-        "trust": -2594800,
-        "total": 796622
-      },
-      "0050": {
-        "foreign": 2957345,
-        "trust": 3188000,
-        "total": 20025956
-      }
-    }
-  },
+  "stockFlows": null,
   "stocks": [
     {
       "id": "0050",
@@ -426,12 +140,7 @@
       "revenue": null,
       "earnings": null,
       "valuation": null,
-      "flow": {
-        "days": 5,
-        "foreign": -33308218,
-        "trust": 13178000,
-        "total": -10190649
-      }
+      "flow": null
     },
     {
       "id": "2330",
@@ -470,12 +179,7 @@
         "median": 23.21,
         "percentile": 43
       },
-      "flow": {
-        "days": 5,
-        "foreign": 5902776,
-        "trust": -1794190,
-        "total": 8797615
-      }
+      "flow": null
     },
     {
       "id": "2454",
@@ -514,12 +218,7 @@
         "median": 20.22,
         "percentile": 88
       },
-      "flow": {
-        "days": 5,
-        "foreign": 4949952,
-        "trust": -2343016,
-        "total": 3120057
-      }
+      "flow": null
     },
     {
       "id": "3711",
@@ -558,12 +257,7 @@
         "median": 19.12,
         "percentile": 78
       },
-      "flow": {
-        "days": 5,
-        "foreign": 13669383,
-        "trust": -14445806,
-        "total": -435597
-      }
+      "flow": null
     },
     {
       "id": "2317",
@@ -602,12 +296,7 @@
         "median": 13.28,
         "percentile": 52
       },
-      "flow": {
-        "days": 5,
-        "foreign": -24215027,
-        "trust": 55268853,
-        "total": 33585888
-      }
+      "flow": null
     },
     {
       "id": "2382",
@@ -646,12 +335,7 @@
         "median": 15.76,
         "percentile": 30
       },
-      "flow": {
-        "days": 5,
-        "foreign": -57751876,
-        "trust": 83326593,
-        "total": 23543457
-      }
+      "flow": null
     },
     {
       "id": "2308",
@@ -690,12 +374,7 @@
         "median": 26.55,
         "percentile": 68
       },
-      "flow": {
-        "days": 5,
-        "foreign": 940717,
-        "trust": 1287131,
-        "total": 2362768
-      }
+      "flow": null
     },
     {
       "id": "2881",
@@ -734,12 +413,7 @@
         "median": 11.85,
         "percentile": 55
       },
-      "flow": {
-        "days": 5,
-        "foreign": 31161296,
-        "trust": -44482809,
-        "total": -11437089
-      }
+      "flow": null
     },
     {
       "id": "2412",
@@ -778,12 +452,7 @@
         "median": 26.47,
         "percentile": 98
       },
-      "flow": {
-        "days": 5,
-        "foreign": 12350104,
-        "trust": 672752,
-        "total": 14408209
-      }
+      "flow": null
     },
     {
       "id": "1303",
@@ -822,12 +491,7 @@
         "median": 48.19,
         "percentile": 28
       },
-      "flow": {
-        "days": 5,
-        "foreign": 117510355,
-        "trust": -129497638,
-        "total": -7327797
-      }
+      "flow": null
     },
     {
       "id": "2603",
@@ -866,12 +530,7 @@
         "median": 3.93,
         "percentile": 82
       },
-      "flow": {
-        "days": 5,
-        "foreign": 2319465,
-        "trust": 225716,
-        "total": 3371730
-      }
+      "flow": null
     }
   ],
   "watch": {
@@ -885,8 +544,8 @@
     "asOf": "2026-10-30"
   },
   "adr": {
-    "inTwd": 2297.038551465515,
-    "premiumPct": 8.350875069128062,
+    "inTwd": 2296.4816158581525,
+    "premiumPct": 8.324604521610969,
     "adrDate": "2026-12-24",
     "twDate": "2026-12-24"
   },
@@ -1232,39 +891,39 @@
     },
     {
       "name": "日經 225",
-      "price": 60615.39,
-      "change": 418.7610937499994,
-      "monthChange": 1970.7610937499994,
-      "monthPct": 3.3605142201521776,
-      "changePct": 0.6956553902747218,
-      "date": "2026-12-24"
+      "price": 60360.98828125,
+      "change": -254.40234375,
+      "monthChange": 3349.3671875,
+      "monthPct": 5.874885020358045,
+      "changePct": -0.4196992564543091,
+      "date": "2026-12-25"
     },
     {
       "name": "韓國 KOSPI",
-      "price": 5246.43,
-      "change": 22.99005859375029,
-      "monthChange": 240.4002148437503,
-      "monthPct": 4.8022130343007285,
-      "changePct": 0.4401325343382991,
+      "price": 5246.43017578125,
+      "change": 22.990234375,
+      "monthChange": 240.400390625,
+      "monthPct": 4.802216545691129,
+      "changePct": 0.4401358995775223,
       "date": "2026-12-24"
     },
     {
       "name": "香港恆生",
-      "price": 22697.41,
-      "change": 103.91976562499985,
-      "monthChange": 477.75960937499985,
-      "monthPct": 2.1501670862318356,
-      "changePct": 0.45995445832840165,
+      "price": 22697.41015625,
+      "change": 103.919921875,
+      "monthChange": 477.759765625,
+      "monthPct": 2.1501677894382176,
+      "changePct": 0.4599551498992857,
       "date": "2026-12-24"
     },
     {
       "name": "上證指數",
-      "price": 3583.724,
-      "change": 5.09704687500016,
-      "monthChange": 35.35510351562516,
-      "monthPct": 0.9963762096622419,
-      "changePct": 0.142430237679544,
-      "date": "2026-12-24"
+      "price": 3581.509765625,
+      "change": -2.21435546875,
+      "monthChange": 105.039794921875,
+      "monthPct": 3.0214497984180966,
+      "changePct": -0.06178922801887385,
+      "date": "2026-12-25"
     }
   ],
   "rates": [
@@ -1388,22 +1047,22 @@
   "macro": [
     {
       "name": "美元兌台幣",
-      "price": 32.99300003051758,
-      "change": -0.08489990234375,
-      "monthChange": 0.144500732421875,
-      "monthPct": 0.43990056017644275,
-      "changePct": -0.2566665432692901,
-      "date": "2026-12-24",
+      "price": 32.98500061035156,
+      "change": -0.06869888305664062,
+      "monthChange": 0.06399917602539062,
+      "monthPct": 0.19440227586351444,
+      "changePct": -0.20784022396748972,
+      "date": "2026-12-25",
       "digits": 3
     },
     {
       "name": "美元兌日圓",
-      "price": 161.89999389648438,
-      "change": 0.2910003662109375,
-      "monthChange": 2.8909912109375,
-      "monthPct": 1.8181305222413569,
-      "changePct": 0.18006446290776867,
-      "date": "2026-12-24",
+      "price": 161.86900329589844,
+      "change": 0.05999755859375,
+      "monthChange": 2.6070098876953125,
+      "monthPct": 1.636931594227442,
+      "changePct": 0.037079245571260376,
+      "date": "2026-12-25",
       "digits": 2
     },
     {
@@ -1428,16 +1087,18 @@
     },
     {
       "name": "比特幣（美元）",
-      "price": 48342.51171875,
-      "change": 1343.7265625,
-      "monthChange": -11405.25390625,
-      "monthPct": -19.089004897411176,
-      "changePct": 2.8590665865781606,
-      "date": "2026-12-24",
+      "price": 49539.6484375,
+      "change": 2540.86328125,
+      "monthChange": -10838.55078125,
+      "monthPct": -17.951099770269675,
+      "changePct": 5.406231826637142,
+      "date": "2026-12-25",
       "digits": 0
     }
   ],
-  "missing": [],
+  "missing": [
+    "個股法人買賣超"
+  ],
   "headlines": [
     {
       "title": "台股基金 今年來績效大洗牌 - 中時新聞網",
@@ -1445,29 +1106,39 @@
       "published": "Thu, 24 Dec 2026 20:10:00 GMT"
     },
     {
+      "title": "台股迎「5大利多、6大利空」試煉　明年Q1仍處餘震期 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeTNkaTFDZHBiX3FManpuNXlQQkZPc3hnRlpkOXRmR1Q1TDgyNUFKT0xnT0lJLTF2X29MY0w4RHBGdGdwc3JxaGFMZE91RU9UNkHSAVBBVV95cUxOUXhOMGtPcl95Zkl2aEtEOHZuZi1BUEJLaUJzU1VlYkJTVlNjc3N3bWpMQVBwei03a1BzVzJONy1Ec3Z5cWV3dl9nNWtZSGJ3RA?oc=5",
+      "published": "Thu, 24 Dec 2026 22:05:00 GMT"
+    },
+    {
       "title": "美晶片禁令衝擊供應鏈，台股震盪與產業大洗牌- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DdGpabzlHTzJBNWNmeDlidDJuc1UwQkFMWnRtYzBCQkFaWXk0d0E0NlFKREZmbnQtYjFLSk5aanctbG81QngxUFpBenJFMHlVSzBvWHAzVm9RTjE5b0ZETmZKZVduMlE5QXdTY201M0VBUFdWSzVObGJn?oc=5",
-      "published": "Thu, 24 Dec 2026 16:03:51 GMT"
+      "published": "Thu, 24 Dec 2026 16:08:18 GMT"
     },
     {
-      "title": "1月台股期指漲942點 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1BxSU5wUnZYUUl5cERodFhoZEpzRERpdVFjUjhrQ3JTb20tX0tRbGF3LVNvV2Fmc1ctclRVdFhDNG91eVh1aTNtNENfcjZob0I3S25HdjJfZFF0X2JRWGhpb2V1cTEySjJldEdtQ01VY0RETl9qWVhiWV9iVUtqdNIBX0FVX3lxTE1OREZQX19WblZMVmhTbFA4TzFmQWZQLTRsY3NaS2xLcWFmdW1JWjdDR0NLRDZQeW9HUG1CU0JWRExreDZmblo0c3dobVVMc0EzdXhISm9qWnQtay1XUFc0?oc=5",
-      "published": "Thu, 24 Dec 2026 06:08:13 GMT"
+      "title": "產能暴增2.6倍！新代7750三地新廠啟動，印度市占要從 5% 衝上 30%！ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2ZTVIUXRVZFhWY3BscHlCanoxRUx2U0RVekpNdTF5R2FoVXdVRDlXRjdObFdTMDFQZF9pUXlvN09EejZwTVVjWVlsWjBtMU40TjE2V2Z4cElyRU5WUFHSAWNBVV95cUxOTXR5QUpnNjBuaGdITmItX1ZkTVctSUJ4WHRTWUcwZkE2OGpOeUFGbHFkREYzcnBhQ21qTndVTXM1UkVVcWhWT04yeG5rakZMRkJJWjlPcmdabjhUdFJacW1wb1U?oc=5",
+      "published": "Fri, 25 Dec 2026 00:01:30 GMT"
     },
     {
-      "title": "晶圓代工漲價何時反映在毛利率？力積電先升至 48%，聯電預估均價 2027 年轉升 - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92bE5pWHJINlBqRG1WSjNWYVRLb2tVWU91eE90UGFYOEhDVFlHY3RKbVY1U2s1WUZBNTFwOWhjV3BSekhmTVRJT1AtM3ZYQnpNTG82d0prWkRiZXdnWHdjcjVkVTZmQQ?oc=5",
-      "published": "Thu, 24 Dec 2026 03:41:42 GMT"
+      "title": "台股2027該如何布局？PCB女王曝「6黑馬」 這族群竟被剔除 - 東森電視",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82dXRpQm1JUGtNby1iYmZialBkaUxweUs1WDFiMm1CWXRrcFg4MC1rYXFfOGw4TnU1akg5OXcwZHp1bXZRN0lWeFNXNHp1SFpEV1ZsTXZR?oc=5",
+      "published": "Thu, 24 Dec 2026 09:25:00 GMT"
     },
     {
-      "title": "【12/24 產業即時新聞】Switch2 族群拉回修正，權值網通與 IC 設計承壓短線震盪 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVk5LUjRqY29UZlM3em5MbV80X29NUkdRREo4R0JHV3AyeVFJUUwyQ0N1T0ZxUVlndWJoUVZUX2RNaWJacEhIX0prNVZQRER1djcwdUpqOTg2UlhsNk1oaE1XamxUSC05Sm5paUNXMXctUHZ3R0ZOcklna3dzdHU5bHJiSWlUZWJYWXd6UGFn?oc=5",
-      "published": "Thu, 24 Dec 2026 02:21:01 GMT"
+      "title": "台股挫殺1396點！法人統計過往Q4回檔若逾2成 隔年Q1勝率100% - 威傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBVVG8tUjBOa3RIQ2VJeDE4TV95SjYzdnpJUzZsV25kNjVqTC1JQnA1eVlWeTU1MWlWY2oyUk1fbUR6ako2dkFhcFJn?oc=5",
+      "published": "Thu, 24 Dec 2026 18:02:00 GMT"
     },
     {
-      "title": "AI應用全面落地 產業升級需求旺～2027年台股延續多頭格局 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2JVLU9zMjBmMk9tT1l5eTdnbzFYWXVJcWd5TXpyMnFYZkR5QmozUlh5MEh2VlJjNndTVlJZS2lON1U1UWFFZFBmS2F6ZEs1eWU0U3JsNVRMMEZBN0lxWXlYYk9jbjhEQ1gzQ2dpNVZuU1BXUVI3MjJYOXhKNHZjcTFCT1hmSEFu?oc=5",
-      "published": "Thu, 24 Dec 2026 01:13:00 GMT"
+      "title": "iKnow - 科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kTUJqYzV3TUtJblJqU2tzbHRsMExWdEtHTmpxWFFkVjFJSDZjalZzWjdsMXF4QVNJcFlhbmZ2MldIMmpQR3UxcGhEeEl1bjNYdVl3dm41djNxdw?oc=5",
+      "published": "Fri, 25 Dec 2026 01:01:28 GMT"
+    },
+    {
+      "title": "墨西哥結盟美國亞利桑那州布局晶片供應鏈 企業加速導入AI代理系統 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxQLUx6dkZIUTlMTUxyeFFZUGNOMWxSbkJXZWxCN21teGxtcW02VWE0NGlGdm84eDR5MUJrS2piN21ORlo1UHlneFVJVFZ2Ykx0bkpLd3FnU25NNWlsNm91TTNaS1c4VzlLQVdIUExVZnY5aDI4VTR5a25wUzdYcnpxZVNudlJZQWliUHhuMnEwM2FNZVMyZUdXTEIxM3Q1SG5oRnRfLWJVa1JGaUxEOVlsWWhCM3ZXczVKY25zekpoVFJWOWo0MEJOR1haWlBKSEV5QUpGZ01rYlJoZGs5N3JXYVRUN1NNWm55c0lfcXJRSGtsVUcxN0lvcFZOZE5pWDE5ampLT2ktcnc3ak1ZNkNaTWI4QmhkZFFPVG1JcWtzdFdaN2RQTW1YN0d6YU9XeDN6RFUtTEN3aHJUXy1YU3JUaGlJRHNRRjNYYm5KTGloQXQyTURraDJqLWdwbEtyMGFiMUxQd2h4Smt0SFR5UzRwckFRVGVweEtVUU55UzJ1Ukk2c2s3ZGtYRWIwcXU2ME11NTlJOXMwVjlaQklhUEU1a21DRUZkZ1BkeUJKb2FFWFhBX203eW9uUDhDcWs2dkVBSVNZS2RR?oc=5",
+      "published": "Fri, 25 Dec 2026 01:57:58 GMT"
     },
     {
       "title": "美國會通過最嚴AI晶片法案　一表看5大供應鏈影響性 - ETtoday財經雲",
@@ -1475,19 +1146,14 @@
       "published": "Thu, 24 Dec 2026 04:13:00 GMT"
     },
     {
-      "title": "美中貿易休戰晶片戰未歇，學者：AI 供應鏈迎合規新挑戰 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGZEaDdBek9ZdzUzRWN3Yzh0ZHpXZ1diYzZ3QVVaODVodndhWnRHV0M0TGYtbXFLcUp3eXZaRC1oU25pOHh0Wm00elBZWU5WOFF3NDZjY1hETXdhS1pNMjlXcGlVdzN1RDlyWmliYnR1QzdsU2hGMm1VUHhQMGlYSmdVX19IZw?oc=5",
-      "published": "Thu, 24 Dec 2026 06:02:26 GMT"
-    },
-    {
       "title": "美晶片管制添變數機械業者：需求仍強、看好AI供應鏈發展| 產經 - 中央社 CNA",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tTU9QN3ltbzFCb0g0MVZLWk5oMUIzUzVLY1RoNDExS201ZC1PckFpMlJpcWw1YXI4THg4ZVI4anp4T003cVY3X2NJajEyaDI0N2hRUHJ3UThsUzVDdHc?oc=5",
       "published": "Thu, 24 Dec 2026 11:18:00 GMT"
     },
     {
-      "title": "實體AI加速商業化 半導體與汽車供應鏈搶進機器人市場 - 電子工程專輯",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWThCOHFBZWVjaHdKZkY4RnJzQ3FrUGJlbzVSWnRoeWJQLTJmUEtkWDNQMmJUN01ITGF3SU1sT2JpWVNOSzZTS2hPOEFySmd5NlRQOVVkVWdtSHQtc3JJcy1ZUW1XYmFfd0J0Wm9XTVZKMnN1c29ZZWVMS0NpTUV2VENVUlJNcFlZRktqcUs2MEoydnFBS2dTLWcwQ0R4a25QNzdHNGRDQWd2LVpwOVpZSTNKM192WGM?oc=5",
-      "published": "Thu, 24 Dec 2026 01:02:10 GMT"
+      "title": "美中貿易休戰晶片戰未歇，學者：AI 供應鏈迎合規新挑戰 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcGZEaDdBek9ZdzUzRWN3Yzh0ZHpXZ1diYzZ3QVVaODVodndhWnRHV0M0TGYtbXFLcUp3eXZaRC1oU25pOHh0Wm00elBZWU5WOFF3NDZjY1hETXdhS1pNMjlXcGlVdzN1RDlyWmliYnR1QzdsU2hGMm1VUHhQMGlYSmdVX19IZw?oc=5",
+      "published": "Thu, 24 Dec 2026 06:02:26 GMT"
     },
     {
       "title": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？ - TradingView",
@@ -1495,14 +1161,19 @@
       "published": "Thu, 24 Dec 2026 05:06:00 GMT"
     },
     {
-      "title": "AI供應鏈擴展與金屬原物料波動交織的市場局勢[2026-12-24] - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ET2NfTi1hX1k4V2dFcENZZDdfaHVSNXdWNkJkeldUSjZNTXRZdE1TcHkwc3RPX3IzR1lqN3lkT2RzbkdiQk81MVh1UVZTYUphR1FoVTE4dnZoU192MFHSAWNBVV95cUxQYTFNdWxGd0JkVFdPNjN1MzlyMUZvbmdjZktQTjJPakVieEdvaWNGZ0dTeHRsaVBkcW9jN05jQ3VMZWxYeG13Z2pseVM2Y0pYRnRaQmxqdjBBekp5Vm52SWVUV28?oc=5",
-      "published": "Thu, 24 Dec 2026 03:29:36 GMT"
-    },
-    {
       "title": "美股基金後勁十足 法人看好明年標普500企業獲利雙位數成長 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tZkwyS0Z3MFJ3cjhkTDFIeHUxTkRvWGJiZzgtRS1iMzJsNEVsT2NXZ2R5aUdiOFh0RmZUZVlpMkhYSzNHVE8zWFZITWp2RzJiQ2fSAVdBVV95cUxPb2dwX1dGWkg0ekRVT2ZHWGwwbWVqMVZGM3JEMXFPZ0w5MDVha2hZWmpMNHh3UFVMLTdpeVR4cmpxbzB0cEVTMllpNDBELTZwR1VxVTgwUEk?oc=5",
       "published": "Thu, 24 Dec 2026 17:52:01 GMT"
+    },
+    {
+      "title": "華爾街對2027年美股前景嚴重分化！標普500目標位相差20 - 群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2xnSXR1RjljdzlfZktaOEtNclEySW9MU0FUdGdxX1cxbUlZMWdqbExqMVZhaGRQQU8wc1VXdWtDRzlOYmJsRkd4UDZibnZUaDhEQVpxSkxCVnJJUnM0OUdXVmlCRTBrZlNKbmpUbkFhNktyM3pBTV9TMTJUZGxXQkwzdzNnS1M2NmNMUDhUdw?oc=5",
+      "published": "Thu, 24 Dec 2026 23:37:03 GMT"
+    },
+    {
+      "title": "美國成為中國AI算力中心！ - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1wOExITXpneWVRWVVvYk1veXpOdnNYa0xLS1hmdld4UDBZQWJXUXNBTm84UTN3T0N2WHlpRXNmRmJsNXNpaC1vMQ?oc=5",
+      "published": "Thu, 24 Dec 2026 23:50:00 GMT"
     },
     {
       "title": "美股基金後勁十足法人看好明年標普500企業獲利雙位數成長- 股市爆料同學會 - CMoney",
@@ -1510,24 +1181,29 @@
       "published": "Thu, 24 Dec 2026 16:54:03 GMT"
     },
     {
-      "title": "NXP拿下奧斯汀2026最大辦公租約，馬斯克系企業合計近19.5萬平方英尺隨後追進 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbEhQaElvSkhNS1B6RGFwbjVLa1VLLVNQY1dvWGpsVmhGREZMbS1QeGVRY05EZ3B6b3UxVUNqQjF6MkVrSGVQYVNidFpNaEpFX2NGZGtzZVdxYnhqU1d5WVhTdTFDb1VWN2djU0c2Tkg4b0NqNTk2czI2M0VITVl5dTZ6a1hZM2UxTmV0cFNn?oc=5",
-      "published": "Thu, 24 Dec 2026 14:38:14 GMT"
+      "title": "《強勢美股特報》CWK,YELP,STEP,RES等7檔 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2hqSGdqcWdwZHh0dG00blVBMS0xaFlzaHB3ODZVRC1GVWIyS1NkeEktMzFObUt5di1VQnJOQ3o0UERRM1NFVEdGTUc0QzBEQnMxbmJ1S09DYkRjS3RsMmZXTjJwQXdYckdGTnI5OHBKNExUTnNDRWpHUzFvT0F6Tk1ZVzd0SlBfVDlsOTR6bF81dw?oc=5",
+      "published": "Thu, 24 Dec 2026 20:37:41 GMT"
     },
     {
-      "title": "2026年標普500回購規模1.2兆美元 創歷史新高 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQXBfeklpVmstSk5zWjZfdi1FNC1HZFVYbjNCbC1YN2REN1lLTGp0RnFjNDZ5ZjR4dUVOVHBzbTRsbEY5Z0xfbjlrcXhuNXNBZUZj?oc=5",
-      "published": "Thu, 24 Dec 2026 11:24:00 GMT"
+      "title": "陳立武父子，募資了！ - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE95aXB4QzloRFdTZ1g4a2g4X01DM1lFVW1UY1NOWWVQcWIxV3BlZXFXZUVoYmpUcnpmbGVsMS1WbF9MVXd4UC1VbA?oc=5",
+      "published": "Thu, 24 Dec 2026 22:42:00 GMT"
     },
     {
-      "title": "2027年股債配置比75比25 法人正向看美股、中立看台股 | 太報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEVzBqbkpSTThkT2R6cjJqS1ZMemJ5R0tlZlpheXd6dFRfdFJaaWctLWJJZGhUUDVETFZyMENMM29QbmZ2VUhsU1VVM0hMTlNTY0RadEJB?oc=5",
-      "published": "Thu, 24 Dec 2026 16:38:29 GMT"
+      "title": "全球黃金簽證告別買房移民 各國政策轉向生產性投資 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPWWxaNHdyRFBIQXJYRVNMSUozbW94eURlNUJtam1hOWZJYW1oclZhWGN4TTdOMFh1Y1R3VXd1NWljQUxmTFpkTVRMcWVlZjc5ekY2ek5lSHhYTDExeUsyU0pIQWEycDA2WnFsZzJBQnRkQ3RzdVJsc0dmTjdnaFBuYTkxWUZJSWpucHFXenRsaFJKbDRCUWtSN3BnUXpsQ2FCQnBQQ3h6d2U0T1hKUktLZEN5cGZPaWdjZjNKRW5JNmpRSmJzNHJ3aUczcWRzV3RSeU4xNm02NXROeFRETGRZdjR1ZjdGYzFmeFhrZlByY2VfUHZZWnZKOGJIcHg2T2dWVWVlNnRYZVFrUzhwMkhHamtkZFR4cDlPMDFsbnR4SG1XdXFnSkxUMVRZczhNQloyTUpndWtDS3JvQlVXd2J5eEdxb1FjS01LbGpEUmY0N1VUTHdvNk9vaXM1cXlWWjRkdW9VQ1FXRlNKUk9Rb3BWeUs3OUxKQ2pDcnZv?oc=5",
+      "published": "Thu, 24 Dec 2026 22:17:18 GMT"
     },
     {
-      "title": "川普調查白領工作外移 美企近1,800座海外中心成焦點 - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pWThPM2ZHV1FwWlZkRW5Sb05yM3VrdjFSamtScFlDd3NsRUdTS216aDdObnUxVDJKTDF0MGVpZXh5ZUE0STltN1ZNVC00UmxzdWdZb21R?oc=5",
-      "published": "Thu, 24 Dec 2026 12:24:00 GMT"
+      "title": "商務部發布報告促美國遵守世貿規則- 內地 - 香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGdpYmsyUFgyQnY2UmliRXdGUWV0YjdpbzY4QkZLVlY4S1hrNWNnMmtzeHlJeGxiUm5fUk1QeEk4SWFIeWRxMWxwU2YwajJsTERUTXpFcXh3cU9pY0hjYUlENVlYZjd5SlB6OEdSS1g0Z0RyblNB?oc=5",
+      "published": "Thu, 24 Dec 2026 20:48:15 GMT"
+    },
+    {
+      "title": "台積電投資跨世代 ESG 驅動共好社會 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNaFpHMmRTZWNobzZkNkxrZU5IeDEzbzZfSHdNYmp1Zmlxc3Z1MmxXbTdIbHdxVkF1Nnd3MmZwQ3BsRU4xVWhjVk9SaFBYYTcxZkNuUjR6bXlJd9IBX0FVX3lxTFA5MnFzZ2RMMHRxMGl6cm9mU016aGJ4ZnI2eXBvWDZtZWloUVlDbEE3SnFGZTF0dlkyaW1HT1YwN0pfSjN3RDc4MTdlWnp0dTVUSy1ta2NEcWN6NlQ2djl3?oc=5",
+      "published": "Thu, 24 Dec 2026 08:58:25 GMT"
     },
     {
       "title": "三麗鷗計劃轉型為全球娛樂帝國，重金投資電影和遊戲業務 - TradingView",
@@ -1540,29 +1216,19 @@
       "published": "Thu, 24 Dec 2026 13:22:25 GMT"
     },
     {
-      "title": "【彭永東專欄】AI投資熱潮下如何配置資產 從巴菲特哲學部署 散戶2027年投資如何趨吉避凶 - BusinessFocus",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTE1jREptczI4U052TEFjRW9hejhfOTgwQUY1ak0zdWZ6SzJQcWVRZVRSeS1SYU03WVlJbVFvdmtKOFlYZjRnYlBUV3NDLThZMDZfWFJEcnFJaE82MFpUbGlkZG5TcDhfRncxejBCN1EtZzFadDZlQlp6bk9TbEMzYUExcE1neDBGUFFHbWZjbER1azdHR1pERmlMTEtOSDl5VTM0M2kxSTFOTnNwQW53WXNsU0o4WmxweXliMlo5MFhocU5sTnpjTUdVeWR1dnlVY1I1d1h3cElZcHRKWHF3Nk1TUQ?oc=5",
-      "published": "Thu, 24 Dec 2026 10:51:33 GMT"
+      "title": "AI需求推升台積電產能利用率至97%，2/3/5奈米產線幾無空餘，2027年先進製程擬漲價5%至10% - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NSDhKX0dBZFNVNTh4U2dvUG13R3RSckhkeS1lcFJhNHN2cXV4eW5SbXhyczZQcDA4LWpJV2dKZ3hhQTRwTzJNSlhxeW1LWTNNWUJNZ1Z5UnRlZkZ6Um5pSnZ0Szl1T0o2VzRoU19tYk5PYWEyQkxFbzNR?oc=5",
+      "published": "Fri, 25 Dec 2026 00:35:00 GMT"
     },
     {
-      "title": "主動野村亞洲科技 - 基本 - ETF - MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uSzJ6eWRzcVVMQktUYTRsam9nSjBSYlNnVjRGd1owd1k0VHllWWZQT1FsTXJNSWdpLXNKVnFxYUtvdjN3ZFNaUzhNRC1Ickx0UU4wa0djSkgyQ0IzeURDYWhsN3oxbkFOc01TMUZlZzM3a3ZuSnpN?oc=5",
-      "published": "Thu, 24 Dec 2026 10:30:41 GMT"
+      "title": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQd2JIaF9WdGhfYWhQZjI3UnBHSE8zT2dOMUlEU1JsLWllOVJBTi00TG9tdEtITW5HUl9yMDB0RG1FQnpmSFFMdVFJRk1YMHNGWF9GT1pHc3BRTk5oRkNZZ0lGWVV5dTdvWE01emNIdG14Vnd1ZTFkc0hjblZYTWQtQUdXZ3V0X3N4dENsZEtTVExZOGVzbFhFbHl6TGNweEJnYi1KVFJ0ZmYtVU54aERtel9WeF93ZFg4YVdBNFZNY2RZbGExVWNSbTJjY0lWaHprUU14ZGd6ejYtbGk3Qjh1WEljbVdmVTJyWjVSUzNtY1EwZzVndm9BaXlYdG9QbXVPQnRLc1B4N1Vod1ZIYlpKTW9YWERpX1l2c2RrTzJxWElmXzJyRTA2NFhSbTlBbEJ6WU1QSnRJb2FqREFlTWc3ZVdQYjJCWlVQOEF4Z3h5dExVTTVwYlQ2NEJoMVpQRGd4aGdJNEt1dnJwU1VHQWxWTkVnQ3RZU2s4d2JMR180NEdQU0trX045WVktYnJyTHBoWE9QdVhVTlhRalgtQzBTV0diODV2V3VXYmgwSmdBX1l5c1lkZHJjaVV3eUdQWHYyWVE?oc=5",
+      "published": "Thu, 24 Dec 2026 23:45:00 GMT"
     },
     {
-      "title": "記者編輯部| 【蔡鎤銘專欄】中國製造席捲全球：第二波產業震撼 - 梅花新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iTkxqVHRPSUpKNWVlWThwSVpYS09HMkwtUmJQVjJwUklVdVdRelBORG5XazVISzFtTzl2akZ6bFdYUnlpN0VNemNWQXZFd3l4aXVLdThHUWI?oc=5",
-      "published": "Thu, 24 Dec 2026 12:02:32 GMT"
-    },
-    {
-      "title": "AI投資牽動全球經濟命脈、2027年央行面臨物價、債務與金融安全新挑戰 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JTmgyUzF3VDVyakk3Y09XM19wQ1BONXpRdUx5Y09MNlQ4bVBYT3JDWXJvSFlXcVIwaVBkWEdOQWV5dW1EaTF0S205eERDOXZFY0E?oc=5",
-      "published": "Thu, 24 Dec 2026 01:27:34 GMT"
-    },
-    {
-      "title": "1／14登場！台積電法說3焦點受矚- 財經要聞- 工商時報 - 中時新聞網",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWG1EM1FpdWpjT25WYlJtZWNMYkZlbWc2SFRST3RYYmpVTUh5Ym1EamFobTJZNXhzNXVhOERSRVBLX0NwRjh5Slc4all1T0Q0bWNsam1GWC1vN1JSeEtjTkR6OFUyLTJQSlBR?oc=5",
-      "published": "Thu, 24 Dec 2026 20:10:00 GMT"
+      "title": "台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdko1TmFZWVR1dDVOeUI2aDVrc3RZZVpWR3QtVWRWeWx2eGg0NWdRMUN6b1ROeGxjM053SEprQzFNWndlU0pCMTdBQmhaYW5MbUp1TDlmdVJONHZfZU04VnRMcTR0NXRvMWc?oc=5",
+      "published": "Thu, 24 Dec 2026 22:39:43 GMT"
     },
     {
       "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 - TechNews 科技新報",
@@ -1575,19 +1241,29 @@
       "published": "Thu, 24 Dec 2026 07:00:00 GMT"
     },
     {
-      "title": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56Si1sMFNSVGxaSzRla2tsNjc2WmJEcmRTWmFSb0QwVXdSUlA0TjcyelF5Zy01N1pEMzNYMTFvZnprUVVMZnZzX3czUlBrWWs?oc=5",
-      "published": "Thu, 24 Dec 2026 05:06:54 GMT"
+      "title": "產能利用率飆至97%！AI訂單擠爆先進製程，傳台積電2027年漲價5%–10% - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUFhPY0w0cDhQMFhzZVZDbDQ3UGY1c1FmbnBVQnNBdW8zQmdNdm9JblR6QlpnUjZ1bTNLWUl3VC1qbUk4OW5vQ19NR0JValRLcDFySVhaeW1SbnNKY1VjWkJUcWRSbFA4ek5aajJKQ2x3eW5CTkNWSGRSMVpxbmFFVWswSW9vN09HZ212cGN1Ym9aQ2p6ZHZOcW1sMERsNVUybnE4UGVJbEtRZmk0dFRSejNMaw?oc=5",
+      "published": "Fri, 25 Dec 2026 01:34:52 GMT"
     },
     {
-      "title": "研調：今年全球晶圓代工營收估增37%，台積領跑 - 台視全球資訊網",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV00wNXdYYzlCV3N2eWVVaEZlWG1NMGZrdmM1cklkOUdRY2dUcTF1QlhLdGhPVzlMSUUtSzlPRkdtbGE3Y2RaQkQ5RkhyTjBvdWRqOWFxV3ZaQS1nU1AwT0JPM1dZVU9ENWc1Qm1lbkN6MzRxaV9hZzZ6NlpyNTdBR3VnQzdpckZ4YlFwVThpaEo2Zw?oc=5",
-      "published": "Thu, 24 Dec 2026 02:31:33 GMT"
+      "title": "美庫存意外增加且中東緊繃緩解 國際油價週四跌破81美元 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOUVNnNDJDcjROakhuMUw3VEg4Z3dBSGFqRy1DUG9OZmw5MjJXLWZrcWc5d1hVeTF1UXprS3B6SGFhVjVpREpsQUxjS0VsVktkWFNQWDVCckFmdm4ycEZsNkE0SVgtQnhzbGE5enQ0UlpLZ0xxSk9DbU8wdXFxeTljeG1WaEstY2VKR2NYam1naC1ITzhEWGRzNlNsUW9zWWhEeWdYVld0ZVRMcV9jN3R2MHV1Vlh4SkJYXzY0MWVfaUNacXMwVWpLeFZwYlFSWTdsNWdUNU5lNGpOMHAzOVhNbXhXSi1LTVQyeURRUTViRzlxY19jOFJ2TG5SYUpMOWJvS3lWOENIeWJ4TXFDQi1OZzQxdVFvNUpSTDlqQ0RpVzVWTUxhdGN5SDVoVFJrMEJhVENPSmpyOVRjVmhaNXl5ZmFzN0JSNHp6WUQzRjRoeGUwVVNQYTA1Ym1ELVVlQU1GVHdOSU5IT2UtRVpXeV9ndnVnWHMwbGdZUGpYX2hmdVQwdWVsVWc?oc=5",
+      "published": "Thu, 24 Dec 2026 22:36:30 GMT"
+    },
+    {
+      "title": "川普一句話讓市場鬆口氣 國際油價持穩 回吐地緣政治風險溢價 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CSV9RaXQ2bTRtbGpFOE95QjBRWkNwVTFQY3dxWGNPYmt4YWJyS1RXQkRDWmlDNEZNa2ZKSEhkRXhtWm9mdHBwM1dnTmdNRU9tUmYtTEpOUk5MUVh6djdV0gFkQVVfeXFMTXR5RVFERHNhUDY1V0d3WXpqcU5KUkZteUZHWjhQNzRDY0FWX0VDcTBNTWpWTXdpUUZ1bUZzejdyQW0xQzBBZFFiS051UW5Lc0lLNWl1U2ZWQmxmUDBOT0FaVnZRWg?oc=5",
+      "published": "Fri, 25 Dec 2026 01:09:58 GMT"
     },
     {
       "title": "國際油價持穩　全年漲幅估至少4成 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmc1TkJlQWNOZ2p0Ymg4aWx0Wl9lbGk0aWZrdWRtQm5CSmQzbEU1Vk91SzNva2pMaUt0MzNHNkJaZ1h4azJ0QVh1cklNN2cyX3hQWUtTaVpVQ2NOYUY4Qkgza01Eb0hjWVVrWG5kdWZMenZxcms0WlVXNnF5UU41ddIBX0FVX3lxTE9BTlhLelYxYXVpMXVhWmhQRU15ZWFWaldrX0hxNW1CV2NqNS1LekpMdXY2VU9PQWNNdVBwM003UzRxanozNTZQQTlfTUI0ZDBjSU1vdDY4QW5EcUlqcnJz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ueE9aLUYtNXpBQVFwU1ZZTWZJV1k1NThFTk0zMlJnRFlFUzNTSlRNV0RqX1NEU3FFd1Q1c3RpNC1sQXZIMTNNM09uSk0wT1dvZnNzQjUzNnc1UdIBX0FVX3lxTE9BTlhLelYxYXVpMXVhWmhQRU15ZWFWaldrX0hxNW1CV2NqNS1LekpMdXY2VU9PQWNNdVBwM003UzRxanozNTZQQTlfTUI0ZDBjSU1vdDY4QW5EcUlqcnJz?oc=5",
       "published": "Thu, 24 Dec 2026 20:36:25 GMT"
+    },
+    {
+      "title": "國際油價全年漲幅估至少40%！川普排除立即對伊朗動武，布倫特原油24日收在每桶90.80美元 | 國際中心 | 財經 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcEpCUXQ4SDgtUzYwX0JuSDVSdTNtSEpvX3hPUGtZVWxBU0ZKZW0tVFZwUWhZVDFQa1JkbDZRWjZEV3pYM0U3c1F5UG5YQQ?oc=5",
+      "published": "Thu, 24 Dec 2026 21:36:00 GMT"
     },
     {
       "title": "布蘭特油價守90美元 今年仍漲近五成、明年憂供給過剩 - 優分析 UAnalyze",
@@ -1595,24 +1271,9 @@
       "published": "Thu, 24 Dec 2026 20:02:00 GMT"
     },
     {
-      "title": "煉油補貼吃掉油價紅利 俄羅斯2026年油氣收入估6年新低 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JdmV5eUZqb3E3dkxDdXpiV2tNMDBTWFlWTUZwOTQyLW5vY255c05iUXFfN3U2N1ZoWmI0OGlQOWt4NVdic1BJMk1TQWRiWUVYZzhzWFVrX0x4UTI1UzVZNVNSTk1Sd3NvY2I1Zm5JZUFIcHhjb2hxSV9B?oc=5",
-      "published": "Thu, 24 Dec 2026 18:16:00 GMT"
-    },
-    {
-      "title": "華爾街銀行：明年油價將下跌 因這關鍵中東原油重返全球市場 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52YjZjazhWQ2NlaFAyTW85M0VsY180SVgyNzVSM1BMWkY0SlM4Z2JKYW9yM01HSEtoWkN4UE4zWmxlZW5IeU9ERHRQSWxmY2d2eXZtdWlSbC1QNVpuQ080S1J30gFnQVVfeXFMUEE0TVdmTzBTLUU2ampyNTVHMHk2UDFicmE1TTJRTEp4RVVPLUdzbUZyZ0R4dTMxWGZadEp4aW9la0dBOUxINjloZWZ6MkFRQmhzekMyaVRrUWdKRDU1OGFqZTdZTmlKQQ?oc=5",
-      "published": "Thu, 24 Dec 2026 06:09:00 GMT"
-    },
-    {
-      "title": "川普稱暫無對伊朗動武計畫，國際油價重挫逾 3% - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU2NuR3VrUndaSEt4OFVqbl81dDdzQ1hQakpxdklzdkpQSnVsUXBjUy1YS3QwOW5mbGxRRTBuc3ZHdnM1QmpLcURJdGNHdTlyaXFJVjZGOHlnMnFDXzhqT21Zb25NaEY3R0ZrREJoUHhkenN3WVI2RFlBbGJkQl94V1dB?oc=5",
-      "published": "Wed, 23 Dec 2026 23:27:15 GMT"
-    },
-    {
-      "title": "WTI原油走勢：EIA原油庫存意外增加、油價終結五連漲，後市如何研判？ - Mitrade",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSlVlRG5qaGNhbWZSRDJvQTZZZ3UzYVZ5OXB0SjVtUFFZOFgtTWZnZnVCMUZkWHZPTkFTWkVfbTdLS0M2eDZkYTBGX18zN3A1R24tQ1VrRzZMNDR6TzdRZi1ybVVVLWxlY1ZXd29RTkpUcF9KSGxDT3ZB?oc=5",
-      "published": "Thu, 24 Dec 2026 10:09:01 GMT"
+      "title": "國際油價持穩 全年漲幅估至少4成 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVa3JDS2lyLXZnWVdQeGlRN001YVdJaEswRVF6ZDBiWFRnejloMVFCV3djMFcwZ0VCcVRrM25kd0pIX0pLam81YkNQY0hxRnM?oc=5",
+      "published": "Thu, 24 Dec 2026 21:57:00 GMT"
     },
     {
       "title": "台灣的下一張國際門票：從半導體、晶圓實力出發，走向聯合國 - vocus.cc",
@@ -1640,14 +1301,19 @@
       "published": "Thu, 24 Dec 2026 16:34:25 GMT"
     },
     {
-      "title": "美中貿易休戰延長半年分析：川普面臨政治挑戰正與時間賽跑| 美中台關係| 川普2.0 | 世界新聞網 - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YU0J6eHJUcndqY29PNGRuZXZLeGQ3bEVBOFQ3NlVveDBheHJqQlVhNnlydk1yeUcxaTRWUngySThOSlI4Z0FWVTdHZjlRLUxmSjIzcW52Yk53OFRsaHlKMzhvbzlWUkR3MzlvMms0RGs1R01VcThySDRtbnI0Rlk?oc=5",
-      "published": "Thu, 24 Dec 2026 00:00:03 GMT"
-    },
-    {
       "title": "Fed近21年來首度在1月升息？市場押注機率達85% - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MckN1MGpWQzlaRGN4emw4amVDcEFUWmZ3QVdBUVBmTEp4aGFBekY0Mk9PdjVsNlI0a3RZM0RNX0M5YlY5cjBZZnNPOFZrU2c?oc=5",
       "published": "Thu, 24 Dec 2026 16:00:36 GMT"
+    },
+    {
+      "title": "聯準會明年「雙重升息」恐打死股市？投顧副總揭投資指標：市場已在提前反應了 | 張大任 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1TFdKd0MwUzFQZWNuMzJteXpHSllPQTlVTGNZYlIwVmZtZUdCT3ZUX1EyQVEtN1NYbnYyS20xU2ttOS15WDJ0emZ4aHM4dw?oc=5",
+      "published": "Fri, 25 Dec 2026 00:50:00 GMT"
+    },
+    {
+      "title": "《美債》核心PCE增幅創三年新高殖利率揚- 新聞 - MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVamJOcUlKaGFkNFlCOFZxSW13Z2hhd20xblJxeFZyZHo4OEhPZjF4ajdGMjBjaVEyYUxWWnRjcEo1TDU2bWMxTVY0VGdKSGtQMGtNY0JxWVlKaks5cXp4b3hRXzZjZ3ptX3V1Qy04NmtXbkZGUUE?oc=5",
+      "published": "Thu, 24 Dec 2026 18:05:57 GMT"
     },
     {
       "title": "美國通膨再度升溫！核心PCE創三年新高，聯準會利率政策面臨新考驗 - vocus",
@@ -1655,19 +1321,14 @@
       "published": "Thu, 24 Dec 2026 15:26:21 GMT"
     },
     {
+      "title": "台經院：油價、AI、利率 明年經濟3大變數 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96V0owN2NlNlZ0cURwV1ZNV1JrS3djd2NCZmpQN1ZDNUZoZmRYUEtmcVNIUlM3MG5RR2dYNjlZRE9BSWZ5X0QzZHE5Q2hMTVJleWh4MVR30gFbQVVfeXFMUGtZVVFWaGU0cExOTC1hTFBTLWJ5d0hwbUpfODRwVzVXdzFTN1g0bzRLanZXSVpQeDY2b0ZVR2RkdFo3NG1rLW9hUEhSTHlWb0NHV1NBdnpuV2VtWQ?oc=5",
+      "published": "Thu, 24 Dec 2026 21:30:00 GMT"
+    },
+    {
       "title": "台股告別一路上漲！2027年油價回落、Fed升息兩大變數牽動行情 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzbTlmNWQ4bzFYcFlmTFMzdklTMUJGX1BhcXJRMzQ5eGZwN095S2swWUk4MElBcUI1OVdFcklTVngtOUc0RWlFQlZ6LVU3UWgzYlZVeFhOZUR5Y2vSAWBBVV95cUxPMGhnMTJuS2FwcEJFV0lMREN5VGlQSmdpVzdxc2RSUkZyRjZfdlhEYlRIQ2tpRnZTeDRiV0xVV3hDQW5aQmotelh1WjB5cDlmV3lsNzNObEpNeXcwWnFjdmw?oc=5",
       "published": "Thu, 24 Dec 2026 13:11:14 GMT"
-    },
-    {
-      "title": "再轟Fed升息推高生活成本 川普稱「最大問題不是中國」 - 太報 TaiSounds",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03bXFsZF9YZlJOcGFlZUZWeWpWQXR2Sm5kU3NRWkN6RXA5RUdLZW9qUXFTc2l4N2tsQXVvMHlwdGpQZklVNVpVekRhczVMYjRFUkFsWFFQdnBTNTh1?oc=5",
-      "published": "Thu, 24 Dec 2026 03:49:03 GMT"
-    },
-    {
-      "title": "美國 11 月核心 PCE 創三年新高，1 月升息機率 85%，美股為何還能收紅？ - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41RG5zY3N6Z1RMY284TzB6alhvbEwwRWhtand5Q2dpZ1drUkdZcjl5QkFuY0xTcnQ2NnBpb2haQ09oaDNNWUVwcU85WGtNdGpBV1kzVzRfdk54ZjJ0b0VaZmJXOE4yZw?oc=5",
-      "published": "Thu, 24 Dec 2026 01:35:22 GMT"
     }
   ]
 }
