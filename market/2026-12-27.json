@@ -1,0 +1,1678 @@
+{
+  "date": "2026-12-27",
+  "fetchedAt": "2026-12-26T23:11:13.929Z",
+  "twDate": "2026-12-24",
+  "tw": [
+    {
+      "name": "加權指數",
+      "price": 38040.02,
+      "change": 768.89,
+      "changePct": 2.06
+    },
+    {
+      "name": "櫃買指數",
+      "price": 290.22,
+      "change": 0.28,
+      "changePct": 0.09657170449058425
+    }
+  ],
+  "flows": [
+    {
+      "date": "2026-12-11",
+      "foreign": -50187919204,
+      "trust": -9715877066,
+      "dealer": -10849854066
+    },
+    {
+      "date": "2026-12-14",
+      "foreign": 24907277963,
+      "trust": -2083249737,
+      "dealer": 154847357
+    },
+    {
+      "date": "2026-12-15",
+      "foreign": -8976774451,
+      "trust": -19870215438,
+      "dealer": 533154576
+    },
+    {
+      "date": "2026-12-16",
+      "foreign": 55664051,
+      "trust": 1182201225,
+      "dealer": 3374744213
+    },
+    {
+      "date": "2026-12-17",
+      "foreign": -9622156445,
+      "trust": 19512394699,
+      "dealer": 5694245811
+    },
+    {
+      "date": "2026-12-18",
+      "foreign": 20770858207,
+      "trust": -1082472535,
+      "dealer": 1781352428
+    },
+    {
+      "date": "2026-12-21",
+      "foreign": 50558666200,
+      "trust": 4180039564,
+      "dealer": 9781972811
+    },
+    {
+      "date": "2026-12-22",
+      "foreign": -15810879436,
+      "trust": -2060027274,
+      "dealer": 11549298
+    },
+    {
+      "date": "2026-12-23",
+      "foreign": 10437493070,
+      "trust": -9511529290,
+      "dealer": -5874529345
+    },
+    {
+      "date": "2026-12-24",
+      "foreign": 25299859370,
+      "trust": -4989672547,
+      "dealer": 2068883781
+    }
+  ],
+  "margin": {
+    "date": "2026-12-24",
+    "value": 420395390000,
+    "since": "2026-12-11",
+    "changePct": -0.808992934632502
+  },
+  "breadth": {
+    "up": 651,
+    "down": 321,
+    "flat": 105
+  },
+  "valuation": {
+    "date": "2026-12-24",
+    "months": 60,
+    "pe": {
+      "now": 15.04,
+      "median": 18.55,
+      "percentile": 17
+    },
+    "pb": {
+      "now": 1.41,
+      "median": 1.62,
+      "percentile": 7
+    },
+    "yield": {
+      "now": 3.84,
+      "median": 3.8,
+      "percentile": 52
+    },
+    "tsmcPe": {
+      "now": 21.58,
+      "median": 23.21,
+      "percentile": 43
+    }
+  },
+  "futures": [
+    {
+      "date": "2026-12-24",
+      "net": -99484
+    }
+  ],
+  "stockFlows": {
+    "2026-12-18": {
+      "1303": {
+        "foreign": 18644993,
+        "trust": -29382536,
+        "total": -11452094
+      },
+      "2308": {
+        "foreign": 1633010,
+        "trust": 170608,
+        "total": 1792397
+      },
+      "2317": {
+        "foreign": 2891897,
+        "trust": 13271665,
+        "total": 16522031
+      },
+      "2330": {
+        "foreign": 6480117,
+        "trust": -2788631,
+        "total": 4572542
+      },
+      "2382": {
+        "foreign": -19456023,
+        "trust": 23235687,
+        "total": 3693863
+      },
+      "2412": {
+        "foreign": 2024309,
+        "trust": -319555,
+        "total": 2095385
+      },
+      "2454": {
+        "foreign": 1882992,
+        "trust": -742335,
+        "total": 1172760
+      },
+      "2603": {
+        "foreign": 2800040,
+        "trust": -1932500,
+        "total": 1058202
+      },
+      "2881": {
+        "foreign": 4412696,
+        "trust": -8761191,
+        "total": -3984649
+      },
+      "3711": {
+        "foreign": 2317035,
+        "trust": -2747905,
+        "total": -301213
+      },
+      "0050": {
+        "foreign": 10233925,
+        "trust": 1870000,
+        "total": 28807348
+      }
+    },
+    "2026-12-21": {
+      "1303": {
+        "foreign": 33138432,
+        "trust": -28485000,
+        "total": 6565044
+      },
+      "2308": {
+        "foreign": 192883,
+        "trust": 1300071,
+        "total": 1529601
+      },
+      "2317": {
+        "foreign": -3282728,
+        "trust": 10792803,
+        "total": 8423740
+      },
+      "2330": {
+        "foreign": 6388746,
+        "trust": 583365,
+        "total": 8944482
+      },
+      "2382": {
+        "foreign": -13308585,
+        "trust": 15910322,
+        "total": 2265811
+      },
+      "2412": {
+        "foreign": 6924402,
+        "trust": 432161,
+        "total": 7599393
+      },
+      "2454": {
+        "foreign": 2062942,
+        "trust": -90426,
+        "total": 2306011
+      },
+      "2603": {
+        "foreign": 4003712,
+        "trust": -1402164,
+        "total": 3004260
+      },
+      "2881": {
+        "foreign": 8143566,
+        "trust": -8495036,
+        "total": 102154
+      },
+      "3711": {
+        "foreign": 7396804,
+        "trust": -3598331,
+        "total": 4114360
+      },
+      "0050": {
+        "foreign": 3937244,
+        "trust": 2200000,
+        "total": 54017062
+      }
+    },
+    "2026-12-22": {
+      "1303": {
+        "foreign": 18284583,
+        "trust": -23736308,
+        "total": -4569931
+      },
+      "2308": {
+        "foreign": -867043,
+        "trust": 65929,
+        "total": -821347
+      },
+      "2317": {
+        "foreign": -8239321,
+        "trust": 10347519,
+        "total": 2259511
+      },
+      "2330": {
+        "foreign": -6569925,
+        "trust": 343492,
+        "total": -5481602
+      },
+      "2382": {
+        "foreign": -12523235,
+        "trust": 15484809,
+        "total": 1998165
+      },
+      "2412": {
+        "foreign": 933103,
+        "trust": 369379,
+        "total": 1675352
+      },
+      "2454": {
+        "foreign": 558034,
+        "trust": -357700,
+        "total": 188507
+      },
+      "2603": {
+        "foreign": -1583738,
+        "trust": 1171069,
+        "total": -439441
+      },
+      "2881": {
+        "foreign": 4502965,
+        "trust": -7427469,
+        "total": -2745542
+      },
+      "3711": {
+        "foreign": 131439,
+        "trust": -2356380,
+        "total": -2200695
+      },
+      "0050": {
+        "foreign": -13585376,
+        "trust": 1620000,
+        "total": -25294377
+      }
+    },
+    "2026-12-23": {
+      "1303": {
+        "foreign": 27223038,
+        "trust": -24194794,
+        "total": 3843521
+      },
+      "2308": {
+        "foreign": -880004,
+        "trust": -142079,
+        "total": -1022639
+      },
+      "2317": {
+        "foreign": -8561453,
+        "trust": 8329087,
+        "total": 134561
+      },
+      "2330": {
+        "foreign": -3410843,
+        "trust": -66728,
+        "total": -3039726
+      },
+      "2382": {
+        "foreign": -7004012,
+        "trust": 15449531,
+        "total": 7939839
+      },
+      "2412": {
+        "foreign": 2489491,
+        "trust": 954650,
+        "total": 3581395
+      },
+      "2454": {
+        "foreign": -53565,
+        "trust": -638301,
+        "total": -719716
+      },
+      "2603": {
+        "foreign": -1537878,
+        "trust": 1463084,
+        "total": 51684
+      },
+      "2881": {
+        "foreign": 5571566,
+        "trust": -7319113,
+        "total": -1504376
+      },
+      "3711": {
+        "foreign": 358006,
+        "trust": -3148390,
+        "total": -2844671
+      },
+      "0050": {
+        "foreign": -36851356,
+        "trust": 4300000,
+        "total": -87746638
+      }
+    },
+    "2026-12-24": {
+      "1303": {
+        "foreign": 20219309,
+        "trust": -23699000,
+        "total": -1714337
+      },
+      "2308": {
+        "foreign": 861871,
+        "trust": -107398,
+        "total": 884756
+      },
+      "2317": {
+        "foreign": -7023422,
+        "trust": 12527779,
+        "total": 6246045
+      },
+      "2330": {
+        "foreign": 3014681,
+        "trust": 134312,
+        "total": 3801919
+      },
+      "2382": {
+        "foreign": -5460021,
+        "trust": 13246244,
+        "total": 7645779
+      },
+      "2412": {
+        "foreign": -21201,
+        "trust": -763883,
+        "total": -543316
+      },
+      "2454": {
+        "foreign": 499549,
+        "trust": -514254,
+        "total": 172495
+      },
+      "2603": {
+        "foreign": -1362671,
+        "trust": 926227,
+        "total": -302975
+      },
+      "2881": {
+        "foreign": 8530503,
+        "trust": -12480000,
+        "total": -3304676
+      },
+      "3711": {
+        "foreign": 3466099,
+        "trust": -2594800,
+        "total": 796622
+      },
+      "0050": {
+        "foreign": 2957345,
+        "trust": 3188000,
+        "total": 20025956
+      }
+    }
+  },
+  "stocks": [
+    {
+      "id": "0050",
+      "name": "元大台灣50",
+      "industry": "ETF",
+      "why": "一次看台灣 50 家大型公司",
+      "type": "etf",
+      "quote": {
+        "name": "元大台灣50",
+        "price": 89.25,
+        "change": 2.1999969482421875,
+        "monthChange": -6.4499969482421875,
+        "monthPct": -6.739808938270464,
+        "changePct": 2.5272795762386395,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": null,
+      "earnings": null,
+      "valuation": null,
+      "flow": {
+        "days": 5,
+        "foreign": -33308218,
+        "trust": 13178000,
+        "total": -10190649
+      }
+    },
+    {
+      "id": "2330",
+      "name": "台積電",
+      "industry": "晶圓代工",
+      "why": "半導體業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "台積電",
+        "price": 2120,
+        "change": 55,
+        "monthChange": -110,
+        "monthPct": -4.932735426008971,
+        "changePct": 2.663438256658596,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 561906541000,
+        "yoy": 63.52851303685409,
+        "mom": -4.256975654764549,
+        "ytdYoy": 45.292175159916724
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 78.75,
+        "operatingMargin": 59.04527227353367
+      },
+      "valuation": {
+        "pe": 21.58,
+        "pb": 7.86,
+        "yield": 1.04,
+        "months": 60,
+        "median": 23.21,
+        "percentile": 43
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 5902776,
+        "trust": -1794190,
+        "total": 8797615
+      }
+    },
+    {
+      "id": "2454",
+      "name": "聯發科",
+      "industry": "IC 設計",
+      "why": "半導體業市值第 2，IC 設計第 1",
+      "type": "stock",
+      "quote": {
+        "name": "聯發科",
+        "price": 3515,
+        "change": 5,
+        "monthChange": -535,
+        "monthPct": -13.209876543209875,
+        "changePct": 0.14245014245014245,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 71505078000,
+        "yoy": 52.47689765880354,
+        "mom": 29.94861524231533,
+        "ytdYoy": 9.403722660690098
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 47.94,
+        "operatingMargin": 15.522422271710424
+      },
+      "valuation": {
+        "pe": 56.54,
+        "pb": 12.06,
+        "yield": 1.52,
+        "months": 60,
+        "median": 20.22,
+        "percentile": 88
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 4949952,
+        "trust": -2343016,
+        "total": 3120057
+      }
+    },
+    {
+      "id": "3711",
+      "name": "日月光投控",
+      "industry": "封裝測試",
+      "why": "半導體封測市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "日月光投控",
+        "price": 508,
+        "change": 11.5,
+        "monthChange": -22,
+        "monthPct": -4.150943396226414,
+        "changePct": 2.3162134944612287,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 95029729000,
+        "yoy": 61.56137554458053,
+        "mom": 7.238710325965081,
+        "ytdYoy": 35.123682745330896
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 14.17,
+        "operatingMargin": 11.78623762422532
+      },
+      "valuation": {
+        "pe": 29.16,
+        "pb": 5.3,
+        "yield": 1.3,
+        "months": 60,
+        "median": 19.12,
+        "percentile": 78
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 13669383,
+        "trust": -14445806,
+        "total": -435597
+      }
+    },
+    {
+      "id": "2317",
+      "name": "鴻海",
+      "industry": "AI 伺服器",
+      "why": "其他電子業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "鴻海",
+        "price": 225,
+        "change": 5.5,
+        "monthChange": -1.5,
+        "monthPct": -0.6622516556291425,
+        "changePct": 2.5056947608200453,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 1260797140000,
+        "yoy": 49.3347405890423,
+        "mom": -3.410848315669067,
+        "ytdYoy": 41.439284689106294
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 13.35,
+        "operatingMargin": 3.730581735754369
+      },
+      "valuation": {
+        "pe": 13.61,
+        "pb": 1.6,
+        "yield": 3.19,
+        "months": 60,
+        "median": 13.28,
+        "percentile": 52
+      },
+      "flow": {
+        "days": 5,
+        "foreign": -24215027,
+        "trust": 55268853,
+        "total": 33585888
+      }
+    },
+    {
+      "id": "2382",
+      "name": "廣達",
+      "industry": "AI 伺服器與電腦",
+      "why": "電腦週邊業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "廣達",
+        "price": 296,
+        "change": 6.5,
+        "monthChange": 13.5,
+        "monthPct": 4.778761061946901,
+        "changePct": 2.2452504317789295,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 370243708000,
+        "yoy": 91.88900095373953,
+        "mom": 4.810551757768074,
+        "ytdYoy": 99.05267421673432
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 20.03,
+        "operatingMargin": 3.021309591701793
+      },
+      "valuation": {
+        "pe": 12.08,
+        "pb": 3.53,
+        "yield": 5.27,
+        "months": 60,
+        "median": 15.76,
+        "percentile": 30
+      },
+      "flow": {
+        "days": 5,
+        "foreign": -57751876,
+        "trust": 83326593,
+        "total": 23543457
+      }
+    },
+    {
+      "id": "2308",
+      "name": "台達電",
+      "industry": "電源與散熱",
+      "why": "電子零組件業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "台達電",
+        "price": 1035,
+        "change": 45,
+        "monthChange": -50,
+        "monthPct": -4.608294930875578,
+        "changePct": 4.545454545454546,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 71958955000,
+        "yoy": 42.370614769040884,
+        "mom": -3.6257494576224576,
+        "ytdYoy": 36.93016596323253
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 26.64,
+        "operatingMargin": 16.97479816536528
+      },
+      "valuation": {
+        "pe": 31.08,
+        "pb": 8.45,
+        "yield": 1.12,
+        "months": 60,
+        "median": 26.55,
+        "percentile": 68
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 940717,
+        "trust": 1287131,
+        "total": 2362768
+      }
+    },
+    {
+      "id": "2881",
+      "name": "富邦金",
+      "industry": "金融",
+      "why": "金融保險業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "富邦金",
+        "price": 124.5,
+        "change": -1,
+        "monthChange": -19,
+        "monthPct": -13.240418118466902,
+        "changePct": -0.796812749003984,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 14701265000,
+        "yoy": -71.05523607267291,
+        "mom": 19.031286908162794,
+        "ytdYoy": 3.516111786978865
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 8.8,
+        "operatingMargin": null
+      },
+      "valuation": {
+        "pe": 12.35,
+        "pb": 1.45,
+        "yield": 3.41,
+        "months": 60,
+        "median": 11.85,
+        "percentile": 55
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 31161296,
+        "trust": -44482809,
+        "total": -11437089
+      }
+    },
+    {
+      "id": "2412",
+      "name": "中華電",
+      "industry": "電信",
+      "why": "通信網路業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "中華電",
+        "price": 170,
+        "change": 0.5,
+        "monthChange": 5.5,
+        "monthPct": 3.3434650455927084,
+        "changePct": 0.2949852507374631,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 23344071000,
+        "yoy": 8.810013884141647,
+        "mom": -1.6997834445741364,
+        "ytdYoy": 10.893604841279338
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 4.25,
+        "operatingMargin": 22.094075751908328
+      },
+      "valuation": {
+        "pe": 31.19,
+        "pb": 3.49,
+        "yield": 3.06,
+        "months": 60,
+        "median": 26.47,
+        "percentile": 98
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 12350104,
+        "trust": 672752,
+        "total": 14408209
+      }
+    },
+    {
+      "id": "1303",
+      "name": "南亞",
+      "industry": "塑化與電子材料",
+      "why": "塑膠業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "南亞",
+        "price": 183.5,
+        "change": 0,
+        "monthChange": -65.5,
+        "monthPct": -26.30522088353414,
+        "changePct": 0,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 38133516000,
+        "yoy": 80.46486358838307,
+        "mom": 9.132263290893773,
+        "ytdYoy": 34.94924906192427
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 10.07,
+        "operatingMargin": 13.472505837892715
+      },
+      "valuation": {
+        "pe": 17.17,
+        "pb": 2.73,
+        "yield": 0.44,
+        "months": 53,
+        "median": 48.19,
+        "percentile": 28
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 117510355,
+        "trust": -129497638,
+        "total": -7327797
+      }
+    },
+    {
+      "id": "2603",
+      "name": "長榮",
+      "industry": "貨櫃航運",
+      "why": "航運業市值第 1",
+      "type": "stock",
+      "quote": {
+        "name": "長榮",
+        "price": 256,
+        "change": -0.5,
+        "monthChange": -1,
+        "monthPct": -0.3891050583657574,
+        "changePct": -0.1949317738791423,
+        "date": "2026-12-24",
+        "digits": 2
+      },
+      "revenue": {
+        "month": "2026-11",
+        "value": 50725244000,
+        "yoy": 83.56642387402218,
+        "mom": -5.369478778715655,
+        "ytdYoy": 27.111282827965884
+      },
+      "earnings": {
+        "year": 2026,
+        "quarter": 3,
+        "eps": 32.77,
+        "operatingMargin": 23.693295791123397
+      },
+      "valuation": {
+        "pe": 6.97,
+        "pb": 0.91,
+        "yield": 6.25,
+        "months": 60,
+        "median": 3.93,
+        "percentile": 82
+      },
+      "flow": {
+        "days": 5,
+        "foreign": 2319465,
+        "trust": 225716,
+        "total": 3371730
+      }
+    }
+  ],
+  "watch": {
+    "criteria": "0050 和聯發科是指定項目，其他是各重要產業中市值最大的上市公司。",
+    "asOf": "2026-12-24"
+  },
+  "exTsmc": {
+    "contribution": 436.86499999999995,
+    "restPct": 1.5910087937347728,
+    "weightPct": 41.6361,
+    "asOf": "2026-10-30"
+  },
+  "adr": {
+    "inTwd": 2296.3424483530225,
+    "premiumPct": 8.318040016651995,
+    "adrDate": "2026-12-24",
+    "twDate": "2026-12-24"
+  },
+  "institutions": [
+    {
+      "name": "外資",
+      "net": 25299859370
+    },
+    {
+      "name": "投信",
+      "net": -4989672547
+    },
+    {
+      "name": "自營商",
+      "net": 2068883781
+    }
+  ],
+  "sectors": [
+    {
+      "name": "橡膠",
+      "changePct": 4.62
+    },
+    {
+      "name": "電子通路",
+      "changePct": 4.62
+    },
+    {
+      "name": "電子零組件",
+      "changePct": 4.15
+    },
+    {
+      "name": "電腦及週邊設備",
+      "changePct": 3.5
+    },
+    {
+      "name": "其他電子",
+      "changePct": 2.27
+    },
+    {
+      "name": "半導體",
+      "changePct": 2.17
+    },
+    {
+      "name": "油電燃氣",
+      "changePct": 1.96
+    },
+    {
+      "name": "水泥",
+      "changePct": 1.93
+    },
+    {
+      "name": "電機機械",
+      "changePct": 1.89
+    },
+    {
+      "name": "居家生活",
+      "changePct": 1.79
+    },
+    {
+      "name": "通信網路",
+      "changePct": 1.52
+    },
+    {
+      "name": "建材營造",
+      "changePct": 0.96
+    },
+    {
+      "name": "化學",
+      "changePct": 0.88
+    },
+    {
+      "name": "金融保險",
+      "changePct": 0.83
+    },
+    {
+      "name": "電器電纜",
+      "changePct": 0.81
+    },
+    {
+      "name": "綠能環保",
+      "changePct": 0.72
+    },
+    {
+      "name": "貿易百貨",
+      "changePct": 0.67
+    },
+    {
+      "name": "其他",
+      "changePct": 0.58
+    },
+    {
+      "name": "造紙",
+      "changePct": 0.56
+    },
+    {
+      "name": "塑膠",
+      "changePct": 0.47
+    },
+    {
+      "name": "觀光餐旅",
+      "changePct": 0.39
+    },
+    {
+      "name": "汽車",
+      "changePct": 0.37
+    },
+    {
+      "name": "紡織纖維",
+      "changePct": 0.28
+    },
+    {
+      "name": "光電",
+      "changePct": 0.21
+    },
+    {
+      "name": "運動休閒",
+      "changePct": 0.17
+    },
+    {
+      "name": "鋼鐵",
+      "changePct": 0.13
+    },
+    {
+      "name": "生技醫療",
+      "changePct": 0.1
+    },
+    {
+      "name": "玻璃陶瓷",
+      "changePct": 0.04
+    },
+    {
+      "name": "食品",
+      "changePct": 0.03
+    },
+    {
+      "name": "數位雲端",
+      "changePct": -0.21
+    },
+    {
+      "name": "資訊服務",
+      "changePct": -1.48
+    }
+  ],
+  "aiTw": [
+    {
+      "name": "台積電",
+      "price": 2120,
+      "change": 55,
+      "monthChange": -110,
+      "monthPct": -4.932735426008971,
+      "changePct": 2.663438256658596,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "鴻海",
+      "price": 225,
+      "change": 5.5,
+      "monthChange": -1.5,
+      "monthPct": -0.6622516556291425,
+      "changePct": 2.5056947608200453,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "廣達",
+      "price": 296,
+      "change": 6.5,
+      "monthChange": 13.5,
+      "monthPct": 4.778761061946901,
+      "changePct": 2.2452504317789295,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "聯發科",
+      "price": 3515,
+      "change": 5,
+      "monthChange": -535,
+      "monthPct": -13.209876543209875,
+      "changePct": 0.14245014245014245,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "台達電",
+      "price": 1035,
+      "change": 45,
+      "monthChange": -50,
+      "monthPct": -4.608294930875578,
+      "changePct": 4.545454545454546,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "日月光投控",
+      "price": 508,
+      "change": 11.5,
+      "monthChange": -22,
+      "monthPct": -4.150943396226414,
+      "changePct": 2.3162134944612287,
+      "date": "2026-12-24",
+      "digits": 1
+    }
+  ],
+  "aiGlobal": [
+    {
+      "name": "輝達",
+      "price": 141.8300018310547,
+      "change": 1.0200042724609375,
+      "monthChange": -7.470001220703125,
+      "monthPct": -5.003349677168789,
+      "changePct": 0.7243834174746676,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "超微",
+      "price": 481.1000061035156,
+      "change": -6.519989013671875,
+      "monthChange": 75.07000732421875,
+      "monthPct": 18.488783476568706,
+      "changePct": -1.337104523801358,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "博通",
+      "price": 398.3800048828125,
+      "change": -1.269989013671875,
+      "monthChange": 97.52001953125,
+      "monthPct": 32.4137553278464,
+      "changePct": -0.31777531166454165,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "美光",
+      "price": 760.1900024414062,
+      "change": -10.84002685546875,
+      "monthChange": 158.94000244140625,
+      "monthPct": 26.43492764098232,
+      "changePct": -1.4059150024745586,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "艾司摩爾 ADR",
+      "price": 1344.5400390625,
+      "change": -20.469970703125,
+      "monthChange": 41.4600830078125,
+      "monthPct": 3.1816990826365243,
+      "changePct": -1.4996205563825673,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "微軟",
+      "price": 466.6300048828125,
+      "change": 6.420013427734375,
+      "monthChange": -23.29998779296875,
+      "monthPct": -4.755779017674444,
+      "changePct": 1.3950182627360543,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Alphabet",
+      "price": 292.9100036621094,
+      "change": 3.489990234375,
+      "monthChange": 19.80999755859375,
+      "monthPct": 7.253752147879844,
+      "changePct": 1.2058565657023645,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "亞馬遜",
+      "price": 274.2099914550781,
+      "change": 0.970001220703125,
+      "monthChange": 29.779998779296875,
+      "monthPct": 12.18344706936103,
+      "changePct": 0.35499972748172565,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Meta",
+      "price": 736.8900146484375,
+      "change": 6.6700439453125,
+      "monthChange": 127,
+      "monthPct": 20.82342667525183,
+      "changePct": 0.9134294066060601,
+      "date": "2026-12-24"
+    }
+  ],
+  "global": [
+    {
+      "name": "標普 500",
+      "price": 7430.93017578125,
+      "change": 52.490234375,
+      "monthChange": 248.150390625,
+      "monthPct": 3.454796026711282,
+      "changePct": 0.7114001711992785,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "那斯達克",
+      "price": 25187.150390625,
+      "change": 158.189453125,
+      "monthChange": 1601.349609375,
+      "monthPct": 6.789464662348976,
+      "changePct": 0.6320256502857471,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "道瓊",
+      "price": 50539.1484375,
+      "change": 432.6875,
+      "monthChange": 356.19921875,
+      "monthPct": 0.7098012856863178,
+      "changePct": 0.8635363422288199,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "費城半導體",
+      "price": 9743.25,
+      "change": -88.01953125,
+      "monthChange": 968.3896484375,
+      "monthPct": 11.035955099445683,
+      "changePct": -0.8953017814252595,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "台積電 ADR",
+      "price": 348.1099853515625,
+      "change": -1.740020751953125,
+      "monthChange": 5.769989013671875,
+      "monthPct": 1.6854557093518352,
+      "changePct": -0.4973619327130375,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "歐洲 STOXX 50",
+      "price": 6257.18994140625,
+      "change": 15.68994140625,
+      "monthChange": 182.7197265625,
+      "monthPct": 3.007994443959916,
+      "changePct": 0.2513809405791877,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "日經 225",
+      "price": 60245.0390625,
+      "change": -370.3515625,
+      "monthChange": 3233.41796875,
+      "monthPct": 5.671506802855086,
+      "changePct": -0.6109860196912655,
+      "date": "2026-12-25"
+    },
+    {
+      "name": "韓國 KOSPI",
+      "price": 5246.43017578125,
+      "change": 22.990234375,
+      "monthChange": 240.400390625,
+      "monthPct": 4.802216545691129,
+      "changePct": 0.4401358995775223,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "香港恆生",
+      "price": 22697.41015625,
+      "change": 103.919921875,
+      "monthChange": 477.759765625,
+      "monthPct": 2.1501677894382176,
+      "changePct": 0.4599551498992857,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "上證指數",
+      "price": 3557.737060546875,
+      "change": -25.987060546875,
+      "monthChange": 81.26708984375,
+      "monthPct": 2.33763244120051,
+      "changePct": -0.7251412125703406,
+      "date": "2026-12-25"
+    }
+  ],
+  "rates": [
+    {
+      "name": "美國 3 個月期國庫券",
+      "price": 4.329999923706055,
+      "change": -0.005000114440917969,
+      "monthChange": 0.16199970245361328,
+      "monthPct": 3.8867488928523652,
+      "changePct": -0.11534289266247168,
+      "date": "2026-12-24",
+      "digits": 2,
+      "unit": "pt"
+    },
+    {
+      "name": "美國 5 年期公債",
+      "price": 4.861999988555908,
+      "change": -0.006999969482421875,
+      "monthChange": 0.15000009536743164,
+      "monthPct": 3.183363725968391,
+      "changePct": -0.1437660616707438,
+      "date": "2026-12-24",
+      "digits": 2,
+      "unit": "pt"
+    },
+    {
+      "name": "美國 10 年期公債",
+      "price": 5.0279998779296875,
+      "change": 0,
+      "monthChange": 0.12400007247924805,
+      "monthPct": 2.5285497022538905,
+      "changePct": 0,
+      "date": "2026-12-24",
+      "digits": 2,
+      "unit": "pt"
+    },
+    {
+      "name": "美國 30 年期公債",
+      "price": 5.432000160217285,
+      "change": 0.006000041961669922,
+      "monthChange": 0.1400003433227539,
+      "monthPct": 2.6455092246187917,
+      "changePct": 0.11057946610585134,
+      "date": "2026-12-24",
+      "digits": 2,
+      "unit": "pt"
+    }
+  ],
+  "commodities": [
+    {
+      "name": "黃金（美元／盎司）",
+      "price": 3646.699951171875,
+      "change": 28.099853515625,
+      "monthChange": 110.89990234375,
+      "monthPct": 3.136486815211903,
+      "changePct": 0.776539345528265,
+      "date": "2026-12-24",
+      "digits": 1
+    },
+    {
+      "name": "白銀（美元／盎司）",
+      "price": 42.42399978637695,
+      "change": 0.9630012512207031,
+      "monthChange": 2.3720016479492188,
+      "monthPct": 5.922305398475025,
+      "changePct": 2.3226677727120832,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "銅（美元／磅）",
+      "price": 5.454999923706055,
+      "change": 0.04400014877319336,
+      "monthChange": 0.12249994277954102,
+      "monthPct": 2.2972328779691242,
+      "changePct": 0.8131611643569012,
+      "date": "2026-12-24",
+      "digits": 3
+    },
+    {
+      "name": "西德州原油（美元／桶）",
+      "price": 80.93000030517578,
+      "change": -0.3600006103515625,
+      "monthChange": -2.75,
+      "monthPct": -3.2863288599078833,
+      "changePct": -0.4428596460783139,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "玉米（美分／英斗）",
+      "price": 445.75,
+      "change": -1.25,
+      "monthChange": 6,
+      "monthPct": 1.3644115974985827,
+      "changePct": -0.2796420581655481,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "小麥（美分／英斗）",
+      "price": 550.25,
+      "change": -3,
+      "monthChange": -15.25,
+      "monthPct": -2.696728558797523,
+      "changePct": -0.5422503389064619,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "黃豆（美分／英斗）",
+      "price": 1279,
+      "change": -5.75,
+      "monthChange": 35,
+      "monthPct": 2.813504823151125,
+      "changePct": -0.44755789064020235,
+      "date": "2026-12-24",
+      "digits": 2
+    }
+  ],
+  "macro": [
+    {
+      "name": "美元兌台幣",
+      "price": 32.983001708984375,
+      "change": -0.07069778442382812,
+      "monthChange": 0.062000274658203125,
+      "monthPct": 0.1883304637068539,
+      "changePct": -0.2138876601026979,
+      "date": "2026-12-26",
+      "digits": 3
+    },
+    {
+      "name": "美元兌日圓",
+      "price": 161.8,
+      "change": -0.009005737304676131,
+      "monthChange": 2.5380065917968864,
+      "monthPct": 1.5936046871469989,
+      "changePct": -0.005565658885078904,
+      "date": "2026-12-25",
+      "digits": 2
+    },
+    {
+      "name": "美元指數",
+      "price": 106.05999755859375,
+      "change": -0.31000518798828125,
+      "monthChange": 2.3899993896484375,
+      "monthPct": 2.30539156155245,
+      "changePct": -0.2914404249164529,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "美股波動指數 VIX",
+      "price": 14.819999694824219,
+      "change": -0.8600006103515625,
+      "monthChange": -13.470001220703125,
+      "monthPct": -47.614000653177555,
+      "changePct": -5.484697663352,
+      "date": "2026-12-24",
+      "digits": 2
+    },
+    {
+      "name": "比特幣（美元）",
+      "price": 49311.421875,
+      "change": -544.70703125,
+      "monthChange": -11183.2890625,
+      "monthPct": -18.4863914368547,
+      "changePct": -1.0925578122486665,
+      "date": "2026-12-26",
+      "digits": 0
+    }
+  ],
+  "missing": [],
+  "headlines": [
+    {
+      "title": "台股較上周跌397.36點 「這類」產業漲幅近10%！ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbWFIN2x3TFo0T0hzVXF4aHktNHF6VTZLck4zXzB6bmprVmhYY1BZNS1SY2tuejVzdW1tUS16dDFLdWI2RTdadEZwVDhzMTdwQUJWWnI4ai05dm5MVUNGMnNFYTJjRXNfSWJycE1DZVVmWUtmWDl6amdUaEc2d2gtRWN3ZXI0M2wxMlN6QXFsMjNMZXZacjVGYUh2M1pabW5zVGdyVHVrM0x2ZmpKWmJIVTU4cndXcTFkX2tmM093TFZRNzBfTUsydVdRUkJRclJ2ZURMYXNuZlR5YzVnZWxPYVhTLTk0RmJQYUFkbFBMVXB6b21OeEN1aElqNTU4RWpKTG5ncGpiUm9acFRQMlF0YQ?oc=5",
+      "published": "Sat, 26 Dec 2026 03:45:20 GMT"
+    },
+    {
+      "title": "經濟日報社論／讓資產管理成為台灣產業創新的後盾 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YdFlrOUFTam5Kc2FPNmFKR2E2OU1TRktEOGpuZFVNRVdvWWlGN3llRzVIRTZ3ckdxUXY0aHdKeW1lTHAxamFzSy1pZTVlUXpk0gFWQVVfeXFMUFVCODI1b2tveEdSdkVyc25Qb0hGNFhCbGNHY2dUeTRyRWJXUjVWeG1jYjVMY3Rra3hUUGprRlRnNWVGdkVQbGZtWXVIRm5fenhHZ0I2c1E?oc=5",
+      "published": "Sat, 26 Dec 2026 18:00:16 GMT"
+    },
+    {
+      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KYjhMTjl0WUdSb1IzOEN5WlNHU1lXTjBXTmxQVG1jVl8wOThmNy1Ya01XemFFeS1QNng1Y3BuRUFCamMzM1gtdlk2SQ?oc=5",
+      "published": "Sat, 26 Dec 2026 20:21:54 GMT"
+    },
+    {
+      "title": "【1224台股盤後】外資回補強彈逾768點，台股重返38,000大關！明日台股休市，外本比鎖定【材料-KY】、【瑞祺電通】、【中磊】 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOaklHR0dFZzRrMkhGZUhkYlpXQi1OLUJyN21WN0Z5YkY5dERnR01uNU85UnpJMEJWOF9fdENESnNEbnVReEU4YjU0MmM2SDVCalN6V1A2b2kta210MXZXRjVfbTR2WExyNnd6VWFrRy1rV0ZPRG83ZDdQS0ZaUDZFQTZDNDlucGZsMklUeGxmVVFMd292WUVHVGxqRk9QUHAxM25qYU10bHVJVVg3SmlNcFZPd1ZKMVUxcnFJNUt3SUFWMnBDaXVWZzJxQnpLTnBoTHVUMWFUMkhjcUdpcXFidF9pdFdZVFJvdUNGbk1Id29LMTVKWFc2R3dqTE5YbWFJRnMwMTZ2Y3E3d0lhcm5RazNOaHlyOFExeTh2SFNMWEJNV3k4MXpTX0hlcVpMQ0dQNE5UWkl2azd6eTd0ZFJKN3hyUGxjbXEtTlVYWVduNy1PaU02QWNOSnV4QkRhNXV5YVpVVmtiVHNJSUV5cktFNUlHRGt1NXRNcG1Ddk9GTUFtRlFKM1dSNnludm5VMlN0aWVSUF9KVUdGZ01yQkYxSEpNdDN4Rjg1bG9UTkNLbTE2cTBaNkE1MjYzQTh5YjBwbktxYUVWYzFPaFROb1VVUmUxcW5RQnBBRzFCTjc1WFlOVHEwTmlxeHdzdXJyeHhsTXZacXB0VnBwd2VIaDJKcFkwNFRoREFFRERMUWJEcTZDaWNnQ1B2TkswRTdtVXF6Rk10RFEwVHJuR0FISFJGZzdMOGtuc2VTVVVGQ0M2WFJaMk45Sy1sN0hzZV95Y0JDMWxnbHJhSUEyWDN6NTZFcWhISTg?oc=5",
+      "published": "Sat, 26 Dec 2026 00:39:26 GMT"
+    },
+    {
+      "title": "外資買超 671 億，台股為何還跌？｜台美股市場週報 FinChart Weekly Vol. 004 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IM3NFS052cHktWUdGWUlPWXNLQ19feDVvS1dON2d1dEx3Vi1oZVBZZzRzdkdCN2xGWGMzU1ZtR1R5cnVWcWtlUGVkMnA0dEs4TVdhY212SmpmdDZxT2fSAWNBVV95cUxQS0gxb3lCanNOa1MyZktHSDJwMDVrcWZWc3FUc0VjQnVBLVBpQTlRWjRsX1VZZ2RxbmszeENWenNMNkszbUVOMld3NzZqRm8zV2E4SEFjWjV6RDFQVERWa09mbmM?oc=5",
+      "published": "Sat, 26 Dec 2026 12:00:06 GMT"
+    },
+    {
+      "title": "揮別黃仁勳換辛曉琪！專家揭台股「三大籌碼訊號」與「12 字選股心法」 | 科技新報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xSEdKWXBKTXJIZzhvTU1NZ3hDWWhoSVNTbUJfcXNfT0l1VFdFaXRsbUFMTG03dFJrSmo5YkFOdUZHbTFPX1VyZmItSWdDQVNsVXpnMVBn?oc=5",
+      "published": "Sat, 26 Dec 2026 13:46:51 GMT"
+    },
+    {
+      "title": "央行報告：台AI鏈優勢穩固 長期3大挑戰 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yRmNsUG42bnN5c1pWcFlHLVNOUE43dHVfcFYzS0p3b2NLZjhTRlhPaTgzWS11WFkzd1Z5YnZhZmY0T1dQU2xRdGExWS1XNm9CemljR3YyYmE?oc=5",
+      "published": "Sat, 26 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "title": "iKnow - 科技產業資訊室",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kTUJqYzV3TUtJblJqU2tzbHRsMExWdEtHTmpxWFFkVjFJSDZjalZzWjdsMXF4QVNJcFlhbmZ2MldIMmpQR3UxcGhEeEl1bjNYdVl3dm41djNxdw?oc=5",
+      "published": "Sat, 26 Dec 2026 10:17:14 GMT"
+    },
+    {
+      "title": "AI錢荒恐波及台廠訂單！央行揭供應鏈3大挑戰 高利率、海外擴產壓力浮現 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11cFFNRFR4M2pER3ZWOW1WM3h4QVRfdlpVSi1ObGppSkt6dlJTMFA3bndBT1hDOGVuS2JhdWYxOEQ0b2RiVEM4bnZ3TQ?oc=5",
+      "published": "Sat, 26 Dec 2026 08:28:00 GMT"
+    },
+    {
+      "title": "「民主黨是一群笨蛋」威剛董座：美晶片管制 等同反向七傷拳 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02eldQcVJQQWZmYnhSN21pWFh6Ql9iemQ3UU83V2k5Qko5QUR1SW5TdFRoQ2xuY2Jzd0FSaGhoY1RCMU1adjFmWVE5SzJOeVpjTkQ3UzdiMnZFaTc2X0RjeGtQZkp0cWvSAWdBVV95cUxNNnpXUHFSUEFmZmJ4UjdtaVhYekJfYnpkN1FPN1dpOUJKOUFEdUluU3RUaENsbmNic3dBUmhoaGNUQjFNWnYxZllROUsyTnlaY05EN1M3YjJ2RWk3Nl9EY3hrUGZKdHFr?oc=5",
+      "published": "Sat, 26 Dec 2026 19:01:46 GMT"
+    },
+    {
+      "title": "TWA00 加權指數- 台積電產能滿載傳漲價，半導體供應鏈迎挑戰- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RWmZVbldSdkgyQ245elRSRmcyTWd3aTk2T1ZQVUxrcXRNNnUwS2gzQTV0STdsSnZhdnVURm9wbGdpSnp3MWZhZGItQnRncFdNOHU3dC1Lbkw?oc=5",
+      "published": "Sat, 26 Dec 2026 09:32:14 GMT"
+    },
+    {
+      "title": "林展暉專欄》美中AI競爭白熱化 台灣可擴大AI商業應用提升經濟安全與產業韌性 - Rti 中央廣播電臺",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsa0RQYjlmNnBMYy1mS3RfamI1MFBqN1dtVWh6TjFYQkFEZ3V0b0xOY3RoVFNXY3V5OEZidC1JczQxTE1SN2xwb3I5OVRRbUthWUpFYkdxdjg?oc=5",
+      "published": "Sat, 26 Dec 2026 10:38:38 GMT"
+    },
+    {
+      "title": "美股迎今年最後交易週！2027年開局恐不平靜 | NOWNEWS今日新聞 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2eGw2SU94TUZYNDcyczZLQ3E1ZkhiblZKQnN0ZUJtWl85d3hrT2FyUzBTYWJENzV4WGZpaGlKMEFCQ3k3Y2l0TUI3UVVWb0ZsVjlBcVpB?oc=5",
+      "published": "Sat, 26 Dec 2026 22:16:48 GMT"
+    },
+    {
+      "title": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPZGdISVRReERtRjY2U3BFSXVmVWU1aVh1UXMxbWN6RGVkQjdjazZDSG5HNzR4VUw4d194ZVh6VTdDeXdiNHQ2Q2dtdG9fa2c?oc=5",
+      "published": "Sat, 26 Dec 2026 10:22:43 GMT"
+    },
+    {
+      "title": "AI 熱退潮、國家資本主義崛起：川普政府「入股戰略」正悄悄改寫華爾街遊戲規則 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWVNPRG51V1hPQkhWaWUxWUdTVFFMWXQ3R3UycWRLelZjdU9QYUZ0bGotWDFKSU1CM2ZERWtmRmdSVVVYSGpWLThMTjIzOUU1cmFHX0xpOUdwMkRQMXYwcDJrMHhzdHZIZHppWXNseGt3NFFlR1J2amo0ZUk0a0JqUjc0aXA5OGlEWExYNm5RalVvNUtlc2tzM0gyLWduWXlVS2lDSWhRLVN0RlAwN3NEWVlDNlQ5RUMtMk85STRETHdoS3o5VGh1U29jeW52bkE?oc=5",
+      "published": "Sat, 26 Dec 2026 15:00:30 GMT"
+    },
+    {
+      "title": "美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQOXZacHd6VXpQM1FkSmhBUlY4LUVQanZZVURhdHpheDhRR3dBaWdyWE1yWFBuR2Fzb2g4RFkxNENFN2JRMU1ZbGpxeUNoRXV5Z25Wb0Y1YlUxN200NjRKZ2VQZjFWRWFuN3VFRlhkTzdaTWZ1NHMwbkpwSlQxb3VPbG9IdWdiN3RHN2FCSzBTUE5NRWx2N1NJc2Q1WUQ2X294QVF4TVQ2YVpScTFsRURfQ1Y2SUVjYUloc1owVHYyS3BuX3J0aWxndU5vd1hFUlludkR3RDBJZ2J5b0F4Q1FxY0NYa1dtYkFZRDVZZ3ZZUE5HOHJ4dFEtRUFlZG5fQ0VZRkUxSmluZ210TnZhZ0lBQXBBYXB3am4yZnZQSDhtajZJdHhZQmRwTWcyU3V6UVVlR0otYXZTU2tXYVJrUjNrV0dXMUM3UWd6d2JDUFJ6VUVEQjJhUFk4QUE0XzdYdk11WTJWaDZFMENrMkpFV3oxRVNUX2NjQ1JaODlUeWp4VWZlazk0dGg1SUFCbGJzekFGNkQtZnM3WHB5Mm1maXdLc2pn?oc=5",
+      "published": "Sat, 26 Dec 2026 09:53:54 GMT"
+    },
+    {
+      "title": "西部數據(WDC)討論區- 股票評論- 股吧交流社區 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HS2FSbExJLURkN3JlSU5idXdCT1dTZ2dYM1paZTV4SER4bHcweFJhZzRKaUkwenNXLXhaX3lkYmRjT1k1YWRSQXlOSTFfdmhLbS0yV3dUOW1ITlp0SVdr?oc=5",
+      "published": "Sat, 26 Dec 2026 11:13:54 GMT"
+    },
+    {
+      "title": "快訊／美股開盤費半、那指又下挫　台指期夜盤堅守46K - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tbksxQ3RpZXdqb0Y2S2Y3WDhnc0pxcU9Kajh0a1FKb2FKbjF3TFZXMkxlX0RIbTA1VzhnYThZaEFwZ1RlY19LM9IBTEFVX3lxTE8ybnJaa2dMbk1ZMWtEZXVBeldaWEYzQldScHlOR05hVWVmdG16dmxRXy12dmktYWpoNkxDQ1E4X19JeWI2d0Z2U1plcEk?oc=5",
+      "published": "Sat, 26 Dec 2026 05:08:47 GMT"
+    },
+    {
+      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNU1hBLTNxbTVSUUhYRXROVHFmOVpmTjNBQk4tNWlVaEp2MGdodlZYYXpveWRUR0xzT2ZWQzJtMnktVHMzcksyYl9sNk9CTWY4NWhNZFFjS3lzQW1kSHh2TWY0a1l6RDQwLTFmM0hlWWNQWVhLeUJYNDhEandIT3BZRUtEdFIwdEFZLXdnbWJFZE9EcG12aWkwUkV0NjdSdUEtNDl4WS1salk3R1lJTzM2cTRqYlZuSHZrc24yRHk0LW1yMlpBcjZ1YVJvVUpQTG15c2VxNEtDWEZ5MmxKeGE0ZWM0SHQ4Ri1Cc0ZoQTNkWHdhT3BZbFRaSlRKOVZtQUJTMEJ6bTNCQXBVNHBKdTh0TmVBUFBqVXhGU0doQ0c5akt4RTdMT3NQQzUzSlltanRPUDdUeGRwellyNlRBa2lfNVlkUkVrVE0?oc=5",
+      "published": "Sat, 26 Dec 2026 20:25:00 GMT"
+    },
+    {
+      "title": "全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQSFBQdUdlazQzUWRHeTdSNkl0dEcwV09qYVJiQ0lKdXhJOXdFWHpBSGFDN1VYSE1ieDVXZ2NNUS11VTFBWVpyeWNoNl80bFRJd0RjYWpVelROSjVhNjRsdmQ0cEptTTZHRVlaLU1xX0I1dnJBajJlRVd1Qk1qTEVpSXlUNTNzXy04NTFqZlpYSmVtVXQxU1YxSVk2N091b2w1SmN2eENtWGVaZmZ3NXNMQlVndUFQRG9JNzRidnp6ZUNRT19HMk9SVTQ0aXhYcy1ORGNDS045RTJHYVFkRGRKUTA5R20zT3g0Y2pheVhiOEhUXzVFRzdTc1JtNC1WdXBfUjYzUzM1ZHhyUzZuVU9hazdkTXBhZ0ltUFZZYXMxaTRvYjd3WjlBUTVnd2JFVzJVQUpsa0ZDMjRnT09pcHFpdFVfS0VUSmtqVTRLa0tqRElZN0RYNTJWY3JOcFRKc3pWMWd4TWdUR1UwY2Nzb2xMTk9KZFdDTjJnSG5QaXdqV28xNHVHSFlpNFNFQVp4YzZIcGFOeS14VlA1Ql9oNHhpdUJINGNjOEdD?oc=5",
+      "published": "Sat, 26 Dec 2026 14:32:44 GMT"
+    },
+    {
+      "title": "台灣經濟成長13.28%：從石油美元到AI紅利，主權基金的規劃能否替下一代累積財富？ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUQlZIakl4UTdobklSWmxFbTFPQU01M1drUkcwQnVZWWU0ZnE1Y0ZDcl9DeHJBU09QVkl0S09BNFN3T3JERkFpQm5ZTVp3c0RkeGdMb09odDAtWW1CUUHSAWNBVV95cUxQS3o0NWNSaHV6M2xTY19BUGowdXYzRDdmZWNhQnhSdHJYWl8ySlFfWHFKWHF1X1ZTS3h0ekd4eDBNM1JxU1BfZW51NV85a0VleGFnWl9ETGwxM2J3bVBtVnhiSk0?oc=5",
+      "published": "Sat, 26 Dec 2026 06:42:52 GMT"
+    },
+    {
+      "title": "中美晶片對決升級！北京誓言「堅決反制」：美國出口控管恐引爆全球供應鏈大亂 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTC1ZSU50Q3BDU28tV0VoVURjcWwyd0NoNDlOYTcySl9GVXJqUGc0Vi04a19TR1U3Wk5Lejl1TXc5SzM2Q0ZBcTA3MmhtbHY0aWNCQkoxVEFRMEk0ZC1DQnVWcHVEWU9pOHRNX0dmZ1RjR0NBTTk3aE0wNmo5U2ZhdUpKYXpaV0tkOGdYVXh3?oc=5",
+      "published": "Sat, 26 Dec 2026 16:02:23 GMT"
+    },
+    {
+      "title": "CES 2027前瞻：全球AI的下半場，中國硬體站上C位 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtTjFheTFpVUxIc3ZUbHpTTU93dHhpcHdsNVdHNXBiWnRZWTltUjR3MmpiTElmb29nTDVEdFNJcl9JWUE5NTZhTQ?oc=5",
+      "published": "Sat, 26 Dec 2026 14:15:00 GMT"
+    },
+    {
+      "title": "全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈 - 品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GZHVlbFkyelV4czYwTzF6Z1BaaXctNGg3Z1I4T05kbDhCT3g5ejFQZDlvQjh4Y1Nib3lEaWpmWkthdThIZ1RrSXVSVDBMNW8?oc=5",
+      "published": "Sat, 26 Dec 2026 14:32:44 GMT"
+    },
+    {
+      "title": "AI需求推升一極集中！台積電2026年第三季全球純晶圓代工市占衝上75%，單季營收達467億美元 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5paEN0dFRQUWNkV2tfWk9idkZ5dW1oUU9ybHpkNlRuOU1LQVNMcldUaGc2MTU5aDlVRVFKVW9pbFhBbVlyWWd2T0hzc1ZjTmg1NlBKeldQYnBQa1k?oc=5",
+      "published": "Sat, 26 Dec 2026 16:00:37 GMT"
+    },
+    {
+      "title": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mTnF1bjlpZUd5OVBGbi1JRXM1R2J5V0N1ZlJ3RTlmck0ycG13ZmgyRHQtcU9oa25HS19kVEpCNlFlUkZvVWhRNmRWYllRT1E?oc=5",
+      "published": "Sat, 26 Dec 2026 12:10:03 GMT"
+    },
+    {
+      "title": "台積電產能利用率傳逼近97%，預計明年第一季先進製程調漲價格-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaElBUzI5dVlTZEpGdFJjYzBwSmdWYWs0bVkwa2czLTlLd0RiQ2N3c3lUdmpoYlJqd202VkRmZ1hqUzA2UTZGeV9UT2dwOGVBOXZ2eFlxTDV2eTllbkRveC0tZl92UEMtTVotZ215VUZvQl81TlItbHMwRFNhSUxwRkFn?oc=5",
+      "published": "Sat, 26 Dec 2026 09:37:01 GMT"
+    },
+    {
+      "title": "公佈了！　台積8月營收出爐 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE85RUk2anAtVzVfMFpBdEhXVUVoYVZ6NGtJcks4VUp2bzh5SjJBYUF4OHJXeDlBV2M0cVF2OWtMa0JHZ2dXWjhCbNIBTEFVX3lxTE0wbENiSEp4djFHWmQteE5VelFEZHBONER5aDdoYmRtTURnbFRxdXMtZlpLU2NYbTFWSEdGNlJKTkw0OENxSmNuXzBPaEU?oc=5",
+      "published": "Sat, 26 Dec 2026 09:23:55 GMT"
+    },
+    {
+      "title": "DDR5現貨跌破合約價！輝達逼記憶體三大廠讓步，台積電悄然站上DRAM核心？ - TNL The News Lens 關鍵評論網",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqdFZ0MHhhN1R3MVNral9hcFhDMVphS1RYMGk4V2R6MGxYT1RpY1k4eElOZlhfZkhVRU5FeUY3Qm1tWnNZM21MektaR3E5UEdndXRpVw?oc=5",
+      "published": "Sat, 26 Dec 2026 07:27:00 GMT"
+    },
+    {
+      "title": "麥肯錫報告：台灣半導體優勢不只工時長，關鍵因素是這幾點 | 李靖棠 | 新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91YVl5M1U0YmJJRzRsbnpONXBtaE1LN0tOTWlYTUprMXlaeE1KLUZoWExwTjJZaW40RThpdG1WQVJsMXFkcmJaUWEtZUF5QQ?oc=5",
+      "published": "Sat, 26 Dec 2026 03:40:00 GMT"
+    },
+    {
+      "title": "中東風險推升油價 中油仍凍漲 下週汽柴油維持不變、累計吸收385.8億元 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XbzdsTk5na1p6MG5DYjJNT2NuTUh3SmR2M2VOV3hmSE9hdnV2d19xMGl4VnVKTUp0c0t0bXFzbEUxVmpqVllPQzMwcDJuM1c1YUF2bmtzd1c3V0s5ZTlzdUVvZmxNaVFwVXRHRlU1N1hKNGo4cFZNTmtn?oc=5",
+      "published": "Sat, 26 Dec 2026 10:35:00 GMT"
+    },
+    {
+      "title": "美庫存意外增加且中東緊繃緩解 國際油價週四跌破81美元 - ENN台灣電報",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9uam9FWlZYeEhjRDhoZGpzOVI4Ynd3X1o5U3RsLVpLRWlVRW1veHdDUDdON0VaenhWVGc?oc=5",
+      "published": "Sat, 26 Dec 2026 21:04:30 GMT"
+    },
+    {
+      "title": "連33週凍漲！下週汽柴油價格不調整 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd1hfOVlmZEZ4b2l5TmFPWkphTjFKVy1ETGZRNzhQSW9ZeDlBUENTQ3VVaU0zM0x5RTZqVVJmc0tTeGJRRnk3R2YyWUJBRUlicUNwMzdKTGpJbURIU2toaDYxRHh1Tk96SS0xQU5OWUNlNFNfZkcwTXZpX2x3b3o0Y2pMS1ZWUGFBM3o0?oc=5",
+      "published": "Sat, 26 Dec 2026 09:11:10 GMT"
+    },
+    {
+      "title": "連33度凍漲！中油宣布下週汽、柴油不調整 吸收近386億 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kWjduUkdvRlk2UGFpN1hXSlIxaHR2TUdxT2pxWjVmWkxaYWdXR0pGRXZWYjI4aUNvSUVTOHZqUk5QR0hSOHQwVHp5M3A2QQ?oc=5",
+      "published": "Sat, 26 Dec 2026 09:05:00 GMT"
+    },
+    {
+      "title": "國際油價高檔震盪！中油宣布下週汽、柴油價格不調整 - 中天新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43YzNycU9VejdKeExJSHdkZGFXeVZYcnZGR1ZnVXloeXNGRzdrRkd6OVMxNjBzakV1OWhrWUVWWnUyakVGWTVNelZRTE1qQkRDRWlr?oc=5",
+      "published": "Sat, 26 Dec 2026 09:25:31 GMT"
+    },
+    {
+      "title": "2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VUmY1TkI5aTlrLWhWV2JHVUpxNTFpeHZCeXFFSnlEeU8tX1pvSUdjNEFSUlJXT0F1RmtoZFhRUnFOWGhfLWMtYm1XWHgwWVplckNv?oc=5",
+      "published": "Sat, 26 Dec 2026 14:23:36 GMT"
+    },
+    {
+      "title": "2026年國際大事回顧︱黃仁勳出軌辭職11日閃電回歸 美伊開戰掀能源危機 - 星島頭條",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxPNGxBTmJONzM3d0FvU2FpTGwyOE5SM21sMnkzYlJMOU5Ka0ZMcDk1SUFHSmEycm1ud244cFoxVldTdnFjYjVYUDUySEVDM0ZVRFNTTUZxTm5iaXJoQW1reGZNb2prYTQwbTBHMHhDbVN2emFNLWFwY0NNNFcxOXRTY0tHelZ5dW9DWjNncTBnQzdGZUxEemFleklaWnNkbkpBNEdzNnBzb0xBZEdWOVdsWHpTcTRBdHdFUF9RVXJtWWluWkFQaTlMbTNSOUF1UHZtUjYtVWZoLV9SaEVxZS1QaFBUZlAtVEJHV3V2MW9vZHRydHRBcXZrcnNmVXhBNEJBd0VqalpLMk9IcVJwZUU3V0FwdWVYVk5XLVZVVWhaNVN2NHNKNXRxNjJaQ2VYSG9iNWFaWXpCTzdyZi1SNEtVTUNtUHNEbm9NQ0FjY18yOUdMUTU2X2NMQWF3WTNXQ1M5ZkYxTVpPZm52YjU1WnhMX2lFUlJPSnNqY3hDOWIwZ1JqbFd3YWdEVWwwUlBZT3BrYnlwbmZWR0VMUGh2bDBDTExJRXVFandHYTBVTXVMSFdaV1h6bGU1Sg?oc=5",
+      "published": "Sat, 26 Dec 2026 23:00:48 GMT"
+    },
+    {
+      "title": "歐盟擬收緊產地標章門檻 土耳其示警出口與車產恐遭重挫 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01TDl0V0xBUXpSdTM1UDY0Q0lzTFRBUjRhUk1SdkVRY2ZTTl9xdWh3eGxEVGlUOXlsLWRBSVRPTFk4NWllVEFCTGowckxJWkJPNVE?oc=5",
+      "published": "Sat, 26 Dec 2026 13:28:19 GMT"
+    },
+    {
+      "title": "戰火、選舉與大國博弈　CNBC盤點2026年7大地緣事件 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tQ3RXd0w4LUJSUVRWX1c1ZWFtSk9nUlQ5TWk3X2o2azM1RnhLOXlVUURNeDBWUW1oOE1rc2hQWVZwTGV5VXcxT3N3NUtpeDUzUDJzazNWc0JiWUNKTXNSaHlSNEMwd9IBa0FVX3lxTE1IcWl0dXFUVzMtRm54alVDWjVLak81cE9aSThNRWJpSXlrX25ra3VORDg2bXZaeW42ZzhoQXdkRmdsUk1Hdl83b0RjRDVSbjluYVg3ZUFQYkFUZV9valB4S0lpRktZdV9jUjlZ?oc=5",
+      "published": "Sat, 26 Dec 2026 06:21:03 GMT"
+    },
+    {
+      "title": "上電視把話說死、故意不留退路，為什麼談判反而贏了？ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16anI3Y1ZOTk1ZRjRzNHJMdGNpejhYU1JzOVlWY3JSMHRTRV9vUDQ0WmtjUVpvamZ6eXhFUWd5S2FFZWZjd0V5YXphU3RRdndaTXdkYjlZU2lBYUUyLXfSAWNBVV95cUxQSG9QSlB5NE9OZE5sQzhoN3dtLWw5d1BjWHpFOUVDczNLbnZHQXJNOHRXeTBadDNzNWVPNGVaZ3lhMGZVUmMwMWJ0LTBTUXVsT1FTZGdFYkpjTFhMVDAxTVU0OG8?oc=5",
+      "published": "Sat, 26 Dec 2026 04:54:51 GMT"
+    },
+    {
+      "title": "【陳榮祥專欄】G20美印越貿易大結盟！農產品換關稅優惠，看懂美國「去中化」的印太圍堵戰略 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83N2lScDRtNkxtRDd3QkVDQTB6ejRoUGxZLS1QYkNEM2tWRGtFZFlWam9rNEQtUlZ6ZnBIVUpVaFB6VlNzRlVuOC03NXR0THc4LWc?oc=5",
+      "published": "Fri, 25 Dec 2026 23:49:51 GMT"
+    },
+    {
+      "title": "FOMC 成員異動 2027年鴿聲亮 Fed 升息次數可能少於預期 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15RF9PUHRfd2o4and6UkVrSmZCYXhPV252cVliVVF3RUFhRWlWeGlWcVFZNk5vTHFpa1VyLTFvWnRFMGNmXzVqVmZtRFRlVXNRR0ZvN283R3ViQdIBX0FVX3lxTE1wcXVTM3NQMUdIWUpNME1BSm91bkpoaG5pcG1jaWhrZ1VoR1NvUmZCTm5nZVBhbUtoTkpyaXBSLTFkRVdBaW9rRnQ4RUJEUDE1dU5TYWhoTGZqOEVzdDNv?oc=5",
+      "published": "Sat, 26 Dec 2026 17:57:44 GMT"
+    },
+    {
+      "title": "2027年美股預測分歧：華爾街看AI晶片、利率升息與出口管制風險 - 世界新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LYVk3bWRBNERCT3U0RWpEenA1bVgyeW5FZE9jVjV5TkdWVHRITC1KSmtISHlPbkVkWFBvbGRiU3RicXZFSnZHbGhxWGZuRFRTSEhWTjhnRWdXd1dRQ1lyZW1n0gFnQVVfeXFMUE1iY3I3WDl1RHNfOER6VHBEcVVPYXh1SEJIM3ZGa2JOZDRLanJhLU1qSmNnRjRQNk11YVN3RTJWQU81T3VQdDhIV0c2SVNmQzhBUlItQTJfV1ZFNXJNaDNIbGV0M2pEUQ?oc=5",
+      "published": "Sat, 26 Dec 2026 06:15:00 GMT"
+    },
+    {
+      "title": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5",
+      "published": "Sat, 26 Dec 2026 01:15:22 GMT"
+    },
+    {
+      "title": "黃金挫35%創13年最慘！瑞銀曝「AI失靈」劇本：有望破5500 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wUXdkTnlqN2M3LUF1ektCTnhnTWxhOTRSR3pfaFJIMExaQXVLLXRmeG9QMzMwa2JaVXRBZEI1TzY1OGdjU1RyYU9xaExGb0k?oc=5",
+      "published": "Sat, 26 Dec 2026 03:23:00 GMT"
+    },
+    {
+      "title": "【盤前】Fed升1碼今年恐還有第2刀！台指夜盤漲322點　台股逆襲戰開打 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFWURkT1BtSWF0Z1p1NkxYd2pYNGhGMnEyWVVaRVNnYkZjZFV5QmZYQnRNbWVISkRNc3EzUEpJVHJILWxjOVBKWtIBTEFVX3lxTE5fWVA1WWxPVjJTQjNJVTlFZVNlTEV3cUd3OHdOTWwtd0NZaWRzYUdfTjFtQjBQYWdZSGtEdEI5SG8tcnF5Y29LN0J6UVY?oc=5",
+      "published": "Sat, 26 Dec 2026 04:45:17 GMT"
+    },
+    {
+      "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BbWVFWFR5VkJWLWZkalhSNWszMm1DNG9wckZiamtPTGp2RTRnU0EwZ0x2alNpMFMxbHZhTDdvb2pzbXlpOTQ2dWtrZlRaeWZaeUduRlh3SDc2WDkwNFHSAWNBVV95cUxPVUt5M1dVaXlBZjZqSTNPMTFLQUF3ZFB4dHpoY3lQTUxLdkU4bFllS0FPdGJJa3Q3WkgwRzI3UlU1aWJyTFBvWmp0dHdTUFpFSTJlaEE0eHhOUUh4STdLODJwcDA?oc=5",
+      "published": "Sat, 26 Dec 2026 01:53:55 GMT"
+    }
+  ]
+}
