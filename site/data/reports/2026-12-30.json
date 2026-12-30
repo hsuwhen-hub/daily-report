@@ -905,7 +905,7 @@
   "kind": "full",
   "market": {
     "date": "2026-12-30",
-    "fetchedAt": "2026-12-29T23:11:04.361Z",
+    "fetchedAt": "2026-12-30T02:46:54.083Z",
     "twDate": "2026-12-29",
     "tw": [
       {
@@ -1328,12 +1328,12 @@
         "type": "etf",
         "quote": {
           "name": "元大台灣50",
-          "price": 90.8,
-          "change": 1.9500015258789034,
-          "monthChange": -6.100001525878909,
-          "monthPct": -6.295151114367936,
-          "changePct": 2.1947119407625775,
-          "date": "2026-12-29",
+          "price": 90.30000305175781,
+          "change": 1.4500045776367188,
+          "monthChange": -6.599998474121094,
+          "monthPct": -6.811143828886779,
+          "changePct": 1.6319691643653256,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": null,
@@ -1355,11 +1355,11 @@
         "quote": {
           "name": "台積電",
           "price": 2140,
-          "change": 20,
+          "change": 0,
           "monthChange": -140,
           "monthPct": -6.140350877192979,
-          "changePct": 0.9433962264150944,
-          "date": "2026-12-29",
+          "changePct": 0,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1398,12 +1398,12 @@
         "type": "stock",
         "quote": {
           "name": "聯發科",
-          "price": 3675,
-          "change": 200,
-          "monthChange": -320,
-          "monthPct": -8.01001251564456,
-          "changePct": 5.755395683453238,
-          "date": "2026-12-29",
+          "price": 3670,
+          "change": -5,
+          "monthChange": -325,
+          "monthPct": -8.1351689612015,
+          "changePct": -0.13605442176870747,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1442,12 +1442,12 @@
         "type": "stock",
         "quote": {
           "name": "日月光投控",
-          "price": 520,
-          "change": 22,
-          "monthChange": -43,
-          "monthPct": -7.637655417406752,
-          "changePct": 4.417670682730924,
-          "date": "2026-12-29",
+          "price": 507,
+          "change": -13,
+          "monthChange": -56,
+          "monthPct": -9.946714031971581,
+          "changePct": -2.5,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1486,12 +1486,12 @@
         "type": "stock",
         "quote": {
           "name": "鴻海",
-          "price": 229,
-          "change": 6,
-          "monthChange": 1.5,
-          "monthPct": 0.659340659340657,
-          "changePct": 2.690582959641256,
-          "date": "2026-12-29",
+          "price": 225,
+          "change": -4,
+          "monthChange": -2.5,
+          "monthPct": -1.098901098901095,
+          "changePct": -1.7467248908296942,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1530,12 +1530,12 @@
         "type": "stock",
         "quote": {
           "name": "廣達",
-          "price": 292,
-          "change": -3.5,
-          "monthChange": 14.5,
-          "monthPct": 5.225225225225216,
-          "changePct": -1.1844331641285957,
-          "date": "2026-12-29",
+          "price": 285,
+          "change": -7,
+          "monthChange": 7.5,
+          "monthPct": 2.7027027027026973,
+          "changePct": -2.3972602739726026,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1574,12 +1574,12 @@
         "type": "stock",
         "quote": {
           "name": "台達電",
-          "price": 1100,
-          "change": 55,
-          "monthChange": -65,
-          "monthPct": -5.579399141630903,
-          "changePct": 5.263157894736842,
-          "date": "2026-12-29",
+          "price": 1075,
+          "change": -25,
+          "monthChange": -90,
+          "monthPct": -7.725321888412018,
+          "changePct": -2.272727272727273,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1618,12 +1618,12 @@
         "type": "stock",
         "quote": {
           "name": "富邦金",
-          "price": 126.5,
-          "change": 4,
-          "monthChange": -14.5,
-          "monthPct": -10.283687943262409,
-          "changePct": 3.2653061224489797,
-          "date": "2026-12-29",
+          "price": 125.5,
+          "change": -1,
+          "monthChange": -15.5,
+          "monthPct": -10.99290780141844,
+          "changePct": -0.7905138339920948,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1662,12 +1662,12 @@
         "type": "stock",
         "quote": {
           "name": "中華電",
-          "price": 172,
-          "change": 3,
-          "monthChange": 7,
-          "monthPct": 4.2424242424242475,
-          "changePct": 1.7751479289940828,
-          "date": "2026-12-29",
+          "price": 173.5,
+          "change": 1.5,
+          "monthChange": 8.5,
+          "monthPct": 5.151515151515151,
+          "changePct": 0.872093023255814,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1706,12 +1706,12 @@
         "type": "stock",
         "quote": {
           "name": "南亞",
-          "price": 190,
-          "change": 9.5,
-          "monthChange": -69,
-          "monthPct": -26.640926640926644,
-          "changePct": 5.263157894736842,
-          "date": "2026-12-29",
+          "price": 187.5,
+          "change": -2.5,
+          "monthChange": -71.5,
+          "monthPct": -27.606177606177607,
+          "changePct": -1.3157894736842104,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1750,12 +1750,12 @@
         "type": "stock",
         "quote": {
           "name": "長榮",
-          "price": 261,
-          "change": 5.5,
-          "monthChange": 6.5,
-          "monthPct": 2.5540275049115824,
-          "changePct": 2.152641878669276,
-          "date": "2026-12-29",
+          "price": 270,
+          "change": 9,
+          "monthChange": 15.5,
+          "monthPct": 6.090373280943018,
+          "changePct": 3.4482758620689653,
+          "date": "2026-12-30",
           "digits": 2
         },
         "revenue": {
@@ -1791,17 +1791,12 @@
       "criteria": "0050 和聯發科是指定項目，其他是各重要產業中市值最大的上市公司。",
       "asOf": "2026-12-24"
     },
-    "exTsmc": {
-      "contribution": 158.85999999999999,
-      "restPct": 3.543500649987304,
-      "weightPct": 41.6361,
-      "asOf": "2026-10-30"
-    },
+    "exTsmc": null,
     "adr": {
-      "inTwd": 2261.230936552491,
-      "premiumPct": 5.664997035163144,
+      "inTwd": 2262.8755107231436,
+      "premiumPct": 5.741846295474007,
       "adrDate": "2026-12-29",
-      "twDate": "2026-12-29"
+      "twDate": "2026-12-30"
     },
     "institutions": [
       {
@@ -1951,61 +1946,61 @@
       {
         "name": "台積電",
         "price": 2140,
-        "change": 20,
+        "change": 0,
         "monthChange": -140,
         "monthPct": -6.140350877192979,
-        "changePct": 0.9433962264150944,
-        "date": "2026-12-29",
+        "changePct": 0,
+        "date": "2026-12-30",
         "digits": 1
       },
       {
         "name": "鴻海",
-        "price": 229,
-        "change": 6,
-        "monthChange": 1.5,
-        "monthPct": 0.659340659340657,
-        "changePct": 2.690582959641256,
-        "date": "2026-12-29",
+        "price": 225,
+        "change": -4,
+        "monthChange": -2.5,
+        "monthPct": -1.098901098901095,
+        "changePct": -1.7467248908296942,
+        "date": "2026-12-30",
         "digits": 1
       },
       {
         "name": "廣達",
-        "price": 292,
-        "change": -3.5,
-        "monthChange": 14.5,
-        "monthPct": 5.225225225225216,
-        "changePct": -1.1844331641285957,
-        "date": "2026-12-29",
+        "price": 285,
+        "change": -7,
+        "monthChange": 7.5,
+        "monthPct": 2.7027027027026973,
+        "changePct": -2.3972602739726026,
+        "date": "2026-12-30",
         "digits": 1
       },
       {
         "name": "聯發科",
-        "price": 3675,
-        "change": 200,
-        "monthChange": -320,
-        "monthPct": -8.01001251564456,
-        "changePct": 5.755395683453238,
-        "date": "2026-12-29",
+        "price": 3670,
+        "change": -5,
+        "monthChange": -325,
+        "monthPct": -8.1351689612015,
+        "changePct": -0.13605442176870747,
+        "date": "2026-12-30",
         "digits": 1
       },
       {
         "name": "台達電",
-        "price": 1100,
-        "change": 55,
-        "monthChange": -65,
-        "monthPct": -5.579399141630903,
-        "changePct": 5.263157894736842,
-        "date": "2026-12-29",
+        "price": 1075,
+        "change": -25,
+        "monthChange": -90,
+        "monthPct": -7.725321888412018,
+        "changePct": -2.272727272727273,
+        "date": "2026-12-30",
         "digits": 1
       },
       {
         "name": "日月光投控",
-        "price": 520,
-        "change": 22,
-        "monthChange": -43,
-        "monthPct": -7.637655417406752,
-        "changePct": 4.417670682730924,
-        "date": "2026-12-29",
+        "price": 507,
+        "change": -13,
+        "monthChange": -56,
+        "monthPct": -9.946714031971581,
+        "changePct": -2.5,
+        "date": "2026-12-30",
         "digits": 1
       }
     ],
@@ -2140,48 +2135,48 @@
       },
       {
         "name": "歐洲 STOXX 50",
-        "price": 6296.88,
-        "change": 6.239863281250109,
-        "monthChange": 204.7901562500001,
-        "monthPct": 3.361574788003141,
-        "changePct": 0.09919281894425572,
+        "price": 6296.8798828125,
+        "change": 6.23974609375,
+        "monthChange": 204.7900390625,
+        "monthPct": 3.3615728644021514,
+        "changePct": 0.09919095605752937,
         "date": "2026-12-29"
       },
       {
         "name": "日經 225",
-        "price": 60755.81,
-        "change": 808.5404687499977,
-        "monthChange": 685.0599999999977,
-        "monthPct": 1.1404219191536669,
-        "changePct": 1.3487527873617537,
-        "date": "2026-12-29"
+        "price": 60985.359375,
+        "change": 229.55078125,
+        "monthChange": 914.609375,
+        "monthPct": 1.522553613863642,
+        "changePct": 0.3778252426610187,
+        "date": "2026-12-30"
       },
       {
         "name": "韓國 KOSPI",
-        "price": 5238.44,
-        "change": 99.3501562499996,
-        "monthChange": 17.2700781249996,
-        "monthPct": 0.3307702753102104,
-        "changePct": 1.933224739606881,
-        "date": "2026-12-29"
+        "price": 5157.830078125,
+        "change": -80.60986328125,
+        "monthChange": -63.33984375,
+        "monthPct": -1.2131350769609472,
+        "changePct": -1.5388143069864122,
+        "date": "2026-12-30"
       },
       {
         "name": "香港恆生",
-        "price": 22496.09,
-        "change": 112.53921875000015,
-        "monthChange": -406.33968749999985,
-        "monthPct": -1.7742208710797902,
-        "changePct": 0.5027764354718498,
-        "date": "2026-12-29"
+        "price": 22740.259765625,
+        "change": 244.169921875,
+        "monthChange": -162.169921875,
+        "monthPct": -0.7080904693859247,
+        "changePct": 1.0853882766779435,
+        "date": "2026-12-30"
       },
       {
         "name": "上證指數",
-        "price": 3562.5017,
-        "change": 8.8317781249998,
-        "monthChange": -111.9902433593752,
-        "monthPct": -3.0477749056374015,
-        "changePct": 0.2485255614381863,
-        "date": "2026-12-29"
+        "price": 3563.60107421875,
+        "change": 1.09912109375,
+        "monthChange": -110.890869140625,
+        "monthPct": -3.017855824695148,
+        "changePct": 0.030852505015074003,
+        "date": "2026-12-30"
       }
     ],
     "rates": [
@@ -2233,71 +2228,71 @@
     "commodities": [
       {
         "name": "黃金（美元／盎司）",
-        "price": 3558.10009765625,
-        "change": -45,
-        "monthChange": -107.699951171875,
-        "monthPct": -2.937965784748797,
-        "changePct": -1.2489245033539775,
+        "price": 3562.5,
+        "change": -1.699951171875,
+        "monthChange": -103.300048828125,
+        "monthPct": -2.817940079987391,
+        "changePct": -0.04769516848559723,
         "date": "2026-12-29",
         "digits": 1
       },
       {
         "name": "白銀（美元／盎司）",
-        "price": 41.3849983215332,
-        "change": -0.16800308227539062,
-        "monthChange": -1.5330009460449219,
-        "monthPct": -3.57193012770054,
-        "changePct": -0.4043103424533663,
+        "price": 41.349998474121094,
+        "change": 0.21699905395507812,
+        "monthChange": -1.5680007934570312,
+        "monthPct": -3.6534806379978635,
+        "changePct": 0.527554656878952,
         "date": "2026-12-29",
         "digits": 2
       },
       {
         "name": "銅（美元／磅）",
-        "price": 5.438000202178955,
-        "change": 0.043000221252441406,
-        "monthChange": -0.023999691009521484,
-        "monthPct": -0.43939383886570926,
-        "changePct": 0.7970383948927603,
+        "price": 5.454500198364258,
+        "change": 0.07650041580200195,
+        "monthChange": -0.00749969482421875,
+        "monthPct": -0.13730675523394575,
+        "changePct": 1.4224696707881725,
         "date": "2026-12-29",
         "digits": 3
       },
       {
         "name": "西德州原油（美元／桶）",
-        "price": 78.80000305175781,
-        "change": -1.089996337890625,
-        "monthChange": -3.5999984741210938,
-        "monthPct": -4.368930106136537,
-        "changePct": -1.364371443507432,
+        "price": 78.23999786376953,
+        "change": -0.69000244140625,
+        "monthChange": -4.160003662109375,
+        "monthPct": -5.048548040139133,
+        "changePct": -0.874195412059315,
         "date": "2026-12-29",
         "digits": 2
       },
       {
         "name": "玉米（美分／英斗）",
-        "price": 445.25,
-        "change": 7.75,
-        "monthChange": 4.75,
-        "monthPct": 1.0783200908059065,
-        "changePct": 1.7714285714285714,
+        "price": 445,
+        "change": -0.75,
+        "monthChange": 4.5,
+        "monthPct": 1.0215664018161208,
+        "changePct": -0.16825574873808188,
         "date": "2026-12-29",
         "digits": 2
       },
       {
         "name": "小麥（美分／英斗）",
-        "price": 548.25,
-        "change": 10.25,
-        "monthChange": -12.25,
-        "monthPct": -2.185548617305977,
-        "changePct": 1.9052044609665426,
+        "price": 548.5,
+        "change": 0.25,
+        "monthChange": -12,
+        "monthPct": -2.140945584299736,
+        "changePct": 0.045599635202918376,
         "date": "2026-12-29",
         "digits": 2
       },
       {
         "name": "黃豆（美分／英斗）",
-        "price": 1260.25,
-        "change": 3.5,
-        "monthChange": -0.75,
-        "monthPct": -0.059476605868358234,
-        "changePct": 0.2784961209468868,
+        "price": 1260.5,
+        "change": -5.25,
+        "monthChange": -0.5,
+        "monthPct": -0.03965107057890549,
+        "changePct": -0.41477384949634605,
         "date": "2026-12-29",
         "digits": 2
       }
@@ -2305,31 +2300,31 @@
     "macro": [
       {
         "name": "美元兌台幣",
-        "price": 33.00199890136719,
-        "change": 0.016998291015625,
-        "monthChange": 0.01490020751953125,
-        "monthPct": 0.045169803073075165,
-        "changePct": 0.0515333960924363,
-        "date": "2026-12-29",
+        "price": 33.0260009765625,
+        "change": -0.034698486328125,
+        "monthChange": 0.03890228271484375,
+        "monthPct": 0.1179318104810978,
+        "changePct": -0.10495387844734722,
+        "date": "2026-12-30",
         "digits": 3
       },
       {
         "name": "美元兌日圓",
-        "price": 162.71299743652344,
-        "change": 0.805999755859375,
-        "monthChange": 3.1519927978515625,
-        "monthPct": 1.9754154876307606,
-        "changePct": 0.4978165041693145,
-        "date": "2026-12-29",
+        "price": 162.75100708007812,
+        "change": 0.1680145263671875,
+        "monthChange": 3.19000244140625,
+        "monthPct": 1.999236874090915,
+        "changePct": 0.103340776134184,
+        "date": "2026-12-30",
         "digits": 2
       },
       {
         "name": "美元指數",
-        "price": 106.78399658203125,
-        "change": 0.38399505615234375,
-        "monthChange": 2.3939971923828125,
-        "monthPct": 2.2933204391034856,
-        "changePct": 0.3608976039901159,
+        "price": 106.78099822998047,
+        "change": -0.02899932861328125,
+        "monthChange": 2.3909988403320312,
+        "monthPct": 2.290448179243043,
+        "changePct": -0.027150387862683756,
         "date": "2026-12-29",
         "digits": 2
       },
@@ -2345,12 +2340,12 @@
       },
       {
         "name": "比特幣（美元）",
-        "price": 48129.5,
-        "change": -835.53125,
-        "monthChange": -11829.984375,
-        "monthPct": -19.729963488365975,
-        "changePct": -1.70638357348133,
-        "date": "2026-12-29",
+        "price": 48023.98046875,
+        "change": -941.05078125,
+        "monthChange": -11511.6796875,
+        "monthPct": -19.335772304007136,
+        "changePct": -1.921883346597476,
+        "date": "2026-12-30",
         "digits": 0
       }
     ],
