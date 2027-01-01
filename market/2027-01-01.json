@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "fetchedAt": "2026-12-31T23:11:22.491Z",
+  "fetchedAt": "2027-01-01T02:51:08.538Z",
   "twDate": "2026-12-31",
   "tw": [
     {
@@ -91,25 +91,25 @@
   },
   "valuation": {
     "date": "2026-12-31",
-    "months": 60,
+    "months": 61,
     "pe": {
       "now": 15.3,
-      "median": 18.55,
+      "median": 18.32,
       "percentile": 20
     },
     "pb": {
       "now": 1.43,
-      "median": 1.62,
-      "percentile": 12
+      "median": 1.6150000000000002,
+      "percentile": 11
     },
     "yield": {
       "now": 3.78,
       "median": 3.8,
-      "percentile": 47
+      "percentile": 46
     },
     "tsmcPe": {
       "now": 21.88,
-      "median": 23.21,
+      "median": 23.18,
       "percentile": 43
     }
   },
@@ -461,8 +461,8 @@
         "pe": 21.88,
         "pb": 7.97,
         "yield": 1.02,
-        "months": 60,
-        "median": 23.21,
+        "months": 61,
+        "median": 23.18,
         "percentile": 43
       },
       "flow": {
@@ -505,9 +505,9 @@
         "pe": 60.16,
         "pb": 12.83,
         "yield": 1.43,
-        "months": 60,
+        "months": 61,
         "median": 20.22,
-        "percentile": 90
+        "percentile": 89
       },
       "flow": {
         "days": 5,
@@ -549,9 +549,9 @@
         "pe": 29.33,
         "pb": 5.34,
         "yield": 1.29,
-        "months": 60,
+        "months": 61,
         "median": 19.12,
-        "percentile": 78
+        "percentile": 77
       },
       "flow": {
         "days": 5,
@@ -593,9 +593,9 @@
         "pe": 13.58,
         "pb": 1.6,
         "yield": 3.19,
-        "months": 60,
+        "months": 61,
         "median": 13.28,
-        "percentile": 52
+        "percentile": 51
       },
       "flow": {
         "days": 5,
@@ -637,8 +637,8 @@
         "pe": 11.57,
         "pb": 3.38,
         "yield": 5.5,
-        "months": 60,
-        "median": 15.76,
+        "months": 61,
+        "median": 15.72,
         "percentile": 28
       },
       "flow": {
@@ -681,9 +681,9 @@
         "pe": 33.48,
         "pb": 9.1,
         "yield": 1.04,
-        "months": 60,
+        "months": 61,
         "median": 26.55,
-        "percentile": 72
+        "percentile": 70
       },
       "flow": {
         "days": 5,
@@ -725,9 +725,9 @@
         "pe": 12.6,
         "pb": 1.48,
         "yield": 3.35,
-        "months": 60,
+        "months": 61,
         "median": 11.85,
-        "percentile": 55
+        "percentile": 54
       },
       "flow": {
         "days": 5,
@@ -769,9 +769,9 @@
         "pe": 32.02,
         "pb": 3.58,
         "yield": 2.98,
-        "months": 60,
+        "months": 61,
         "median": 26.47,
-        "percentile": 100
+        "percentile": 98
       },
       "flow": {
         "days": 5,
@@ -813,7 +813,7 @@
         "pe": 16.98,
         "pb": 2.7,
         "yield": 0.44,
-        "months": 53,
+        "months": 54,
         "median": 48.19,
         "percentile": 28
       },
@@ -857,9 +857,9 @@
         "pe": 7.38,
         "pb": 0.96,
         "yield": 5.9,
-        "months": 60,
+        "months": 61,
         "median": 3.93,
-        "percentile": 82
+        "percentile": 80
       },
       "flow": {
         "days": 5,
@@ -871,7 +871,7 @@
   ],
   "watch": {
     "criteria": "0050 和聯發科是指定項目，其他是各重要產業中市值最大的上市公司。",
-    "asOf": "2026-12-24"
+    "asOf": "2026-12-31"
   },
   "exTsmc": {
     "contribution": -198.575,
@@ -880,8 +880,8 @@
     "asOf": "2026-10-30"
   },
   "adr": {
-    "inTwd": 2245.725120125245,
-    "premiumPct": 4.452331168616053,
+    "inTwd": 2242.5241614729866,
+    "premiumPct": 4.303449370836598,
     "adrDate": "2026-12-31",
     "twDate": "2026-12-31"
   },
@@ -1249,20 +1249,20 @@
     },
     {
       "name": "香港恆生",
-      "price": 22773.48,
-      "change": 49.66945312499956,
-      "monthChange": -128.94968750000044,
-      "monthPct": -0.5630393336405692,
-      "changePct": 0.21857889117030221,
+      "price": 22773.48046875,
+      "change": 49.669921875,
+      "monthChange": -128.94921875,
+      "monthPct": -0.5630372869144917,
+      "changePct": 0.21858095398454486,
       "date": "2026-12-31"
     },
     {
       "name": "上證指數",
-      "price": 3610.972,
-      "change": 27.402908203125207,
-      "monthChange": -63.51994335937479,
-      "monthPct": -1.7286728162289045,
-      "changePct": 0.7646820111785491,
+      "price": 3610.971923828125,
+      "change": 27.40283203125,
+      "monthChange": -63.52001953125,
+      "monthPct": -1.7286748892195836,
+      "changePct": 0.7646798855916479,
       "date": "2026-12-31"
     }
   ],
@@ -1387,21 +1387,21 @@
   "macro": [
     {
       "name": "美元兌台幣",
-      "price": 33.11399841308594,
-      "change": 0.10799789428710938,
-      "monthChange": 0.12689971923828125,
-      "monthPct": 0.3846949997513782,
-      "changePct": 0.3272068490261288,
+      "price": 33.06679916381836,
+      "change": 0.06079864501953125,
+      "monthChange": 0.19390106201171875,
+      "monthPct": 0.589850829127414,
+      "changePct": 0.1842048235589856,
       "date": "2026-12-31",
       "digits": 3
     },
     {
       "name": "美元兌日圓",
-      "price": 162.75,
-      "change": 0.014007568359375,
-      "monthChange": 3.188995361328125,
-      "monthPct": 1.9986057173240201,
-      "changePct": 0.008607541669221737,
+      "price": 162.427001953125,
+      "change": -0.308990478515625,
+      "monthChange": 2.816009521484375,
+      "monthPct": 1.764295477763178,
+      "changePct": -0.18987224270342068,
       "date": "2026-12-31",
       "digits": 2
     },
@@ -1427,12 +1427,12 @@
     },
     {
       "name": "比特幣（美元）",
-      "price": 49241.8203125,
-      "change": -696.3828125,
-      "monthChange": -10293.83984375,
-      "monthPct": -17.290208619059655,
-      "changePct": -1.3944891264046657,
-      "date": "2026-12-31",
+      "price": 49238.73828125,
+      "change": -699.46484375,
+      "monthChange": -10382.84375,
+      "monthPct": -17.414572703820486,
+      "changePct": -1.4006608167281749,
+      "date": "2027-01-01",
       "digits": 0
     }
   ],
@@ -1441,9 +1441,19 @@
   ],
   "headlines": [
     {
+      "title": "【1230台股盤前】權值領軍反彈近千點、矽晶圓與ABF載板強攻！量能未顯著放大仍屬弱勢反彈，投本比鎖定【聖暉*】【家登】【宏碁】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMitwVBVV95cUxPeHl4NXRDejVIR2JuOU9BODRhQnBIVG81Sy0wTFB5VGgxbmdtd0xBaEpZbXVuSXpkOUFwZmEzc0tpdTQ3Vk1fQzZ6R0NMVzl5b2IwQ2c3T0RZUnBRXzdTeDQtSlZTQ2lyZWpseWJiZkEtZTBPQVlDbFQ1cldpR05xNm9mU2pFTFNONzI4cEF0SDhmVGpvMS1kX0R3cGpVTTlRa2U2Snk5Qkg4N0daaHBHNmJuV1R0UGJZTmpKNGUxclRVamdaZEZiZUQ1T1hLbEc4blVXMGE4VHl0bzAxS2lPLUpScE1RQV9fRXhpZXM0TU5MdGdSSFNwYjVyYkNRc1BzU0xya2dRcFZESVdEcjk1VE05WGJTc0RlRkpwQng4NDZtS1N1bmlFRkxkdnJBckNfZ3EzX0dvUDc3eHU2TUZsaHJaV0VqTzhWeEU3Z2o3Um1DeGR5NFAyVV9FQjVLRlg0TnRHZExrV3c5UEVmQmg5Z3Zqa0ktU0szXzFSRV9oOGVkay1iM3k2UFV6QjRSNC1TMTBKa3BJeXRLd0hSS0I2RWVDUDEwSDJOcFJtU08wQVlISTdwMTJ2QTNXdlY2dVNqUkE0MEItaXgwS3NuR0VNQlVOYldxaGpIYUZfOXdNeF9DTF9rVTVGZ25Ub0FKOHBqQ2F3S2tudHpLNlZTWk1uc21udmk3Smk5V2NkWk1kWWdSSUpMazg5LXIycE5UbTFJN0owUmlqVkRqWWotM0V0VWxfUUlfTU1xSG9IVkF1OW0tdGc3UmR5enN0MFVERjE0TS1VZXQ3a3BJcUhWOTRydmdNTzlLLXBGUXZZZXBpdkhxWFdGWHNLV1JKMmlOZzB5V0FhYlNCU25VMGJBOEpfZmhQVVdsQ1g3dVplZ3B2cEQ1bjdsSlZSVElIRXlYbnpXcEdtTnkzYw?oc=5",
+      "published": "Fri, 01 Jan 2027 01:46:09 GMT"
+    },
+    {
       "title": "朱成志：台股2027年迎產業輪動！資安、IPC異軍突起 矽光子再掀漲價題材 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00S1hPWndsbTF4SUlxaW04YkU0UndGVXhFYlRaMnRvM2xVWFgxZmo3cFJSTkUzTUc0eWFJODN2TFJwQnFYWjh6YUdWT0g2SU52UjJ2alY4MnNGUdIBX0FVX3lxTFB2T0VxVDAtYTdQUjM3Y21kdWhWQ0ZnSlpVMkw1WUtvQkw3bXlKb2xWZ1luQmhWRkhPQ0RhMU55cE9zSU5ZT2dxSDRKLTVjRE0tNWdxQ2txS1BDM25LZ2RF?oc=5",
       "published": "Thu, 31 Dec 2026 16:42:08 GMT"
+    },
+    {
+      "title": "《基金》台股去年漲逾3成 投信：2027產業輪動加快、個股表現分化 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXpCakxxT3Z5ejJ0LTR0OXlFMEJvTmRKampjVjNmN2xCcjFIOEN5MG5uVjBjT00wQjVic0ZCSDBScEJQM0JRSl9udmhybkZuOTFoUW1UdDBmNVBjVGVrczI0ZWdPUmxxMW04SjZlLWRXN01DTHFldnFabncwbVVzSURmZHprUjlN?oc=5",
+      "published": "Fri, 01 Jan 2027 01:46:00 GMT"
     },
     {
       "title": "AI領軍 被動式台股ETF績效亮 - 中時新聞網",
@@ -1461,24 +1471,24 @@
       "published": "Thu, 31 Dec 2026 06:48:00 GMT"
     },
     {
-      "title": "台股盤後12/31封關：跌241點收38,835.27、全年漲9,872點，台積電拖累八成、外資賣215億 - vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yQVJQTHZJekV5cUZ5MUdOdWdva3ZWS2RSLTJJczU1OXdHSUJCaklhOTB3Q2pRS29mOWF6eTRidXAtaGl5dTZfMldSeUV5Zm45d1Z1QkFJcDUyS3FyaHfSAWNBVV95cUxNWWdaYkVIYUt6SDhfZFFLekFMQkpIVUtycW9TcWIxUHQxblR0WGJuMWZfdldyYm8tRXZ5TDMxZWp2WGg1aGNiYkJWbW1iM1pKNTA2Wk5XZmYxRGhQNVRWejhoOHc?oc=5",
-      "published": "Thu, 31 Dec 2026 09:04:53 GMT"
-    },
-    {
-      "title": "2027~2030台股資安產業深度分析 | 陳學進的貼文 - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzdFpzaXMtdEl4S3BLc21HQ1RyaDlwbnpMcnNaTlhkQ0dWMzlTbWlHaEtCQS1Nb1dCTks0SGtYQVRaR0pZM1Rzbg?oc=5",
-      "published": "Thu, 31 Dec 2026 14:36:12 GMT"
-    },
-    {
       "title": "AI聚焦具技術門檻與擴產能見度高的供應鏈，從機櫃電力（貿聯）、測試設備（鴻勁）、半導體耗材（中砂）到ABF載板景碩 - 永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMikwVBVV95cUxONWhaUy1oSE5abmtURjNOb091ZGljRHJ1LWhyeWVDYmp0RTBYbXBKZkVQY2ZKc25RcjFYMlY3eTVQQlVVeTJNcnNRaWRIOERkZ2RDZlNVMmhoakdRMVZReW5iZXVLX19Za1JmSFpfeFNZLWpTNzljR2U0YTUtYThON0ZxZURHT0ZJQlJ0Vk14aVFVMVVDRGFxSm5uWGxuMWQ4eHptSEJpWHhoRXNXOFcyUmZDMVF1T3lkVzRsY2tVSHQ1bk43NzhrV0MxQmdFZzNnRVNFU1pYaUFFbXoyektHNi1KbV9sS29vRkt0OFdnaFRicElIdU5zdXVnSDVjZGRFT3ZVQmJwcndiV09BR2JVdE9zRmNvZ2hHZkVTRi1PTkhnQklBcGRZWnNCRUJkSUh6OGJ5NGF1dVh3MXBrSU0zV29wb1g2cmU1QUVjZTV1ZEpmNC1RNE9yNGdhampPSmwzNnR2a2wzeEZPZ2JVaHZYZUVBWk1zR2d1TW9relNDbWhOODhOV0Q3NHVzZ3RYOUE3NlQwR0lEV2lDNjRvNzBfZU9FN2dUMGtMLU1vYzZYX2h5Z1ZrVFpSUC1OcWZPOGNyM3dKY1hGQXVwejVzZ01iMEZhRTVuUGY3amR3b2pwTE52YWtzVExqbTFGNE1KRmI0YzJPRWVIUDUxdXJtanpQeDFXRzVfYzNkM21HZDJKQWZ5V1QzZjl2dDRFYVkyT3AxY2FwMmRFUGtONzRBa0ZKQUd5QXRKZUxuRWI2RHZJdTlHNXZPYlBrVHk1ZE9rVUFvSml1QXJjS0ZFMTNXbldIZ2NXbG9fcEFVWElYMVVrZ1U5WW4yb1NCQVEyMnR6TlBOZFh0YVdvMVRqb1NUM01LeXAxOA?oc=5",
       "published": "Thu, 31 Dec 2026 18:00:20 GMT"
     },
     {
-      "title": "它布局科技龍頭 主要鎖定這9強！ - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yT0hWdUd6bk9jMi1ybk0xalNCdEpBYVlHaVZDWE44MFFMSTUxeXlQdC1DaXl5dDhTV2pBWU50QjJHaExOYnBOTDBDTmpwOUNXQUJXTEhBN2tZd2JHZ3c?oc=5",
-      "published": "Thu, 31 Dec 2026 20:20:00 GMT"
+      "title": "AI領軍被動式台股ETF績效亮- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2bEQ3MEhRaWVwQVBhaUIzV1BzLV9Sc1F5MmVGakhfeG1PRm13eWlWLXdxMkhTWlplNTg4S0dPSVB3ZUNCdUE4Uko2RnB2emtXM0RlWnZiLVVudGFpYUtR?oc=5",
+      "published": "Thu, 31 Dec 2026 19:00:00 GMT"
+    },
+    {
+      "title": "2027科技股恐先震後漲！它布局科技龍頭 主要鎖定這9強 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNHdCLU8zRjVfVEJiT0NCaWQ4UHg5U2ZyRlBpcnpSQUNsT3JtaGJtOVQ3U0dhZTllQzVpY0dsYUFYZDRhWVV4aG43SQ?oc=5",
+      "published": "Thu, 31 Dec 2026 20:26:34 GMT"
+    },
+    {
+      "title": "台股修正AI夢碎？「這類股」有價值 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1taVVLTHhtWGdWSEFFVVJfVklveWUyeU5EdTRMRC1QYjhETXZLdzUzZkJ3U0dwN1FmOGlUby1oSHhQQlY5UDNVMGVnTlp3dl9UX2F6Q2xvRUE1SWhQ?oc=5",
+      "published": "Fri, 01 Jan 2027 00:00:00 GMT"
     },
     {
       "title": "iKnow - 科技產業資訊室",
@@ -1491,24 +1501,19 @@
       "published": "Thu, 31 Dec 2026 13:27:12 GMT"
     },
     {
-      "title": "「封」霸2026！AI浪潮推升先進封裝，六檔半導體股蓄勢待發｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQbUhWMXB4TF9FRUU3VThBU2tLX0VJQS1SdnIwbDRJQ2pyTVNBbUdzYi1CdlgxbEJNUzJOOHNCbTJsUkVNSnc1UHo2UlN3cEVaSTZVbk9XZ2pCQlZIb1pLd3RQTXN0bjZESndlNEdUS2tFRF9ORkNNWWM1WFNpQ2ZLTzFoOHI0WE93SkN5STFfREI5bmpDbm5kcE5ROGJtYzZSV2NpMEo0R0hlemtlMmxRdjdDRDM3bm5fOHJzZDhLekZnR1hmSWVjRXcwb2FWTnhpNjc1dVpvWVJjOUxJMlJYeDVPQW9RYmZVMWI0QXJJTWJSamRSZUs1Y0Iwc0FXY3R1d284V3NReHpHQlhrNUpOV1ZKWFJhN2lvSDNGLXpld0o1YVBTMEZ2dHdLRWpaZzg4bUV6ME1tdHpQUEthaG10ZzF4QmY5VFVWS1ZXWFRfQUplZlc3ZXIxYU9MSlFuVkFaWDdrNC0xUjFMWUFFc2daQWlISVZCN1NIZEE?oc=5",
-      "published": "Thu, 31 Dec 2026 18:00:20 GMT"
+      "title": "川普對精煉銅加徵關稅！銅價急漲，哪些企業有望受惠？(FCX、RIO、SCCO)｜美股評析｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPY0JvSmgyWkZwMVNBVElHUFZ0T1FQNWJPR2hGMmFvb2N3YkRXRnM5QjBKZWdWZXhYMmo5SnV1d015MzdxTGJFRERaUWFtb2ZTWXgzQVNHR0V6bHNGMzlSMUMtMUtlRXVmd3haZEtGekp4T3hhVXViaUN2MC1fRm9MQzgzVFRVSHRiTnBRT1JWLTluUzhoa3RKTXBnQ1U0YWNLZ1ZrRWNyM3FfQWxhV1JRNF82aEFGR3otSXF3QnFhRzVlUXlVTi1qOE1ya0dWSEktTnlpQTJXaHM4NWlKakVnTVo2YkRwRXhyeE1sQTdheldqVGN4Ykp0QlBGT1Nzc3VuMHJxcWFpb3NLQkpEb2J0TUU5NHNkbndUem1yVlUxQTlEQVZQcVFjbTAyeFhIYUp0NENCMTkzSTJUMl84RE1qZjdzMzhTNlZqZkdTcjY4NzBkS0JKdnZIdi1SelJGa1NYVTJHYWNUMmhOeVk5SFhya2lXemhfdW1jM0dhZjlGMW9lS1lkbnNicnBLS2NIODRwQW5ETEV6TU5YempMWUdySDFDMXJOaGFKb0huOFdsbTg0cmFqaTRpQ3YtOEVveHpuZzRFNmlHRDdwQVpyQXBaWGctSFE?oc=5",
+      "published": "Thu, 31 Dec 2026 08:17:49 GMT"
     },
     {
-      "title": "半導體ETF稱霸2026年績效榜 「00891」與「00947」奪冠亞軍 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSVh2OGw0TktXR29LdDNjSGN3RnA0UmRyMjg1OUltdDM3N0w4amlHbzVjVmVHSEFTa29iNGdpTElkUGlNZ0hlYU1mM0hHc1p1N0sxWnUyNUpsXzJzS1Q00gFkQVVfeXFMUGd6WHNsUlo2UENRYm5WbzV1SUlHb1F2d05NMTI2eDE1ekN4UXpzX292N0VCYmNPcllCcVhxMndERTFVVEFkUGx3V21sMTV3dkFhWndodGJ3bmlYWmZHTWU1OUVNag?oc=5",
-      "published": "Thu, 31 Dec 2026 13:46:06 GMT"
-    },
-    {
-      "title": "TPH：化工企業經歷「動盪」2026年後明年仍將面對艱難一年美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHJMYlpHQWFHRDVjYXZlZ2xZUHpLY0pjMWI3ekotcEl1WnRqeWdzVTVELVNxVGNSZkVLNG03OUpVbUJTcktwZzdvM1NJV040TkRsaEdVZHRYcC1ULWRkZXh0NlE3bFJ4MHJBTFNMN0tMWXNRMk9PdWFoZl9uY3NJVzl3bzNERVJ6ekx3?oc=5",
-      "published": "Thu, 31 Dec 2026 20:41:00 GMT"
+      "title": "美國電力公司Xcel Energy簽下20年期數據中心供電協議 涉及約80億美元新增投資 - AASTOCKS.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX045eGY3RktscFpwcWhtd0ItMnZoRXRldjM3N2ZpT0RhdTA3NFFUekgzRGJHbnpicEZIbkdyZGE2TEJQOGsxeVRaeWdhUElMUmpmZDRuQlhLSEpyRUtHamhHdFRINUpqZlcycHNhQXZmbTh2S3dBODZnNXhlckF5UFlsZTA5LXpYTVE?oc=5",
+      "published": "Thu, 31 Dec 2026 23:09:00 GMT"
     },
     {
       "title": "籌資熱度破警戒線！小摩示警AI風潮反轉：恐致美股崩25% - 三立新聞",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qV3JZTDd3OV83ZDNEMWNFb3h3ZGI5RC1JVVpINFJkUUlhaE5tbWVxR1F1N3BsSXNNR2N2UEJZNENVSlp0UHVjZXJPVQ?oc=5",
-      "published": "Thu, 31 Dec 2026 18:12:16 GMT"
+      "published": "Thu, 31 Dec 2026 18:12:32 GMT"
     },
     {
       "title": "美國安局再示警！AI威脅讓比特幣挨打 卻讓7檔資安股2026年翻倍 - 鉅亨網",
@@ -1521,19 +1526,19 @@
       "published": "Thu, 31 Dec 2026 14:23:46 GMT"
     },
     {
-      "title": "2027 第一季展望 | 全球、歐美成熟市場股市 - 鉅亨買基金",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0IxY2dvYzIzazFyYWF0R0o2NUs3WFR0bkpBdWtqNE5ENEJaTko5WVlOdTJCRXpNbGxMcEx4OEtpMlNfQWY2bm44SzdFb2NWUmowRFRhOEk2RDB4ZHQyQkc4TUpjX0VKYnFSX0dkeEJXM3FwaDc2Rnd4X2trMmpHV21keF9va1lyeWlsM2s0UWJnTE5veTRHSzF3?oc=5",
-      "published": "Thu, 31 Dec 2026 02:15:00 GMT"
-    },
-    {
-      "title": "資安股逆勢崛起！標普500近五日漲幅前十名，六家竟與資安有關(OKTA、FTNT、CRWD、GEN、PANW、AKAM)｜美股評析 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPaWVzSHJtZXdEUjZlZEVpMFJENWFaTU45b1VLRVh2NkVqdXNNa1Rnem1LNXViekVXWHdfbkw2bUQ2REFXdVFNZ0NWN2FBa1cyRjR5WTJqR0xlejJXXzhER291bmdGTTV0QUQzVDBVemdIQXQyODFYODRxZ1h1RXNLbDlnNWFmZ0JKNVFGU3pRVWhZSEVyOEdpbGVNa1VHRFFHU2VxUE5OUnZyd2ZIQTVtNlJzZk1xUTZyRzB3TVVfTU1jdFk4Y0daa21obDRFOUh0Q1VVSmJZZWtvQktNLWpvR29vM1VZWFNFSERyMHZuSHAtdkZGd01PaGViYW1IZGpBT1E4eGhfVm5RMXJKV0lzQldKTjVaaUdMVlpIcTN1SnBPbEV4bXlhRkloNDluRVFZMXU0STNoek9uNGdvemgwbXFEWmRhVktSVVJfV3NXNXZXaDNLdERrMUE0bnBSaUdFYXpxRHRuV0hSVEJfNmJjUlVqME9EVGdRQk5JVmlQdVNoeUVZYXdsc1VFRFAzWkxCUjY4b3VzdEZnbGpFdmdidUJONjlpd24ydk9PX0NvYTZ3NkJWX2NCVlhNaTJqUFRybmRibEZJZng3Sm5GR1RNMVhxZmZTSWQ1OWVOLWJBZHRIZngxczd0N1c3NkN2TGV6a3kwdDVyeGNlWWJDN1ZWaFZxTzA5NjBoWGxpaW5LenQ?oc=5",
-      "published": "Thu, 31 Dec 2026 05:57:15 GMT"
+      "title": "【美股快訊】2027年美股還能漲多少？美銀看好獲利成長14%，為何指數只看漲約6%？-莫紹晉 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lQzdOcDdSZ183VklQeTB1VmZ4ZW9rRVNCaklMSi0zejFnSjc2ZEEzVnF4a3VqWmtFdE1aOEdJdzQ4b0dqaHVWdzV1YnRIU2hxSFBXdjNiX0VIMWdSU25BRmJoQWNfR2VqUk1Fc2VVYlpIMzFZWGczLUVnQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 10:01:32 GMT"
     },
     {
       "title": "日韓股擁利基 搶鏡 - UDN",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOdTBsazFwekpaRjFVNkRHaHBjd3N3aFNHakJYX1AxZFUxU2tQaDZvaUI1SG1YSWVzMENoQlVwRHNFY3FlOWJ0bEQ2ckp3V0lXOFHSAVdBVV95cUxNTk92R3BQVTVmV1I3TDFXek13ZlhoUUV3b21NUjBYOVZzb0ZwT2NXUHRqOW5UM3lpMG1qZlZUdmxzSi1zWmRERTFKNjIzMEVycFpubnYtTU0?oc=5",
       "published": "Thu, 31 Dec 2026 17:46:13 GMT"
+    },
+    {
+      "title": "主權基金等國家投資機構對美投資減近兩成 亞洲及AI吸金 - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Jd1dmc1Y3RVFMRmZWM09OVnNaRXJBMnI1d1ZxdlRwSVF4Yjc0VVdaM1dwR212ZXl5Y0xsdEJDYUIxaEdNa2ZGU1pGOUdJaEJjeGcyMERn?oc=5",
+      "published": "Fri, 01 Jan 2027 00:03:00 GMT"
     },
     {
       "title": "2026 年終回顧暨 2027 全球投資展望｜年度特刊（上） - vocus.cc",
@@ -1546,9 +1551,9 @@
       "published": "Thu, 31 Dec 2026 11:36:37 GMT"
     },
     {
-      "title": "2027年AI投資新趨勢餐飲、旅遊業有望成最大贏家| 財經焦點 - newsworld.com.tw",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jTG83N1gwelotMF9hVzYyc0pWcGQtb0p5MWRKVWU4bWhWdEJ0X192OEl1Qm5ncF92MVBpWV9LTHlCb3dTZmx3NTV6cUNVRUF6bmRBdzV3YkFMQQ?oc=5",
-      "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+      "title": "不蓋機房改「買算力」！微軟、NVIDIA豪擲百億新玩法，背後藏什麼算盤？｜產業熱話｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNeUp0M002eXRIV3B4bkZneklHc0tUMHJ2N3VlUGJIM0dicGtRZFB5YlRmTjhoVTlaWmRLcWFqNFc2ZjZyYVNaSDQtVENSTmRPR0VxRHp6S0R4UktOVFZfdlFsZlV1dWVnWnJFSGd2bjU2OEpPTDBBQmdqRGl4ZlM1U2E0bUpyVVg2aWpSeHJWZEJDcTBkZlVkbnhMaDltdzJEeDRiSGxpNTRfbVlwOXpmdHdlVzcydEg4dllQQjg4UWxCWGlxMWtCZVR6bXpVYUNra29VOU1aZHVSTmFpbjdad2JGVWJCdEZUdjhMMEdjdmFPU0xTbzZmU3pnRXhmcW92Rmd3cFlYQjVKWmRqd1NfZ0dkTTl3S0tsLTBHS1EzcVlMUWxmQUlVdnRpUmtQODdMaFR5bk81a3RBQlVOVjB1dXoxQTNOQWF5c0E0Q0dwVnAzR2xaZ3R0Q2pxVHhyLTIzbWc3djVhSWRTQTNPOGtTNWd5NmhSMzI5VU9oYVN2TjJzbTB4bkZvN2REaHo0YmVqX1RFSHMyRGhxMGk1UTk4djBzVjZoanZLMElfajVOdjUya0ZmNDJ1WFU4eFhWVFVHSEhWN0hXR2RUNlM3Q0ZISzlrOFowTjZqT0FjY3l3?oc=5",
+      "published": "Thu, 31 Dec 2026 22:28:28 GMT"
     },
     {
       "title": "【柯昇沛觀點】房市告別全面多頭 2027年邁入精準投資時代 - 富比士地產王",
@@ -1556,14 +1561,19 @@
       "published": "Thu, 31 Dec 2026 10:21:25 GMT"
     },
     {
-      "title": "主動野村亞洲科技 - 基本 - ETF - MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uSzJ6eWRzcVVMQktUYTRsam9nSjBSYlNnVjRGd1owd1k0VHllWWZQT1FsTXJNSWdpLXNKVnFxYUtvdjN3ZFNaUzhNRC1Ickx0UU4wa0djSkgyQ0IzeURDYWhsN3oxbkFOc01TMUZlZzM3a3ZuSnpN?oc=5",
-      "published": "Thu, 31 Dec 2026 14:43:46 GMT"
+      "title": "輝達目標價多空差167％！2027年AI算力戰大洗牌 台積電握「關鍵王牌」成最大贏家 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qcEVIMkhKUUtoUEFHNlZMYmJ5TnpQdjdVMEE1WlJpYlFQeWZZVXo2bVN5MHd2T29scGh2dnZRUEVOdFlxazRCd3ZNMG1hS2VZSy1SM0VhdnU?oc=5",
+      "published": "Fri, 01 Jan 2027 01:42:42 GMT"
     },
     {
-      "title": "AI訂單狂潮恐藏「重複下單」！美投行示警 台積電也遭點名 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQdVdjQ296eG41N1p0T0ZIclRSWWpWMnBQMk5jX1hPQUcxNFhwM3lNM2ZrenczQ0psTFhaSnlvMVRuSmxST0RFLTFSN1EzZTRURkFWZnlRNHBEd3ZjdmRodGh4NTRoQUpienZhODZSSFc5d3BlTTZzUEVDRGtXLWhZSnRHamZ1RDQ3X052ekQ4QVVqWUs3NEctWnpXSE1YZzNuT3FiZFFzeFFBMWluNFRlR1phaGo2LTVKVmVvd0J6RHdFb3FzOENmdXFkX09MSVl6amJkT081ZHJSZU9uR2ZtUnc4WHhzSkNYeDNtY0tadnZhdmJFa3lKdmpYeERndUlTVTExY2NvdnFOdWpFbTlZOHZqOFk4VEVGQ2Nxd25QV3ljQUJzWUhCcDZYcVM4YWZjTzNwTW9KQkVlWGEwU2pybXQtOU1NbjgxTC1pZEVNUFE0N0dsaHNMWUxWZjduT05GVjBfbGhDeHRvUQ?oc=5",
-      "published": "Thu, 31 Dec 2026 02:46:23 GMT"
+      "title": "焦點股／大摩看好台積電明年營收年增38%、目標價3088元封關日卻熄火回檔| 產經 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9McTBVNExJYVJqQkNkOE5hMm1CSVpGV0U0Y0tFQXJycW9vQ2tpejdlaFlIVXA3MWhTeVphOHpJcnloNkJDbWt0ZU5xZVVjbWhpRldSQmlKOVU3X3MzX2RpdQ?oc=5",
+      "published": "Thu, 31 Dec 2026 22:25:36 GMT"
+    },
+    {
+      "title": "【即時新聞】台積電2026年市值大增15.56兆元，全年股價漲近四成！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2llLWtRMGRCVUkyWlVPTy1rbWJQNEtUVFNGTUZuZzg1TlZ6b0JiRUQ4clZvNVhycnpLQWJ3ckFpczBOZlUxdmkwNjZBaUJHVjdUZFdta0pnckR0Zk9aZmstdk5HNENtdzhsNFZQWWdnU3RsTkdJZW1lT0xEWHotVHVzanVnSVU5UUxtZXRLdWE?oc=5",
+      "published": "Thu, 31 Dec 2026 22:41:54 GMT"
     },
     {
       "title": "晶圓代工全球市佔9成是台積電！研調估2026年營收狂飆44% - PChome Online 新聞",
@@ -1576,24 +1586,9 @@
       "published": "Thu, 31 Dec 2026 07:49:14 GMT"
     },
     {
-      "title": "台積電2026年市值大增逾15兆 撐起台股市值成長半邊天 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TdFRRbVdhZzRNS0xRSTc4NU1KTTJLcUFoaWtabUllemNZXzdxUmx2N09NRU1tU0xtajgxOFhOSGctQ2lhdVg5RWFfYkp4STB4VVhxdXdFaFAybjlUYWNz0gFkQVVfeXFMTWQ1cjFTUE90OFlySHVhd0trZ0NYdk10djBqU0VBOGRPYzNnQ1dBdDlhSVExazdUVzFrMmpqYVZfY2xqcEcweDNMRUMtNTlkdEQxeFpHRlp1SXNCZHhwY19DcHdneA?oc=5",
-      "published": "Thu, 31 Dec 2026 07:26:57 GMT"
-    },
-    {
-      "title": "【即時新聞】2026台股封關即時報！台積電全年大漲600元，漲幅達39%領跑 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV0xmbTV4cmhyN09GUjl4UmNLbW5IeXhGWlM0WXhjNEIxSnJ4czdSTjAyeHl3NDR4ZzY2Sl9tcXRVelF3emFxa2k2UWdKU2hmNXhzOVUxTnFURjhPNXRYRGV6TEhUM19lbDZ1VGszVGhidFRGaVBLbEVlOUVjUGYxemlaMU5hWjB5Z3pHVDFwc2M?oc=5",
-      "published": "Thu, 31 Dec 2026 08:45:49 GMT"
-    },
-    {
-      "title": "輝達下場拚兆級參數模型 從晶片到散熱 台積、鴻海等台鏈受惠 - 財訊",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CeENwMXZUSDYzZ0hwRWQ3T0NSQ0hwQzczSWo4MV9XTFhnNnA4b3JtVV84RnNWeDY2cEUycXNlOWdScTlJVDZGTjcweEthaDB3UXNHVEd2Nm5oX0tOSV85QmJfVzVObXB5MVBwXzB3eEFiNldHWEJTeVB6cw?oc=5",
-      "published": "Thu, 31 Dec 2026 08:48:20 GMT"
-    },
-    {
-      "title": "美擬重啟攻擊伊朗油價飆| 中東戰火連綿| 全球 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Nd1hTbFVDQlByVng4ZHVzRTQ0WlZra1h5SlU4OUhaYmZKRjNkRmh6QjdsenN6c2lETkpJUE5pQ1YxS0FGUjItUjVsRmEzdXdxRUJV?oc=5",
-      "published": "Thu, 31 Dec 2026 19:24:16 GMT"
+      "title": "特斯拉、OpenAI 都要蓋晶圓廠 台積電的角色與定位怎麼演變？ | 產業熱點 | 產業 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14SHpyc0lwdlk2NHNzVWpWSFJ0Z1ZUb0ExVGhsa2YyYmxFMHFzekVaQ2FkVGRMN1IwYlN5MFhJVG0xTV9lREJadmh4T3FKM3hVZ2tSZE5hU2VLUQ?oc=5",
+      "published": "Thu, 31 Dec 2026 11:49:20 GMT"
     },
     {
       "title": "中東衝突升溫油價大漲 黃金期貨週四飆漲近1.8% - 商傳媒 - SUN MEDIA",
@@ -1601,34 +1596,44 @@
       "published": "Thu, 31 Dec 2026 22:39:41 GMT"
     },
     {
+      "title": "美擬重啟攻擊伊朗油價飆| 中東戰火連綿| 全球 - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Nd1hTbFVDQlByVng4ZHVzRTQ0WlZra1h5SlU4OUhaYmZKRjNkRmh6QjdsenN6c2lETkpJUE5pQ1YxS0FGUjItUjVsRmEzdXdxRUJV?oc=5",
+      "published": "Thu, 31 Dec 2026 19:24:16 GMT"
+    },
+    {
       "title": "中東戰爭風險升高 國際油價一度大漲逾5% - 大紀元",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OekRxdUV5NkhBcHZfYVlLSDdxTl83V1RiVWJKWkdVaEZyZVc5TENvQ0RUTmpqcnlRZVRVTGpoR1d6SlJDb0hRaHA2b0JVM1B2UURXTG1iV2lJVjdoZG8xMGFR0gFnQVVfeXFMUDF5c0pZbHZRdXh0czUyUThPdEY5azJIcXp2OTk1WWtOZ2JzMDMtbGM2WExyT1RHQ2JPUGNLWS03OXBMcXU3emx1RVFZQ3FVa3hwUmZSWEhuWFZBN0pncVpFRm1rX0h1OA?oc=5",
       "published": "Thu, 31 Dec 2026 14:02:00 GMT"
     },
     {
-      "title": "中東局勢升溫國際油價大漲 全球股市年終封關震盪整理 - 民視新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUM1VaT2JVWHpIX3A2V2dzd3RMME9qRUZvMEY0ZXc4TDJXeS1qRlN0bW1SSWVoV0phdnlRNjloMkc4UjcxUEdBaU10a1VSdWtNRVFXSlZSVW1BZ25oVlJsYQ?oc=5",
+      "title": "川普又要打伊朗？油價全年暴漲近5成 創5年最大漲幅 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iT2wzUXJOZS1NcjUwRHBzMUpNWmJuR0xlcXJiS3ZvakFkNExvZmloR3I5UjRIQXVCaE93d0FGVFVZaGltX2U0Y3JkZmYwdExCUFVZcGE3RDI?oc=5",
+      "published": "Fri, 01 Jan 2027 00:15:38 GMT"
+    },
+    {
+      "title": "戰爭衝擊全球能源市場！油價全年漲逾4成 俄羅斯汽柴油也漲近2成 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MzBFaG5Ldkp0UU1iNTBSalNGWmtZQjg0b2FsVHlvLXhzN0xpZklzMlNPc01SZXV5dEFRWTAzM1lsaHd4Q0g1cFdLVDAxSmZyaG9ndUxtdlN2dGc?oc=5",
+      "published": "Fri, 01 Jan 2027 01:55:00 GMT"
+    },
+    {
+      "title": "中東局勢升溫國際油價大漲 全球股市年終封關震盪整理 - 民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wRkR1eWdfakhROGtiUDhZMlhuQzRnelc5OWVzRXBuREtnXzBOM0dtNjBwcHdsNGpEbTNsVlFkZV9QS09YdUswR0ZINXdDNUQ3WnBzaUJVSlRtTGR1TVB1aVhlZnRRQQ?oc=5",
       "published": "Thu, 31 Dec 2026 11:16:49 GMT"
     },
     {
-      "title": "傳美國擬再對伊朗動武 國際油價聞訊飆漲逾5% - 世界新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sR2dTUW5jRFFhRDhCZzBCUW1iaG5zQVEwaUNfdGdBRjF2RW96cFpvS2VHNEctLVJVSWVjTnpDQnBsQkdEOVppODFpUlpjVWo1YVlScUFSN3NCSEY5U3AxSF9aTE5lLWPSAWdBVV95cUxPbEdnU1FuY0RRYUQ4QmcwQlFtYmhuc0FRMGlDX3RnQUYxdkVvenBab0tlRzRHLS1SVUllY056Q0JwbEJHRDlaaTgxaVJaY1VqNWFZUnFBUjdzQkhGOVNwMUhfWkxOZS1j?oc=5",
-      "published": "Thu, 31 Dec 2026 16:30:09 GMT"
-    },
-    {
-      "title": "油價狂飆、鑽井數重啟成長：美國頁岩產業重返戰場？-CMoney 研究員 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWE9WSFBrZG5hZHhDalczOEhmalpRQllDWjFuN1YydDd2VVhHUUVWM2FQOUNhQTNFVnpzYkoxenBoLVREZFV5QTZKd0Z6dER4QS1HRmh6VTBSaHNGZWpVQndDYXRXRi11N1NHdGtNN1dtYWtrZWFuVXdqVG1OVHNKQldWbUZ5TWNlanpoSEln?oc=5",
-      "published": "Thu, 31 Dec 2026 09:00:23 GMT"
-    },
-    {
-      "title": "公開發行公司116年董事會及股東會實務手冊（民國115年12月最新修訂版） - 資誠聯合會計師事務所PwC Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0Z1cmR5eVExazdFOUdvOHU3RF9JUVh0VWdEWkZPbWtyRHdRSDN2ZFh6V3hqWklqYmpQMlJ1NXZTUWYxaG1jSzJfRXVELXo2YkE4aHprQzlBQllKMUhSTDJ0VEdoSDA5Z1Y1YWt4N2Flc1JmMUs1VWhKZjR6cTU5MnhGaWQtZzFvNXJxdUV5aw?oc=5",
-      "published": "Thu, 31 Dec 2026 10:04:45 GMT"
+      "title": "急抱中國大腿！「這國」卡關台灣貿易協定 習近平背後竟另有盤算 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40NTAwV1loeDJVS2Z6NjFlTzJWcjZ6ZTdjbkdvX01xN0xpVndsZkl0Mmk5N1hHa0dSQnNiYTJ2anBUbGhBYXhRbXNEczl4ak5kNE9XTFpvZEc?oc=5",
+      "published": "Fri, 01 Jan 2027 02:43:09 GMT"
     },
     {
       "title": "2026年國際局勢劇烈變動。從美軍逮捕委內瑞拉總統馬杜洛、高市早苗率自民黨大勝，到美以攻打伊朗、哈米尼身亡引發能源衝擊，各國政壇與地緣政治出現重大轉折。\n\n科技與體壇方面，阿提米絲2號載人繞月，SpaceX、Anthropic相繼上市刷新紀錄，西班牙奪世界盃冠軍，歐洲Z世代也因高物價上街抗議。年底則迎來民主黨奪回美國國會兩院、黃仁勳閃辭後復職，以及川習普三方會談登場。 - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi_AdBVV95cUxPSjR2aWFQS2RMWjdLZFdadGdpakd4cDZnelItT3dIYkFWZVVwQWlnVzdveldicmY3RkdjWXFtejRvek5paDdLLXRldklYaWdjX0t4T0JYZ0dFVm5DVGpnVjNfTHZYNTdwMURzeFEySGViZ1VCWmNjdWhXeTJ3TV9rQURJd1p1M1NxUTFfXzhWYkJtSTR2aW4wWUF1bE5abVpHY04wTWFRbGhtTmNSdzdXcDdwNy05cnA4NDI1T1hTSFU3ZjUzdUhCZmJlVmU0aV9IcDUwRzkwdC1hU3UzQnhBVHk0RXVGSkdHQnd2MDQ4WFg0UjJWb19kOFAyd2Z4d3hINzB2ZDVXRTl0Si0zNG85ekh0TTVESHRmaV9VZ1JxenJIS2VUQTFvMGpHWHVYOTFyZDJ4aGYyMzNlbklIWTJUcVlrdjlLQkQ2TExFQWJsSXQ4ZmtrUHdHdDJEcmtFU3Z4XzE4M1lLT0RjaWZsMjN6WjMyNWF3d1RwTXhGNGFTOHpKSzRWeEdEcjN2NWY4Vm5xVUd1cC1JcTBLMWY3bWFlMVZYUE9UdUxYY21uTThhY2RtaUwtdWItNnE2SFNiY19BSXFzR1NOM3VBUXpyaTNyUXRVVDg3M1hxQ0FJZ0s1Z1BMR3JYVjY4ZlhacDROX0FJS2pMUFZkN3d0ZmwzTHpwbzFaSHR4OTYxa2c4MExZbUJwRGZoZkRkMm96d1RwU1U1QTZ6MklTOTRWdlBoNmpsSzdPQnFlYjRXQm5wSHBXYnQ3S1UxcGxpbngtZko5R25jZHZzU0lnRkxOYmZpMm4tQkhPOHVzazk0RGpQNkpFQkVKV1NtYkpvTnVPSkdqLW9jODc3VnZFQV9hRmpEanRhWlJYc0xoTGpXUlFlbHhIMzdmMlB3SHJuQnNUTXNXQ1ZxSHQ1Xzg3TEQ3UmtJRzlIcG5vdlBvWXI1d1dhX052WlFZV0lrMThTVzRBcVRLQ3VrT0ZweWFseTBTQ2FUNHNMcHVlTlI5aGRMS3RaUUtvcWxhOFNDSEpvLUdvWXcyTDh3S0Q4LTBUTmN0dDNBTVlDN2FCaGlJUk1kenZPTnBVTjVNaUNaX3JRWG5ZQnBiZWRZMzJBbDdsa1JnNFEtcEt0cEpQUkFwZ0dKcV9KQmZsNlAyaHVsSGZLMGQ0XzVmSVdrUm4yOWZCdXRWTWpEY2JEODBNdDFkR3FJeF85ZS1pZ2ZIQk5HTHBBSUNfandJZ3dfLWI4UkNPYmhmTTlLSng1SThaUFV1S2xGWHlJLURDTEhsajAtdnBqYzVLQmVlUkZ3b2FiY2x0UjR1Z3g5Rm5KN1VSWlV4Y216VUttbWoyQm91T0VWQ1VyS2Jrd1o?oc=5",
       "published": "Thu, 31 Dec 2026 13:30:34 GMT"
+    },
+    {
+      "title": "不與中國混為一談！賴清德元旦談話喊話川普：台灣、中國製造截然不同 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjVFZoUnFSUm5nYVgweVJqZzllQnRmSnVQNEFfQkV3ejZCSy1SWjRlM3hlUDRRaThBNDExV0NxMG53U2tpRTJDLUdIWXdUc0I3bEFj?oc=5",
+      "published": "Fri, 01 Jan 2027 01:17:00 GMT"
     },
     {
       "title": "美股2026年封關收黑 標普創85年來首見連跌4個月紀錄 - 商傳媒 - SUN MEDIA",
@@ -1646,9 +1651,14 @@
       "published": "Thu, 31 Dec 2026 10:12:51 GMT"
     },
     {
-      "title": "川普祭銅關稅疊加伊朗局勢升溫 油銅雙漲美元創強勁漲幅 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGV0lWVmc0eXR2RExuQUMyUzZoQ1llUVNtbEhtclA4eWVJVzFvUndndWpfMnFLQnJfVjZqU2FuYXFfdWh3djZ2OEYtV2FNalVBTlJYaXlfdy1mcm9ZV3lrLXdXR0Jadw?oc=5",
-      "published": "Thu, 31 Dec 2026 11:31:51 GMT"
+      "title": "交易員預期聯準會6月前升息3次 通膨風險升高 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJOXdWeW5VR2ptMnh3elBGVjFiTEN2S2FYeVNTal9HS3BMa2dXV2gwTGl1UzZuWUxYeGt3NlotOFVLN3BHYUlxd0xNMkdtN00?oc=5",
+      "published": "Fri, 01 Jan 2027 02:00:03 GMT"
+    },
+    {
+      "title": "Fed鷹氣逼人 官員喊再升息 不排除提高升幅打通膨 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleWJpY3BnMDBXU3VXczZaSVUwMVZYZm9BNzlGY0JRRFFTRzdTV21FNFNyRkc0MGVqWlpOUUlyMGtWMnlaa2pPaS1zaTlvT1NZbmN3S0o5UXluQdIBX0FVX3lxTE8zcFJXZlhkUndqbnZmWE1UcnVRdUY4Smc3aTdwdTR2VHlNVjZMdVU2RHJDcThxWUstVmUwWEFkdFMyWDhBZDY2YjE3d2cxQnk0Yktzbm44R0hjLXpVYXAw?oc=5",
+      "published": "Thu, 31 Dec 2026 19:53:33 GMT"
     },
     {
       "title": "最新12月 FOMC 會議紀要？FOMC 是什麼？ 近期 FOMC 會議紀要？ - StockFeel 股感",
@@ -1661,24 +1671,14 @@
       "published": "Thu, 31 Dec 2026 04:10:00 GMT"
     },
     {
-      "title": "整理包／Fed 鷹氣逼人！會議紀錄揭六大訊息 明年升息不只2碼？ - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MWXo0eEJsQTc5eFpCRnY0RHR4QURhMl9sN0lLS1kwRkVnUXdRU25nNFEyejdjSWdHYXYtVEdtaV9FY2UwVDlmNjNHWl83VWlwSXg1N2hwYmVlQdIBX0FVX3lxTE9PNXBKbEdWMjdlVE9xS1ppWkxMWU9qOTlpa3ZXWlZ5eXM5Q0hEWVRyZE5zdnZfRGxNeHZuZHFrUm5RM3F5OU5ucVlEY1FUM1pOMnd4V0kyQjJYWElTSlpn?oc=5",
-      "published": "Wed, 30 Dec 2026 23:37:27 GMT"
-    },
-    {
       "title": "Fed 鷹派內幕曝光！兩名官員曾考慮一次升息 2 碼，幾乎全員傾向繼續升息 - 區塊客",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qMUwtZWtUQjhzR0NyTHViVHJPaldUSHF3Y3M4VmxuU3FkUzZkbHlVbkZ3Z1owR2NUWklEYUdPajhRLTN2ME5qQ0p3MDkwMHp6NU9iWkEySWxUbHJMbWJFdFZ6Zk1RdW9TSWNRV0RsdExpTEJySkNIM1ZwQi1fQQ?oc=5",
       "published": "Thu, 31 Dec 2026 04:04:55 GMT"
     },
     {
-      "title": "2013年來最差！美伊戰爭+升息打擊 2026年金價崩跌37% 劇烈震盪後走向何方？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Wd0d5bFdzaEtvRGpPTWViYndQTFdHQlF1MWc0QmRfWEJEeTdZVTItRUl6am9BWldqN2EzN25NM1dLd0Qyd05XNUg3U29rUUk?oc=5",
-      "published": "Thu, 31 Dec 2026 04:30:10 GMT"
-    },
-    {
-      "title": "Fed會議紀錄曝！ 2官員喊「1次升2碼」2027年恐再升息2次 - 東森電視",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55eDljOHpLY2RHT2FmUkJaRGVnd2g0SDNHcXRrNTJfMXVBdk56blhyc0gyRmtmX1RVV0htSENLYlF0N2FGWkJ0UTZZMEtSalc1cF9oc3VkYnZYUQ?oc=5",
-      "published": "Thu, 31 Dec 2026 01:47:00 GMT"
+      "title": "AI帶旺經濟、通膨卡關 聯準會暗示2027至少再升息2碼 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmSHk5Um4zZjRfM3pGelB0R3hMRXVLVXdoWUdwdGhid1RSTEVNdDl0bHhqZVFMdzdvM3V5TlVpTnJVUVB0b0xzT0NvQTc2WHVQVlZ2YmNyVXhLMHZ1NHBnMXZtMWFqOEhXNjBBd0JhYS1RSW1ROWZsdVRfOTF5dw?oc=5",
+      "published": "Thu, 31 Dec 2026 11:24:57 GMT"
     }
   ]
 }

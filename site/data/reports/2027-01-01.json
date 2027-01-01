@@ -1001,7 +1001,7 @@
   "kind": "full",
   "market": {
     "date": "2027-01-01",
-    "fetchedAt": "2026-12-31T23:11:22.491Z",
+    "fetchedAt": "2027-01-01T02:51:08.538Z",
     "twDate": "2026-12-31",
     "tw": [
       {
@@ -1092,25 +1092,25 @@
     },
     "valuation": {
       "date": "2026-12-31",
-      "months": 60,
+      "months": 61,
       "pe": {
         "now": 15.3,
-        "median": 18.55,
+        "median": 18.32,
         "percentile": 20
       },
       "pb": {
         "now": 1.43,
-        "median": 1.62,
-        "percentile": 12
+        "median": 1.6150000000000002,
+        "percentile": 11
       },
       "yield": {
         "now": 3.78,
         "median": 3.8,
-        "percentile": 47
+        "percentile": 46
       },
       "tsmcPe": {
         "now": 21.88,
-        "median": 23.21,
+        "median": 23.18,
         "percentile": 43
       }
     },
@@ -1462,8 +1462,8 @@
           "pe": 21.88,
           "pb": 7.97,
           "yield": 1.02,
-          "months": 60,
-          "median": 23.21,
+          "months": 61,
+          "median": 23.18,
           "percentile": 43
         },
         "flow": {
@@ -1506,9 +1506,9 @@
           "pe": 60.16,
           "pb": 12.83,
           "yield": 1.43,
-          "months": 60,
+          "months": 61,
           "median": 20.22,
-          "percentile": 90
+          "percentile": 89
         },
         "flow": {
           "days": 5,
@@ -1550,9 +1550,9 @@
           "pe": 29.33,
           "pb": 5.34,
           "yield": 1.29,
-          "months": 60,
+          "months": 61,
           "median": 19.12,
-          "percentile": 78
+          "percentile": 77
         },
         "flow": {
           "days": 5,
@@ -1594,9 +1594,9 @@
           "pe": 13.58,
           "pb": 1.6,
           "yield": 3.19,
-          "months": 60,
+          "months": 61,
           "median": 13.28,
-          "percentile": 52
+          "percentile": 51
         },
         "flow": {
           "days": 5,
@@ -1638,8 +1638,8 @@
           "pe": 11.57,
           "pb": 3.38,
           "yield": 5.5,
-          "months": 60,
-          "median": 15.76,
+          "months": 61,
+          "median": 15.72,
           "percentile": 28
         },
         "flow": {
@@ -1682,9 +1682,9 @@
           "pe": 33.48,
           "pb": 9.1,
           "yield": 1.04,
-          "months": 60,
+          "months": 61,
           "median": 26.55,
-          "percentile": 72
+          "percentile": 70
         },
         "flow": {
           "days": 5,
@@ -1726,9 +1726,9 @@
           "pe": 12.6,
           "pb": 1.48,
           "yield": 3.35,
-          "months": 60,
+          "months": 61,
           "median": 11.85,
-          "percentile": 55
+          "percentile": 54
         },
         "flow": {
           "days": 5,
@@ -1770,9 +1770,9 @@
           "pe": 32.02,
           "pb": 3.58,
           "yield": 2.98,
-          "months": 60,
+          "months": 61,
           "median": 26.47,
-          "percentile": 100
+          "percentile": 98
         },
         "flow": {
           "days": 5,
@@ -1814,7 +1814,7 @@
           "pe": 16.98,
           "pb": 2.7,
           "yield": 0.44,
-          "months": 53,
+          "months": 54,
           "median": 48.19,
           "percentile": 28
         },
@@ -1858,9 +1858,9 @@
           "pe": 7.38,
           "pb": 0.96,
           "yield": 5.9,
-          "months": 60,
+          "months": 61,
           "median": 3.93,
-          "percentile": 82
+          "percentile": 80
         },
         "flow": {
           "days": 5,
@@ -1872,7 +1872,7 @@
     ],
     "watch": {
       "criteria": "0050 和聯發科是指定項目，其他是各重要產業中市值最大的上市公司。",
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-31"
     },
     "exTsmc": {
       "contribution": -198.575,
@@ -1881,8 +1881,8 @@
       "asOf": "2026-10-30"
     },
     "adr": {
-      "inTwd": 2245.725120125245,
-      "premiumPct": 4.452331168616053,
+      "inTwd": 2242.5241614729866,
+      "premiumPct": 4.303449370836598,
       "adrDate": "2026-12-31",
       "twDate": "2026-12-31"
     },
@@ -2250,20 +2250,20 @@
       },
       {
         "name": "香港恆生",
-        "price": 22773.48,
-        "change": 49.66945312499956,
-        "monthChange": -128.94968750000044,
-        "monthPct": -0.5630393336405692,
-        "changePct": 0.21857889117030221,
+        "price": 22773.48046875,
+        "change": 49.669921875,
+        "monthChange": -128.94921875,
+        "monthPct": -0.5630372869144917,
+        "changePct": 0.21858095398454486,
         "date": "2026-12-31"
       },
       {
         "name": "上證指數",
-        "price": 3610.972,
-        "change": 27.402908203125207,
-        "monthChange": -63.51994335937479,
-        "monthPct": -1.7286728162289045,
-        "changePct": 0.7646820111785491,
+        "price": 3610.971923828125,
+        "change": 27.40283203125,
+        "monthChange": -63.52001953125,
+        "monthPct": -1.7286748892195836,
+        "changePct": 0.7646798855916479,
         "date": "2026-12-31"
       }
     ],
@@ -2388,21 +2388,21 @@
     "macro": [
       {
         "name": "美元兌台幣",
-        "price": 33.11399841308594,
-        "change": 0.10799789428710938,
-        "monthChange": 0.12689971923828125,
-        "monthPct": 0.3846949997513782,
-        "changePct": 0.3272068490261288,
+        "price": 33.06679916381836,
+        "change": 0.06079864501953125,
+        "monthChange": 0.19390106201171875,
+        "monthPct": 0.589850829127414,
+        "changePct": 0.1842048235589856,
         "date": "2026-12-31",
         "digits": 3
       },
       {
         "name": "美元兌日圓",
-        "price": 162.75,
-        "change": 0.014007568359375,
-        "monthChange": 3.188995361328125,
-        "monthPct": 1.9986057173240201,
-        "changePct": 0.008607541669221737,
+        "price": 162.427001953125,
+        "change": -0.308990478515625,
+        "monthChange": 2.816009521484375,
+        "monthPct": 1.764295477763178,
+        "changePct": -0.18987224270342068,
         "date": "2026-12-31",
         "digits": 2
       },
@@ -2428,12 +2428,12 @@
       },
       {
         "name": "比特幣（美元）",
-        "price": 49241.8203125,
-        "change": -696.3828125,
-        "monthChange": -10293.83984375,
-        "monthPct": -17.290208619059655,
-        "changePct": -1.3944891264046657,
-        "date": "2026-12-31",
+        "price": 49238.73828125,
+        "change": -699.46484375,
+        "monthChange": -10382.84375,
+        "monthPct": -17.414572703820486,
+        "changePct": -1.4006608167281749,
+        "date": "2027-01-01",
         "digits": 0
       }
     ],
