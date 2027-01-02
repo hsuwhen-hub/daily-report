@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "fetchedAt": "2027-01-01T23:11:22.929Z",
+  "fetchedAt": "2027-01-02T02:44:20.321Z",
   "twDate": "2026-12-31",
   "tw": [
     {
@@ -1391,11 +1391,11 @@
     },
     {
       "name": "美元兌日圓",
-      "price": 162.5500030517578,
-      "change": 0.1230010986328125,
-      "monthChange": 2.9390106201171875,
-      "monthPct": 1.8413585275938393,
-      "changePct": 0.07572700176311174,
+      "price": 162.55,
+      "change": 0.12299804687501137,
+      "monthChange": 2.9390075683593864,
+      "monthPct": 1.84135661559659,
+      "changePct": 0.07572512291429692,
       "date": "2027-01-01",
       "digits": 2
     },
@@ -1421,12 +1421,12 @@
     },
     {
       "name": "比特幣（美元）",
-      "price": 47272.359375,
-      "change": -2050.828125,
-      "monthChange": -12349.22265625,
-      "monthPct": -20.71267188075836,
-      "changePct": -4.157939153871594,
-      "date": "2027-01-01",
+      "price": 47251.25,
+      "change": -2071.9375,
+      "monthChange": -11616.7421875,
+      "monthPct": -19.733545779002625,
+      "changePct": -4.200737229320388,
+      "date": "2027-01-02",
       "digits": 0
     }
   ],
@@ -1436,9 +1436,24 @@
   ],
   "headlines": [
     {
+      "title": "點靈：2027台股資金悄悄流出 3族群逆勢搬家 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTkQ1a25yejRCV1FWY3ZPVzlaUkw5OXpqanVrdDd4dVJWc3ZfcEtfV1NGQThXZnVFUXlPNHhYSXF2T3Rad0VONTRYZw?oc=5",
+      "published": "Fri, 01 Jan 2027 23:03:36 GMT"
+    },
+    {
       "title": "飛機坐滿了，公司就一定賺錢嗎？｜台股產業龍頭系列 EP 11 航空三雄【傳統產業④】 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rX1dTT1BYdWhlTi1leS1tbFVFRUM2OW5xMTF6WWJmbGNrbGQxUEM1X0FFNnVMWU9pTG15UWw0aV8yY0czQ1ViS0ttSHlkSmZheU8xZTYzVVNDdHdWeUHSAWNBVV95cUxNT2RQSmFURUU1WnJhNW0wR2stOC0tR0JjRU9IUWlkUGVnMGJBbTFnTjVZYU9sWGIyNkV0cEhGaU5jYy1WMGJrOUNSR3RsQmNWVDNEMVFudF9jOWRzYlRGUHg2VGM?oc=5",
       "published": "Fri, 01 Jan 2027 13:30:54 GMT"
+    },
+    {
+      "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
+      "published": "Fri, 01 Jan 2027 09:18:19 GMT"
+    },
+    {
+      "title": "【台股震撼教育2-2】2027再坐大怒神？AI股還能怎麼買公股投顧董座這樣看| 太報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKMkp1S0lwNGZhTWxCNThHSC03TDI1anVMd3dzek5MUHg0bnlyTFF2Z09aRWQ5WVNRMk5HeDhvb3pnVWxMWGM0MTJEWElSMTVFNGhyeExEZ1g5d0RnOVBONmlBd2FkallGR3c4dlN1QmZnS1Nv?oc=5",
+      "published": "Sat, 02 Jan 2027 00:06:47 GMT"
     },
     {
       "title": "2027台股新局3／AI股慘跌5、6成！投顧老將教換股自救 4大指標汰弱留強 - 鏡新聞",
@@ -1446,24 +1461,9 @@
       "published": "Fri, 01 Jan 2027 21:40:10 GMT"
     },
     {
-      "title": "點靈：2027台股資金悄悄流出 3族群逆勢搬家 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vTkQ1a25yejRCV1FWY3ZPVzlaUkw5OXpqanVrdDd4dVJWc3ZfcEtfV1NGQThXZnVFUXlPNHhYSXF2T3Rad0VONTRYZw?oc=5",
-      "published": "Fri, 01 Jan 2027 23:02:37 GMT"
-    },
-    {
-      "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5",
-      "published": "Fri, 01 Jan 2027 15:31:49 GMT"
-    },
-    {
-      "title": "太空商機正夯！太空經濟概念股有哪些？從火箭回收到衛星爆發，SPCX、RKLB、ASTS 如何接棒兆元商機？｜美股產業 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxQQnVVZEJ6NTBiMEFFeW1UX1lUYVZXUWM0eGNndmRrZmNaRlNrVFZhVkdjYlF4RF9BOGx0QjFkcy1DTVZmWDJOX3Z4RkNUR3MzWXZEa0NFN3BEZld3Ui1pTk9KYUpJeF9FNjZqSGpuNnptYkZGejBJb2ZBRFJyYlZSQ28wYjRQRE5vOFBKSkRuT2lKeFU0bDVNWXBIZVJkSmZiWVVlc1dNQUZlVV9EeDczcEFLRnRUam1IRmdfQ0ZQNzVwS3pUSmRIYkxPWnM4ZWM2VVJxR1ZLQTF6ckZBRGloV2cxSkdmb2tuOFpuYVRGWnVvemw2MmxWTzdETmhJNXpfSEo1dEd1eFNEMDl3a3pFSWZOQnVGcmhKOVc2VWZ3YUl1VGMtVTV3TFhEcXBoTmlSMFhIYzFfVlYtOGlEeEVpSXZIVGNiYzdGR3dWeHNLSDBFbzNmQVFkRlA5LXpVSHEzUXRBUHAyQzZPdlRXYmdtQzhNLTJrRFRRckY0VmNHZG1XMldHSlY4RTVUWS1WWjBDSVoySlc4NFpscUdFbmd0eDZlWDI5dGNDTW9qUGItUlA1VmxRV011aHdtaE9oWEZrcjdzTzJwZzZkb0VCcHp4LXZvSjlmOFI3eEgxUElzUllVUjRfMHFmQWNfcHlKc3dmWDFNRVF4Z3dhWjcxeTV3SHpBUDZUN3E2MWtub3luYzNmS3pPZVluakgxWkVMeENoQ3JXSi1XMWx0MGhvT2RWZkZDbzRGZUI0eFNjRlNWT09zZDdDT3hPd21oejhZV3FhekFjVWlqUEdaVnZqR3hkWU53?oc=5",
-      "published": "Fri, 01 Jan 2027 09:11:06 GMT"
-    },
-    {
-      "title": "不想資產全押AI、半導體！他打算賣台股ETF轉戰全球型基金 網揭分散風險關鍵 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSZjRJaGxwV25vdU1ramZkN1pjYmMxWFZjbHBJTVVKVXhzNVVSRFlseVlRQ19ySnphT3luV0VzNkpIR1ctanVBRnVKMA?oc=5",
-      "published": "Fri, 01 Jan 2027 09:50:00 GMT"
+      "title": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RS1dxQ3VyRFJLOHVpUXprdVFReENNZU5mTUNYZVMzb010aXhSYzJBR0JiUnJCMGpXZWNCTzRkQjh5SHZKcWdiV2Fxd1pJQkk?oc=5",
+      "published": "Sat, 02 Jan 2027 02:00:08 GMT"
     },
     {
       "title": "iKnow - 科技產業資訊室",
@@ -1471,19 +1471,14 @@
       "published": "Fri, 01 Jan 2027 07:46:46 GMT"
     },
     {
-      "title": "晶片追蹤技術…新商機 - 工研院產科國際所",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM2ZmUEU2WUQ0SWhxS1lveGRjdlZDcEZBNDFmanZzb1ZqQ2RwS0N2amxHVk1nNlBrbTdJcl90aFlVTjlBbzJDSTljcTVrU3E5bUJkSkRLZmp2WjVqcHNEQU9jMEd6c24xWlRDYWprdEcxRWdkZjdiNlk4eTAwUTlsR2t2N1R1WVQwUV9ydV9rSmN6X0dhQXE3c2w2ZXhhMkFWOHNoLVNseEU0VmFfY0VlSWxreVFnS3p6TjhZ?oc=5",
-      "published": "Fri, 01 Jan 2027 16:00:00 GMT"
-    },
-    {
-      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
-      "published": "Fri, 01 Jan 2027 06:24:06 GMT"
-    },
-    {
       "title": "美中晶片戰升溫！美國新法強鎖AI晶片出口 恐重塑全球半導體版圖 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUlqYXNzUTd6ZFBOb3JtRXlBMTlST2s3T3lEdjBKZTQ1Nm5ZWkQ0LTJuajQtamdESVNqdWE2UXQycXQ0WnJGYVhuM0xhaTE5WDB1S1h6YlYzTmt2X194MGxYVE5mREd6eFY5R2NOaWJyNGpHZThYYmtlS3JWYU5NdUdvWEo0bTJuMmZzVlBB?oc=5",
       "published": "Fri, 01 Jan 2027 15:00:24 GMT"
+    },
+    {
+      "title": "2027美國出口管制法案對臺灣晶片供應鏈的影響解析 - vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbGVDOEtUM1VqMFpCeVlzaWpNTXMxSXc5TzJaX3VKcGgtMU9BYU9ZazJzMU81WGV5b25BdnpPXzFlMHRSQmZrQzdkRWFqYVhOTkxLRHU4cHc0S3dXSUHSAWNBVV95cUxNaGEzWTlMcjB5bENYUzVoS1NULU1oaGhZZVRFNUtPdUR5U0lFQnRXSTJ4UUVCMlhZZzZYaXYxVjI3UUxWMlV3MmJfcmktR25rLU1OU00wbXFLcnlVLS1ocGJGY1k?oc=5",
+      "published": "Fri, 01 Jan 2027 09:30:46 GMT"
     },
     {
       "title": "馬來西亞檳城前三季製造業投資增47% 乘AI浪潮搶攻高階半導體 - 商傳媒 - SUN MEDIA",
@@ -1491,14 +1486,9 @@
       "published": "Fri, 01 Jan 2027 03:49:09 GMT"
     },
     {
-      "title": "輝達晶片偷跑中國！台灣恐有麻煩 外媒一文全說了 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fSVgxZWRraE5rUDRHTV9GLXhPOFlmWXE5SEVRSVR4QUREd3dMb2xHY2RaQjM4a08zOFVHUEREQUxOeWdfUFdhTVMtWWF1WW1wWUo5VjRsQmlhMF9JTW5V0gFkQVVfeXFMUE5lZGlTX0NqMWtabmFfdkotcHdnTW55NnhiWEpTbkhsU0xmYkloWmFyTmNkVUhEYzVab2dxWEJ5d1cwTVdjd25GQ3hnWTU1U3IwS19SSnR5OEdDM29qZ0RLVmt2OQ?oc=5",
-      "published": "Fri, 01 Jan 2027 03:03:00 GMT"
-    },
-    {
-      "title": "歐洲推10秒即時到帳新規 美國多數企業轉帳為何仍依賴ACH？ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQTU1qQkdDZXA3VFNqQmdyTHVOVEs2aWJJNmo3M0FNTXdMNHBmbjVYaklVMGZUSjlrWTVYWGJJNGQ3M3EwNTNpU21MWm95T2M2QlktYmI3OEt2UTlyR1J1OFpOTkJUaS13emdyRnRuWkxEUHVlRmVnTlg2U1B4Zk9KMHE4ZTU4eE1BMGFjRXpmMEJIX3loSXEyZTlyaHNpOW1VOThzUm1PSVNBMzdLNGsxVjBSQXZDTmpXLWVSWHJEVzRRTlZmZ3NGVXBpUUxRVHJLWkVIM3UtMXVBdUg2U080SngtNERFWG5LdHpuazhlNHgtbHVZMHZkOEZ2ZkY4WE9mYXlfemlKWmN4a2ZyLW1vWXdUQm5JWVZrbUFYQ0ZZSzRudGR4eXVlVm5sZEFCNWg0QV9ERW9EX0IxVTkxZ2ZDVGFBYVZzdWtiSWxHMjRVNkEwa1BJQm1Lbndna2xyUlp4UlZ5cEZ6dVd5TlNEWVRKYnFDa29mOUk?oc=5",
-      "published": "Fri, 01 Jan 2027 19:11:01 GMT"
+      "title": "《金融》2027聯貸市場 AI續領軍 - 富聯網",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1N6bWlWUXZCNXVWWmpJV25GNTl0SF9Zc2taZ1RxQm9xdm5aVk5RelFSR0RjRE1wQTh2N2pIYXZRWnB3YjRveU8xenl6Y01Ocy1sWlEzeWhDVWpuUkk4S19vM0ltaUwtaUFVaFZvcDhNWWlZQzhPN1BYbWVQdmExYkM1SjNqRno4?oc=5",
+      "published": "Fri, 01 Jan 2027 08:53:00 GMT"
     },
     {
       "title": "美股盤後｜市場關注輝達聽證案進展，費半漲勢暫歇，道瓊連7漲 1203｜豐雲學堂2026 年 12 月 - 永豐金證券",
@@ -1506,29 +1496,39 @@
       "published": "Fri, 01 Jan 2027 09:32:46 GMT"
     },
     {
+      "title": "美國2026年GDP估增2.4% AI基建助攻企業投資創高 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOcXZfRHFvbjdKcFZ3d1NOSmR4elR2aWFfczZDREUycGxGUmFZaGdZeEEzM0t5NXpTTGhEWU1MNVA2ZGFsZUJweVc1UmpiWXB4by1nYTlpcUs0d2s0cUx5SDN1TVNfX2dOWG1jMG1RWEVTWE1GWXlVOERHb19qZHBYMW5naXdDdktndGIxaS1QOFhXT1pTZE5teTJUQTRjRGR1SGNGZGF0U3pPODBqSlg2T3llbUZHUnVPN0JXQkpEUWhFRF9yNmd5b1pMUUhWaTBOTmpiMDZRVldEeHR0WUs4c2JHOTFVLUxGdzN4a2c0cGduZFJYRjFHc3NDSVhvQ0lOeFlVX3ZHSm93NEZYR3JvUHlEcDFSSEZlb29ZVkRHcjg?oc=5",
+      "published": "Fri, 01 Jan 2027 14:18:29 GMT"
+    },
+    {
+      "title": "2027 美股還能漲嗎？華爾街點名六大投資風險：AI 泡沫、融資壓力、資安攻擊與美中衝突 - vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1Tk9qWTg1WGE3WG00OHpsY0lMallCeTI0WFBFNDc2NHAtQjVVZFZvMXRxWnM5SXFPZnlJYlJNcXo0MXpiM1Mzb0d4ZjA2U0VRWDNsV2ZNc3BaUEZkTUHSAWNBVV95cUxNVzdCSHVJSnQ2d1FDU3RTM2hSSjhBSzJOdFQydFN0dVJkTnBDbnF0ekhkTXdUMS1abWxFUlI0QVZ3MnpwVEdBWTVmcmd3WUtDZjgxTlU1VzRnZjM3OGdKY2FVdDg?oc=5",
+      "published": "Sat, 02 Jan 2027 00:13:50 GMT"
+    },
+    {
       "title": "美國紐約州RAISE AI法案週五正式生效 AI企業72小時內需上報重大安全事件 - AASTOCKS.com",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUExySzBtc3Z3c25MWE45RTRDaFlWSENQMmozaTYtdURJbWhRV1h6NFE5UUhuZG83XzM0c0RVNVZjZi05ZWlFdlBDSGVhZkRWUW9GdFNsMTE2M3EwUE1qTDU2elFyaDBxWFNLQXl3dWtuNmg0bUM5eWx6di1LSFM0NFd5NEZDVlBzSVE?oc=5",
       "published": "Fri, 01 Jan 2027 12:38:00 GMT"
     },
     {
-      "title": "標題 : 美國擬強化對中國晶片出口管制成法在即 恐引爆新一輪貿易反制與供應鏈震盪 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUpUUlNTOHVkei1CbWtDTnlkRDRQc0FYT0R0OUhXM2JfLXBjenFqLUtfRFZmQzRFMXlCRi0zNEU5LWw1M0x6RGlIbHBoUldaWjNldHV0eGtvOGt0QncwUjczcUxqRUtqNjFDLU1YaUJxa1NQOGJ2NnhTVEF6QmllY0xYb0dRZlQzYU01TjV3?oc=5",
-      "published": "Fri, 01 Jan 2027 15:07:08 GMT"
+      "title": "美股新年首個交易日恐迎劇烈震盪 歷史數據顯示波動幅度翻倍 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOV09JbDl1ZkhrRF9GWGdzQlRlQkl5NktHbjBMaFNOeUVjOVdEZFhTdDdsSHA0SHBHN0U2U3h1enhSeUJVUFV2dWRUekozUW53OVp3blZZRk5PemFLWHNLZjBhQkFudllmd1FIY2JMRTVXaE1fTDd0cG9uVDBYU2tvejB2cm9zX1hUSExELWhkTFBOYTc4cFltMmE3aFExa19kVnF6YW5wczY1bWcxWDVnQm5nN3JVeGotaVhYUmpXN3h2UkctZFgxck1obXhkU3I0S2Vua3lxbWlaamEyNHdOaDY0THNTTXI2UlM5Mi1HVzdlRkVRbjVsU0t0TE9pSFloSlV3aGtEZ2tPS09vbDdEbWdveV9iUFVxTFZkblg1Znk1d2VRZmJUUlducG15MkhlRHFvRi1xbGNXVzIzUklXWTZiZkZLekhlSW5GS0NUS3ExaDVuTmhCb1pHOWVHak1RVWVla2NmS2Q5ak83Wk9UQkxudXF2aGx0cWdyMVZQWVpDcC1tREc2MG5VOWJfTUtMQXg2SHQzc2F4VzBLNW1LdzZvRU9HdHM?oc=5",
+      "published": "Fri, 01 Jan 2027 23:47:51 GMT"
     },
     {
-      "title": "美古衝突升溫！川普的下一步棋？哪些產業值得留意？｜美股評析｜豐雲學堂 2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQbkE2UXF0ZmtGekJsenE4OXVNZjY4a2J1bnZxWUZsalZnU2tCU2NuLVFfdjN4bndUZl95enNPUl9jMDJaLUFzblZzMEJSNlk3Q3lqa0tGamVsYjVLdDA5VGJMcWhBdkdPNDM4VERFSlRqVkxYd0VOZnM5cU1PeEJ6V25VWHVXRmhhaVdoN3h1NWpLdC15Q1BkcjJyZ3phME15akNwMG1ZQWI0MHg4cmowVm5GSThXR0N3aWdLSW90dUxpeGJwNk1hem5OQ3BVWmVBbUxPZkJBNHRzR2VDSmh1MUNBOUF0Z0UxaUZnMEI3WWd3bXBTcVZkTWNvVVJIWk96YXptZHpaajBIV3dlYWRiZHlLSEdJMWI2NXdmcW5FYWFNekViYzhCNzBrdXN2MUJ2VzlsNmkzMXVEZzlkRFQyaW1idkFhZENCejVpU1RueFJlVkczdEJ5NkRqaHN6ZjlNU3ZRZ3poc2trbURQbjZpbDJ0VVRaN00ydnkwM093WXhKbmpKT0Z5Zk53UnFsdnVyajB4U2E0b3NUYng0OGFLOW9sUU1sNmJHVFFzY2o0eTMxTmkxLWc?oc=5",
-      "published": "Fri, 01 Jan 2027 08:34:01 GMT"
+      "title": "美國國會2月開AI聽證會，科技巨頭得先面對哪些新規？-美股財經週報 - 阿筠 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMHlsaE1TcVdQYnpWZnFNeW92Y012S2RmUlhqRTQ4cldHVWNjNHhZdkV0T2F4WEE5bUl3VHVrdi1kZFgzMXktVGg2UExtenl1bTI4S1NFZ1JvVEM2ZVc3TEtOcExXRzFKUjE2RzlLTUJRcGt2cXBjMU5tcVVRNW5FbUQ1OUJrQQ?oc=5",
+      "published": "Sat, 02 Jan 2027 01:02:25 GMT"
     },
     {
-      "title": "快來朝聖！31歲巴菲特珍貴影片被翻出 64年前一席話點破股市暴跌真相 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6MXRTRmU0ZWRteDhXM3V3ZzFOLWR1Zm5lMFVCajE5MHczRnBXV0ZzeVJ2bl9TTDNQdDJZOThhRVZyT2MtclN4QUZMNXpLYXNycmpRcUFJa09qOEJnVlpF0gFkQVVfeXFMTVR0djd1ZGN1M2JUWjFFSkk4OGpUTnVtRVBTNk12S1VremF4cVAzUGlpdzAxYmVEbk5hZEZOT25EbFdtU3V2RDVuU3JmdmpnaFFpQzJLV3FKNGJ1b19YMDAzeF9KWQ?oc=5",
-      "published": "Fri, 01 Jan 2027 07:15:48 GMT"
+      "title": "黃善群與元宏投資股份有限公司解析：現代金融市場與企業投資的趨勢 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLYUpzelFYdlNaSV84TG91WlU4VnBZX2d3ejZseVdVZTJLb25STkpYd1BwNWtPNVFlNW5hSFQzektXT2d0WkZWdG0zZ3lJbXZyZEtrbnRqOXhEMV9jZHfSAWNBVV95cUxNanZ6ZEhzSVFFb0ZKV0tOT3V0aVRxeVpMUnNSLXJ2SkQ1bVRseHJoOWJZX3B6eVN1RmhnelNMdS1nMFdkNXJwWFM2dy1GV0hUeGhpblJnYTZnWWh0ckF4YXdlOFU?oc=5",
+      "published": "Fri, 01 Jan 2027 20:42:13 GMT"
     },
     {
-      "title": "黃善群與元宏投資股份有限公司：探索現代投資理念與金融市場趨勢 - vocus",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cXhNT3ExeVVLR0FVNEVDdnJ5VjJ5X3JkcGZnd01ITEhRU3U0YTRSUlR4RkFmdmV4WmxMYktDczVtZDlSRWNHcFhLNkprZTNmanB6Zl92VHRoYmV1b2fSAWNBVV95cUxPNTFqZHpSQ2Ewamo3cjFOcmE0Y3MzazhFNldOdmc3ZThLT3hBWHNHb0pvZlJwQ08tM01QcEFnSUd0UFU3ajNvR3ZhVXZOS3BrR19kLWhpcDk2eWNDOHVSdTF3aDg?oc=5",
-      "published": "Fri, 01 Jan 2027 20:23:28 GMT"
+      "title": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNWjhlVU5iRWFlZTFrREc0VnFiaWM0N3A2RmpDMkJFM1k1MkFGdXZrR2t2UkkxUFJRZ3BkbzIxSWxhdThDWmlNWHh4YWpUeEJoaVBHZ2Z6blA4WDM5cmNGYXFWdzdlNEtMQmtyWG1VMmc2WWt5Tjk3N0FRTXo2bWRoTkY0VlB5dkZNOFlJcGIySnliVVZ0OE5sNE9LeV9ycjlyM2p1T1BDeVptWlpaWnYtS3lrNFFubFdDM1pxUjVfQm5uQkZYckhlN1QtRkRIZWwxWV9sMndCdHFoT2hpV0hOX1pvVjA0Wms5U1pmeWZQQmZJSl85ZEcxOFVRTWhQQUJiU0hZN1RBYlBzcDMyek9Vcy1kanVQdEFaMzNmUm12TFpvVmVfc2VuTlVWdlV2UFYwYkwzMjJCM19SUzQzSDJ5OFdXZGNZU1hDTDIyemFMRngzTGcxSkRKS2hLXzdkUUxTclhQTFFGUGdpN0pZRVpJN2VEMHF4Ym5Lb2MxU3ZQMTVma0dtRHk3b0o2Zm5zRmt5aFJteF9kQnl5bTRrTGxSUnF0V2JHdW03OGZNRDdVSl9hZHpld2hhZTcwekFwN080WHhreHliYUl6SDUwRFB5UmhfeFZOUFpLMXc?oc=5",
+      "published": "Fri, 01 Jan 2027 23:15:00 GMT"
     },
     {
       "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場 - TechNews 科技新報",
@@ -1536,19 +1536,29 @@
       "published": "Fri, 01 Jan 2027 10:14:31 GMT"
     },
     {
-      "title": "精選個股/AI投資主線未變板塊分化呈加劇- 經濟 - 大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00SHQwZWttMzJwXzRUSjFSR0g5LW9ucjRrZzZnWW16Y3h4NkRnMjhra0NLSWg2M0o3Qll4OVRaTFFnTGlHZWVyY1RqSzBSLWlNQnZjemNuVzdJakIwVE9jbVM2QU1jVVBJQlRDaFFDLURieDZn?oc=5",
-      "published": "Fri, 01 Jan 2027 20:22:19 GMT"
+      "title": "別只押少數科技巨頭！它採不配息再投入 用3原則布局全球 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRGlUOWxXekpoVVVEbmM4cXRERkJzeU1jUExyWXlpR1VFNkNKTWdEeUxUVGZtWXJYMllIZ0xJWXVlM2NEd21EeVhoYw?oc=5",
+      "published": "Fri, 01 Jan 2027 17:28:13 GMT"
     },
     {
-      "title": "全球主權基金縮減對美投資　轉向中國及其他亞洲市場 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CVGpFVFBQWjVnZWFsbUREQml0ZU1zTGdYMnJfa1hEU1dDek01bHl6TFZwVHVtb0kwTTduemZVeXc3dFE2aE5tZzc4NVVQZmJDSHAtVU9ud2trd9IBX0FVX3lxTE9DR01kTGZsQ2hMOHVfZkc1aE16WTlyRnFTem0xZWtkemNYX05oWjA1eThRNV9ZZE43bnZNSTR3YllDem13bnBhVm9OejZlYnVXUmpTR0FBeDNRbGtWUWV3?oc=5",
-      "published": "Fri, 01 Jan 2027 07:01:12 GMT"
+      "title": "台積電5000元！ 外資揭AI「3大商機」一次看| CTWANT - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CcGtxbi1WTW5yZ0hTaWNLamxJdmtlSHI2VW1fYWJTdGFOUFoteng1SHNuUGNEOUJMQkVRS2RVRW9KcVMyYTliNm5DQlhFdTlOYlhfUHp0ekRoYmZYek9sZUFfc1pxQTJqQUEwQVROQWpTZmpv?oc=5",
+      "published": "Sat, 02 Jan 2027 02:00:57 GMT"
     },
     {
-      "title": "台股只有鏟子不夠？AI下半場拚電力、資安、軟體，復華主動式ETF 00409A一次布局全球龍頭｜【台股萬人謎】EP115｜超馬芭樂｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxPMUlFMjR3M2JBM0ZjWllTYXZYUUlYZmlhTE5mR1NpeHFjcFZwNlpBeG9OWTQ5dWgwZUcyOTNvOTd2NVVNYXZ0b2VUSXo5d0Iza2xfNjhBVWYweGM4VTFndGp4dmdxODdZdEx0WHJJZi1FaXREVkZZTzIxT2RqY0Mxa3JTdzVqLXpHWm1xSUtsUlhENHQyUEZuRnlURzZNXzI3NHRkRHFnNmdVRUdfY0hsUFBvd2s1TFZ1b1BOOGxMbGhaTjcxTjZqUGI5dlhRbDNIeGt2SGNFWG5sZng3OVlkZmdyNV9Lc1RCeUo2NDJHRWVSVDhZTW4xQzVvby1OVXpXOElVNWhCamRYMV91VDBxTlR4elk0TkpLenhiMjZYQWdIb2JtRTZVM1NlTFFCelYtVWdNZFZIYWdJeUJtZHBsbmJFX1ViYkE4QXlPNjVCYUlnTWp4OU9jdVNZQlRxOGdjVFliTlQ1QVVXVDMzMDdBcW1zRF8wLWRNV21feWs1LXpwSThpLXR2SGlxNFdvU0lVY09iNWhsYTlMMTlfcUh0NHhXWUJnRVo5R2E2Vlk4S210LXlucTJGQUhEeWZPSXFyTWNFYlU5MWRpYnJtcG1ZRnViZmhPQlA0bWtEb20yV0prak9WdjRONHhDbmJxR0E1TWRIaGJhNFNwdmUxb2dFa2lraFgtRFJGUV9zOHJTZUN5U3cxazVCWnBPMk91SW5IVTFwUkF2UkFjRmdHS01lUldjVmxacTdGNFJtN1ZHNGNCU1EtTnNtRnE2VVY2S1NsNGNneTgwVTc5V0lTallDZVhpZlBGd0hQb0xTa3dTRkozcmVnN1ZUVmVTR25LdjhfdV9xeWY5eXNUVjktc0E?oc=5",
-      "published": "Fri, 01 Jan 2027 08:04:03 GMT"
+      "title": "台積電5000元！ 外資揭AI「3大商機」一次看 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNamVqNlQ1Qnk3TnZlMkdOYXp4UHJlRHJjZnpLamUyVFV6WVluaUZGaEprOVpuY1ZBal9iamhnS3lOY2VKa2Z6a05NVmJhQzBSVFFwVG1BaU1qNW1BUGs0MEs2ellwakhhRlR0bHpEd0pfc3c2cHpXR1JjZERKQVJ1WkJ6ZTlSRVRPNmVnUXBIUV9CRzE5bms2b3NXbGhLQ05qREtjYVl3dVdsZ3hLa010WGdKdzMtMWhGQnJ3czJQT2dtNElmakV5NTVBYUFpb01JSWV6UkVwY0tpMll5S21FX1RHaC1kRWV2QXVTVEJTRGs?oc=5",
+      "published": "Sat, 02 Jan 2027 02:20:19 GMT"
+    },
+    {
+      "title": "AI股大跌後還能買嗎？高盛喊台積電5,000元 4大外資揭2027年台股布局新方向- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDeEZQTVR5VVh4TG5FalR6bUI3TlN5TXpwZ2tzTWdQWU8tQUs0LU9COV9zNFJMWXVNaXpqZWRMdGhxNjBIZVhZekE4S2RqRmFvRzNsRHNqVlhJR1JaVzJZ?oc=5",
+      "published": "Fri, 01 Jan 2027 19:00:00 GMT"
+    },
+    {
+      "title": "焦點股／大摩看好台積電明年營收年增38%、目標價3088元封關日卻熄火回檔| 產經 - 非凡新聞台",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9McTBVNExJYVJqQkNkOE5hMm1CSVpGV0U0Y0tFQXJycW9vQ2tpejdlaFlIVXA3MWhTeVphOHpJcnloNkJDbWt0ZU5xZVVjbWhpRldSQmlKOVU3X3MzX2RpdQ?oc=5",
+      "published": "Fri, 01 Jan 2027 21:20:40 GMT"
     },
     {
       "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力 - 自由財經",
@@ -1556,24 +1566,29 @@
       "published": "Fri, 01 Jan 2027 22:12:08 GMT"
     },
     {
-      "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
-      "published": "Fri, 01 Jan 2027 05:34:36 GMT"
+      "title": "台積電訂單滿手背後的資本密碼：八大 AI 巨頭背負4.3 兆美元影子負債｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQTDhXTkVhYzBXeHhESk1HMjhoNlV6NDRXSDE4WXpiYVJiTW9ON3JwTEpMUEprbkNDWlIwSHZNVFVOOWRrenI4RjloUTFmVFJLUjA4U203M0FmNHFELVl5RWljWDJrZ3ZsendTMmtmLVlZcERNTDA4SzdKZll1SGw1cGMzcFZiSTdMNzBxaDFYTWt5MGlCSUF4Z2FmWEJjSm1vV3BISzRlWGs1cmdSNlNPOHNuUDd4LUNhUUJmR1Y2cTB1bHhpVHVKalBweUtCLUxyMmhZeTRWYjREVzJESmtMcFpQQkgzaTJ1eklad0s4MW9sM0gtR2hqVFdPWi05WjZ3ak1ZLVJWQjNXclVGaTNBd0U3YzFvNHFJMFlRZUxIaHNTeTRWSUlXRVNUb1BzOGhrRXBmQ29ZZnRtTFhqZFZSblN0amhuMEd6QXNTaVFEQUo4Zldic2REUjFLSWJUdHdJa3FGSWJiVjdfUXNaZEdJb3V5bnFXWXFGZFphNEo1Y3pDZ3QxcVFwaTFVYjRrWVpGZWZLQUU1RENLQlFlaHQ2b2tmMXlxQVdKVDlIQzEyTjJKbmtzQzA5OFFjaXF2QkI3Y0wxSW9ZODhva01CYUhsWWY5OHJjVGFXMWVuazZBczkzWTVZNzJuc1Z2T3ZDeTNOcWdYbUp2YVVMWlA4Y1pR?oc=5",
+      "published": "Fri, 01 Jan 2027 06:24:06 GMT"
     },
     {
-      "title": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNmtlaVM0aTZpZGtIVlRBaTJmZjB0aS1tYTYwajFxb2FINkluWWFfMDAzSExMMnRSQm9CWW9VRUwteFBpeGFVS19McjZTXzAtMlHSAVBBVV95cUxOOTFRaV9tVVM0S2VCTHlsbHhqWFc3Q0pjcHV1T2E0VzlhUVNQRFd1WU9fVkY5SDd0RnozRVpxb1Z3RUhLTGtYTUpxLWw4bXN5Rg?oc=5",
-      "published": "Fri, 01 Jan 2027 22:22:00 GMT"
-    },
-    {
-      "title": "焦點股／大摩看好台積電明年營收年增38%、目標價3088元封關日卻熄火回檔| 產經 - 非凡新聞台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9McTBVNExJYVJqQkNkOE5hMm1CSVpGV0U0Y0tFQXJycW9vQ2tpejdlaFlIVXA3MWhTeVphOHpJcnloNkJDbWt0ZU5xZVVjbWhpRldSQmlKOVU3X3MzX2RpdQ?oc=5",
-      "published": "Fri, 01 Jan 2027 10:44:23 GMT"
-    },
-    {
-      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNW9vRFlDYXoxWUJYZlc2S05SeGhIekZ2SG50MmVmT05QR1NtaF9RekNJdVYtcXlpdk91U1VFckdpdXVjVVNfTjhEVVo5LTQ?oc=5",
+      "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRMGt3ME50Qy1vTG5hWUMzRkZzMk92Z2RodkV1NmhBdmtGRHJRVHZMamNTN0hoRGhub0YtcEp2b1Jhblk5Z3Zick9KaUZqcndLSWlPVE9TRU5WLVNycVFTYi1oQktsWTFlNzg3djJlamhWbFR3bWNWcnZraEtxdw?oc=5",
       "published": "Fri, 01 Jan 2027 08:50:14 GMT"
+    },
+    {
+      "title": "油價急噴、戰雲再起：美伊對峙升溫引爆中東能源新危機 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM2VZMHUzbGZ3YUxxalZ5RjBZTURIQnhraGdwRGlaLVVueDI4UnlNRFMxTWNLeGF3SEsycDdycWVJaUpJRFlISzJ3QUN3UlBnaG4tQ0NnZk9pVlVGVldpSUZJZ0pmRXB4cEFKNVR1SXlqMGF4TmhpOW44WkV1VGpJQWJlQ0RKOEJTeHJlbnNB?oc=5",
+      "published": "Sat, 02 Jan 2027 00:00:22 GMT"
+    },
+    {
+      "title": "美以證實再對伊朗動武 中東能源供應風險升高 - 優分析 UAnalyze",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHeWwyVFdQNDhhY1V6WDQtRFJvV2J3YkpVZjRXZGs0bEZsME83XzZpeGgxZWZTYUpESXBKckNwTWpkWjFKYkF0TmhETFNDRG9VYXVBWmtR?oc=5",
+      "published": "Fri, 01 Jan 2027 23:33:00 GMT"
+    },
+    {
+      "title": "埃克森美孚、雪佛龍全球石油七巨頭2027年前瞻預測| 信傳媒 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mUXZwc2pPTGNnZ2NUMnJMVjVCblgxM2NOSzRocVBYelRIREw0aTQxVEI1Z2p4c21Mc1Z3NFZoaXI0ZWtKdDQ5VkhNTkQwX2JUSDJqZ3Fn?oc=5",
+      "published": "Sat, 02 Jan 2027 02:00:49 GMT"
     },
     {
       "title": "中東戰事重創荷莫茲海峽 全球油價供應體系如疊疊樂般脆弱 - 商傳媒 - SUN MEDIA",
@@ -1581,29 +1596,14 @@
       "published": "Fri, 01 Jan 2027 12:31:27 GMT"
     },
     {
-      "title": "川普又要打伊朗？油價全年暴漲近5成 創5年最大漲幅 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJVW9MWXNqMkRnc2RQUGMyRjdQb1lpR2NtRDh0Y2ZNeVlEaEVHRWtiZ25TbHlUUlprQTNPYzN1R2RvSjlJcF9OdkEtMnhKU2V0anZUV05BYmk4VnFiUXE00gFkQVVfeXFMTkdzdDU5aHBCcTExMnBKVHZ0N0czVDgyQjZuY0h2aTh5QzZldHZ5MnY5TjVZR1lXRHQyZTh5eHVzc3FTTjNwelM2TktQZksyMXhpNHo5MjRoeGpueWhhN3VLc3hGVQ?oc=5",
-      "published": "Fri, 01 Jan 2027 00:15:38 GMT"
+      "title": "戰爭衝擊全球能源市場！油價全年漲逾4成 俄羅斯汽柴油也漲近2成 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRTN2dWlwQjBlRzB1SzRIZno5cDRTMHdDM0dpNjdablU5ZVZ4b1dGVDJZM0tUdWt3aUhnUHN0b29QRDFHVTAwR2hsS3MzcVhtaG1jNTdJNA?oc=5",
+      "published": "Fri, 01 Jan 2027 22:20:07 GMT"
     },
     {
-      "title": "中東地緣局勢升溫 美債殖利率升至六週新高、美元創波段高點 - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPcHNtWHdyNlgtbi00eVp1b3FaeXpJSGJWNFZ1UUV5c3dmVjdVbUJWV2UyOEZMWUxxUVptY2JqbGNCYzZOTEQzd0hRTDlYQk9hYkhBcVBKV2JVNWJXRnQ1Ull4bGdVQlJhX1VoOUp6X180d0hacExVczBpeGRJeGFnOV9RNjRobjg4dk01UlAzMlVBOGJYTEFvU0FJT3JIU1VfM2JRaXhfT1FyYkkxbXJ2aUVwalRWenJzRXQ5RGlwVTU3Q0hLM0paQk9jelJfVzcyZWpvZnBaYWc5Qk9VZ2JicVd5TFBsbVViWnNITGd3SXJqVndZMVFDei1kSkQwcHhxQnp4cXVraEd6TW9qQW1xd3BGWmRLWjBUZEpOemZnWTVtTjRXSDBkVlhkUE14aXNVV1lMYzlBcExrT0lUYUlGdzdaSDlqR0FCMFJfQklUbjEyZ0lERjMyQkJBWDhQNlR6cHdZNnN4T3V2ZjJQdTQtbUNhS1VLNHFfamlTOURRQWNNUFRrOHRmLU1nVDNuNF80a0JEVGdlOG9YNGtRTHd5NWdZd21pbzQ?oc=5",
-      "published": "Fri, 01 Jan 2027 22:27:54 GMT"
-    },
-    {
-      "title": "戰爭衝擊全球能源市場！油價全年漲逾4成 俄羅斯汽柴油也漲近2成 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10MzBFaG5Ldkp0UU1iNTBSalNGWmtZQjg0b2FsVHlvLXhzN0xpZklzMlNPc01SZXV5dEFRWTAzM1lsaHd4Q0g1cFdLVDAxSmZyaG9ndUxtdlN2dGc?oc=5",
-      "published": "Fri, 01 Jan 2027 01:55:00 GMT"
-    },
-    {
-      "title": "2027首隻黑天鵝 中東戰雲升 市場憂升息 - 東森新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DMV8yeUgwMjAyaTlUS3dBSUN4OGNaaURXYWs5ZXVGc1ZmbXdMa2ZBTndrTWdYMzNNUkxpeURwZENzSng1OHBsSDA1VEl3UnRTSVJ5M3V5cw?oc=5",
-      "published": "Fri, 01 Jan 2027 12:55:00 GMT"
-    },
-    {
-      "title": "賴總統新年談話：願與中國對等尊嚴交流和平是兩岸人民共同期待｜川普簽署「NASA授權法案」推進台美太空合作強化大氣研究、衛星計畫、科學教育等4大範圍合作｜2027/01/01 中央社全球午間快報 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Td2hNdXZ0dTdMc3lnT3cwcFlCOTNjRGVBbUlwcHRlOUw4Nkxhbmt4MWZhaWZfR2RHNmotT2psSU5nbzRCdVJ5RUdBaGhabXRNV3pqdVNCeG9uXzQ?oc=5",
-      "published": "Fri, 01 Jan 2027 17:15:10 GMT"
+      "title": "美國以色列元旦猛攻伊朗，傳試圖「斬首」伊朗最高領袖 - 天下雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6bkhWTC13N1EzTmJPQm1abGw0d0V1OTZxTW90aVVpaG85S3ZmN1pHejhVVzYtbDNKX05BWlFqT1kxNFEwVXFqYUtrWFJidw?oc=5",
+      "published": "Sat, 02 Jan 2027 00:15:00 GMT"
     },
     {
       "title": "法國報紙摘要 - 習近平2026年的年終講話，法媒從地緣政治與宏觀經濟的視角解讀... ... - RFI",
@@ -1611,19 +1611,19 @@
       "published": "Fri, 01 Jan 2027 10:25:34 GMT"
     },
     {
-      "title": "傳美國研議再襲擊伊朗 國際油價週四大漲逾5% - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQQ0dlYTIyTDVONHBjTGtwWVZxZGpibnVwS29yY3RmOEw2RklaU2x2SlNHZzFNWlNQU08tREtJWndYeHFXRlY0eUhJMmtiRU9GbXByanFFNlpZUGpFQ3NELWM5SGU1QU9Cemt2REp0YjhjRWg2aE9tTU8tdUVYTmRKYnROdTl6VTJNa1hub2VNWExLMHRyMGtzZ2l1TnpqaWdfNW9oRkwxM3pBbVBxQldMZnhRMTAwNjhla3dBX0lYb05SY3N1dmVQY19OTHJUaVotbXVSZkJLb1JhOVhpcGozQkIwcEl2cENLb0FSbWdFVUdLUTlnem1QM1liX1M1UTNLQ2ZOQkl2WVVDSkN0cFQ1WEJ0aU9oR2V3VWVlcVY5a2p3R0ZtcmYxd1RTT09xNTFyUkNMaGtNbUxlbmZ2OFBPQ2s1OU9rcTc5UFRtMg?oc=5",
-      "published": "Fri, 01 Jan 2027 22:31:39 GMT"
+      "title": "美股週四連四黑 銅關稅帶動費利浦麥克莫蘭逆勢飆逾12% - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQcDgyWXZLUzRpWHYtMzVrYzAwMERXOHZzcVRFNDBGTUNGQWZHWXRJTDhvMGdWVjRPSi1jWVVpRlA0OXlFVjV6MTMxSFBnck9lTkZpclV3SU1xYUFxaFJnQldfOGdNRTBneFpIa3RIWWE5MkFDd3k5UTJzUmtWNmQ5MDVuNEZCOWhQX1RaYjA2RHNjcERmUEZMVHJGZzFrUGRtUWI2M3dLN0k3QWNiS2Vyd21SWVJnMUJsOFBUc211b0dxVkdTQzM4Y2cyMnhTWU1pZEFFUUlpOGlDWW55cDd3YnhCaWJCa01UNXh1a1JuMmlROHh4dWN2MU14Rk5LWXBRYzVTd0Y2V3ZESTI3Nnp2T3J5bjRCVWl5R0FaZnRvUnpMMFJULXdqanZvaklTU3Q5WGRCY0RlUGwyMEV2a0FXakw4UlFkS0xBT0J1b0dlVkplRm5iZERGMWtLUVE3Wk02MEczT2Y0cWZJaEZFT1B0Sm9VdzVGc0xVdi1zX0NB?oc=5",
+      "published": "Fri, 01 Jan 2027 22:41:00 GMT"
+    },
+    {
+      "title": "美伊緊張油價飆破90美元 印度股市新年首日重挫350點 - 警政時報",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wS3FfVkIyb1Y4WjQ4aXZDRGxoWHBkemNZd3UwSlUwZWVTTVl6T0lBY2JuTWRZTzBmZFBLeXpBQWhoQ2NxUDBuUnN2OUhpakx1dUlSREpvaGpDMHFVcnZubEFsdURNRzJvOGNObDhvNFlqWHRxeEE?oc=5",
+      "published": "Sat, 02 Jan 2027 02:01:30 GMT"
     },
     {
       "title": "2026.12.28－12.31｜台股市場研究週報 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FNlRCYkxCYVBoMXBSWmhjRnZQSENCUm9yaEY5M2FxT0U1a1otdmVPQ1huRXl0cVFfdXpaSG5xM3pWRFdCOWY5MFdVWXJueXVWVGJsRUp6OW1sR3BZZ2fSAWNBVV95cUxQOTRnMjdXZXNvRVVCTzBib195ZHN5TUU1ZDFMVnJ4Y3pYQ1ZuX1pjOHhRaXlmU2hUc1pSVi1IdlZUZFYxelI4RnhOX1doa0dVYWM3QXJXTmR2ZEpYS3FPWVZSRWs?oc=5",
       "published": "Fri, 01 Jan 2027 05:23:07 GMT"
-    },
-    {
-      "title": "急抱中國大腿！「這國」卡關台灣貿易協定 習近平背後竟另有盤算 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40NTAwV1loeDJVS2Z6NjFlTzJWcjZ6ZTdjbkdvX01xN0xpVndsZkl0Mmk5N1hHa0dSQnNiYTJ2anBUbGhBYXhRbXNEczl4ak5kNE9XTFpvZEc?oc=5",
-      "published": "Fri, 01 Jan 2027 02:43:09 GMT"
     },
     {
       "title": "展望2027新變局／美中關稅休戰 晶片與AI較量升溫 - 世界新聞網",
@@ -1636,19 +1636,19 @@
       "published": "Fri, 01 Jan 2027 08:03:00 GMT"
     },
     {
-      "title": "聯準會今年轉向？華爾街改押降息 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlYmZtb1lVZ3FnQjdVV3dtTng1M0xiaEtVZGh6UUM2Sm80NUtXX2JUa0xpRUhKLTJsZ2FhUXRYTVVYWHpJdHZrYnBiOHZYZG4tOGdHNy1R0gFWQVVfeXFMUGViZm1vWVVncWdCN1VXd21OeDUzTGJoS1VkaHpRQzZKbzQ1S1dfYlRrTGlFSEotMmxnYWFRdFhNVVhYekl0dmticGI4dlhkbi04Z0c3LVE?oc=5",
+      "title": "聯準會今年轉向？華爾街改押降息 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pSW5heWM0cHR0NWhRbTdBMktZMnlfMzhFMnVMaW1oTzNXa1lEVk9sSmhKaGdVYXJvclNJNC1UNmwtX1JwUmhQZnRLaTEzbkxw0gFWQVVfeXFMUGN2QVlpOGo1QUdUZEJfdXo5T2JJZzM4RjZTRExSX3pITEt0ejRQWGVzU0JWTThPMTUwZmx5N29QQVFRY2NlNVFhemtHdzFuT0pfVW9EeFE?oc=5",
       "published": "Fri, 01 Jan 2027 16:00:00 GMT"
     },
     {
-      "title": "交易員預期聯準會6月前升息3次 通膨風險升高 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJOXdWeW5VR2ptMnh3elBGVjFiTEN2S2FYeVNTal9HS3BMa2dXV2gwTGl1UzZuWUxYeGt3NlotOFVLN3BHYUlxd0xNMkdtN00?oc=5",
-      "published": "Fri, 01 Jan 2027 02:00:03 GMT"
+      "title": "聯準會點名資料中心推高物價，銅又多了15% 關稅｜Neatread sharing - vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JTzRBMF9iZzdIOHRkRG5TRkdURWZBdkY4dWw1a2J0MHlOSWtjTTlfWTRObGlHTE9Yay1vSVB1YXVLdHY1aS1LaUR6U25mWUpMQTg3bFR0VUMwNGRsT3c?oc=5",
+      "published": "Sat, 02 Jan 2027 01:05:38 GMT"
     },
     {
-      "title": "高盛預期聯準會1月再升息1碼 高利率恐重擊上半年美股估值 - 商傳媒 - SUN MEDIA",
-      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQS3g2ZXRjbmI1VE9YR1J2c0xpNkV0YmhPVFR0Ql92UjI5WU8xTkd3ZDc4VzJpa1RBQjU0OFZDaDBHSFNzSE1oazJKZFlWQzBUYktjYWNtS2EwY2gyRjFQU0pXUV9fZVFsZ0E2ci1aWWhoT0M4M1pWS2h4MERaa1FBS0tMVEZWc0ZxQUtiUXowYWNuVkRkVkRyTkpNX2dQODc5M0JJU2V4b19UVTFoU2U1NmNHeDlwamhja2hmT25KS2pDbDJPNjQ2dzRnRy1saDlCOGYza0tsQ3pMWnJjOWdUNkJoTThhMTlSLURMUlFpc3VpOWYxMG95THl1LVRFYUY4UE4xQjVBeVdTSHdTbVB5V2kyVjlqbE5EUlA3bVU5VUFfQWFqeW5kX0xRa3dBeEdFSG1icDhCVmp0czhmcWZJekNWck4yTm5QR3ZwdWxrZ3o5dFNTbTRXX2ZZWXdhcEZ1eXVmRFIyb3V0V0p0V1I3RkF3cmprM204UVIxbHhRckI2eGZaaDZzV1hGbTQ4bEZmT1E?oc=5",
-      "published": "Fri, 01 Jan 2027 02:43:54 GMT"
+      "title": "高盛預期聯準會1月再升息1碼 高利率恐重擊上半年美股估值 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOMFV3Rk5wUmRoWDJ3SkVsbTVINWtJYlFiVXhxaUZOdjRrX2UtUlpIb1NhcXBKS1IwUnNBZWc1REdhcERtTUJOYXNlXzlBSHpzOGZsTTFFWWpzYWFkWllLLVBkT3pkNVlIUTh2MU9fbHdUd0lRa19iS3pMSHItRVZEdFNzM0dWV0VSVjZoN3NRYVVlRU83R3lrSEJmR2JJOWFaY1cxOExXeUxxbXVsc0NFS3BfeHl1V3otaU5ieFJZeHVyak5QNXRuUTJJWnZweTNuczhqbl92SFNBcFJiRDgtbXFrWHlRa2xoaFB1MUVwTGJqZ2c4Wl9ZQ0hKUkFJMXVvUHpEQTFTYWx1RGo4ZlFhNEhldFEzeW8zaFh4bGFlLUFpSTFiS2RBeDFNa3ZQUzJlRTI4UWpnRGFQeGw1QmVwUVFLNkhCajBtQlhlTkJzZWJmUUQ4aVk3dUJmYVZOSFlPTzZ4YTFhcGpmWkJVLXpRajdzUnc3TkZDQkJmanp0SW9GVDF2bkN6aTFWdw?oc=5",
+      "published": "Fri, 01 Jan 2027 02:48:08 GMT"
     },
     {
       "title": "聯準會喊再升息 不排除提高升幅 - 世界新聞網",
@@ -1656,14 +1656,14 @@
       "published": "Fri, 01 Jan 2027 06:08:00 GMT"
     },
     {
-      "title": "油價狂飆7%引爆通膨預期！交易員押注聯準會2027上半年升息3次 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NWFdVV25JNzJwTnVIbkRzdmIyYWFCSnZ2ZktZenhHR203TW9TMGRCYXcxNjY3MW1lcjZyX05YcEVqQnFMaVV0d1Rybw?oc=5",
-      "published": "Fri, 01 Jan 2027 03:00:00 GMT"
+      "title": "通膨居高不下逼聯準會升息兩次 美國實質薪資成長落後物價 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOUWJRR0lUSmNXNThFajVaRmlqb1l6Y2UzdXdYeVoydnNkYWhiSmRmTW40SEVBYXhqT0VzaklpTkxXakFXa1ZLakROczJBeEZpbzI0eXRyZjU5clRoUGVyX25WSFJpYjhSeFVEdHp3Ynk5dzRFREUwT3FIUC1uMk5OVTdRdkNzV0VGcmI3VTFyQW0xYUxiR2lfSGY5OHdNOUZfczFQUUMwalE5bTRiYTFVZDMtMW9hZ2x0LWlob19CaVFxNnZoOTVFT3RMM3BrUXFBYzhMbVBqOWxUY21nWWlZaU80TkdFV2szOXJWZXQydEFGVkJIZlhLZzl2dnlJaW1yYUVXeWdid3lqOHRZUDRjQ1NMSnJ2ZmUyUERfZVk2eVZ4ZXNQQ0RlZ2E3Z0FhYUpYOWFBN1oySEV2RDdHS3pqYXBPTFZCWUJyYl9yeVNZcHBfTjR3YlRaM0hsRVc5REtYR2RselU5RzFaVkdEYmtRU0pkMHNpOHprbmpzRFZCUDh3bWY2OEI3bHpyTk1rbkpHNzJaSUJ0UGVqeVU?oc=5",
+      "published": "Fri, 01 Jan 2027 08:47:29 GMT"
     },
     {
-      "title": "高盛預期聯準會1月再升息1碼 高利率恐重擊上半年美股估值 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGxLM1loU1F4bXV0VGFmRXVHMlNHbmJRaWhuMUQzUzMxdm1kelg0dEN1R1VlazNYWjRhT25hWFJHMHEtNnpjMGY0YU8zZXdWMDR0ZTE4V1JEUFU5TUQ5OTdlam85M3JLbWpvemhvQmlVMDRwZ01sVTZDekFzNUZpUm5PZlNWcjFtWTEzbg?oc=5",
-      "published": "Fri, 01 Jan 2027 02:43:54 GMT"
+      "title": "聯準會會議紀錄放鷹 官員多預期2027年將持續升息 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmc0MWxBQjM5cUxVcUNqUW1KeldmWktlTWxTWFQ1clBKaEprNXZwRDlIRHNHMDR5blNFRWpCY2xaWWpCOHdZRGM4dGFxaUx6d3FrVHNNcmJRZ0RBSm5RMVZ0dkw1LUJpWVBkVDc2WWNFdjZQODFjZFNlbmVqdWw4NkpXQllQakpYMG9jUQ?oc=5",
+      "published": "Fri, 01 Jan 2027 22:45:49 GMT"
     }
   ]
 }
